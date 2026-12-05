@@ -2,33 +2,33 @@
   {
     "name": "Sotheby's",
     "meta": "Auction House",
-    "delta": "+200.0%",
+    "delta": "+0.0%",
     "dir": "up",
     "spark": [
-      2,
       1,
       1,
       3,
       1,
       3,
       2,
-      6
+      6,
+      1
     ]
   },
   {
     "name": "Christie's",
     "meta": "Auction House",
-    "delta": "+60.0%",
-    "dir": "up",
+    "delta": "-57.1%",
+    "dir": "down",
     "spark": [
-      5,
       7,
       4,
       6,
       1,
       0,
       3,
-      8
+      8,
+      3
     ]
   },
   {
@@ -37,27 +37,27 @@
     "delta": "+0.0%",
     "dir": "up",
     "spark": [
-      1,
       0,
       0,
       1,
       0,
       0,
       0,
-      1
+      1,
+      0
     ]
   },
   {
     "name": "LVMH",
     "meta": "Conglomerate",
-    "delta": "-100.0%",
-    "dir": "down",
+    "delta": "+0.0%",
+    "dir": "up",
     "spark": [
-      1,
       0,
       0,
       2,
       1,
+      0,
       0,
       0,
       0
@@ -66,31 +66,31 @@
   {
     "name": "Kering",
     "meta": "Conglomerate",
-    "delta": "+33.3%",
-    "dir": "up",
+    "delta": "-50.0%",
+    "dir": "down",
     "spark": [
-      3,
       4,
       4,
       4,
       3,
       10,
       7,
-      4
+      4,
+      2
     ]
   },
   {
     "name": "Gagosian",
     "meta": "Gallery / Dealer",
-    "delta": "+0.0%",
-    "dir": "up",
+    "delta": "-100.0%",
+    "dir": "down",
     "spark": [
-      0,
       1,
       0,
       0,
       0,
       1,
+      0,
       0,
       0
     ]
@@ -114,17 +114,17 @@
   {
     "name": "Art Basel",
     "meta": "Fair",
-    "delta": "+180.0%",
+    "delta": "+0.0%",
     "dir": "up",
     "spark": [
-      10,
       6,
       14,
       12,
       6,
       9,
       18,
-      28
+      28,
+      6
     ]
   }
 ]
