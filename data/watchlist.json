@@ -44,14 +44,14 @@
       0,
       0,
       2,
-      1
+      3
     ]
   },
   {
     "name": "LVMH",
     "meta": "Conglomerate",
-    "delta": "-100.0%",
-    "dir": "down",
+    "delta": "+0.0%",
+    "dir": "up",
     "spark": [
       1,
       0,
@@ -60,13 +60,13 @@
       0,
       0,
       1,
-      0
+      1
     ]
   },
   {
     "name": "Kering",
     "meta": "Conglomerate",
-    "delta": "+0.0%",
+    "delta": "+66.7%",
     "dir": "up",
     "spark": [
       3,
@@ -76,7 +76,7 @@
       4,
       1,
       4,
-      3
+      5
     ]
   },
   {
@@ -114,7 +114,7 @@
   {
     "name": "Art Basel",
     "meta": "Fair",
-    "delta": "+116.7%",
+    "delta": "+266.7%",
     "dir": "up",
     "spark": [
       6,
@@ -124,7 +124,7 @@
       29,
       9,
       15,
-      13
+      22
     ]
   }
 ]
