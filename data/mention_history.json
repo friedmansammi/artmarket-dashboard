@@ -49,10 +49,12 @@
     "LVMH": 1
   },
   "2026-12-09": {
-    "Christie's": 4,
-    "Kering": 1,
+    "Christie's": 6,
+    "Kering": 2,
     "Phillips": 3,
-    "Art Basel": 4,
-    "Sotheby's": 2
+    "Art Basel": 22,
+    "Sotheby's": 2,
+    "Gagosian": 3,
+    "David Zwirner": 1
   }
 }
