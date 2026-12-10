@@ -2,102 +2,54 @@
   {
     "name": "Sotheby's",
     "meta": "Auction House",
-    "delta": "-33.3%",
-    "dir": "down",
+    "delta": "+150.0%",
+    "dir": "up",
     "spark": [
-      3,
       2,
       6,
       6,
       2,
       2,
       1,
-      2
+      2,
+      5
     ]
   },
   {
     "name": "Christie's",
     "meta": "Auction House",
-    "delta": "+100.0%",
-    "dir": "up",
+    "delta": "-66.7%",
+    "dir": "down",
     "spark": [
-      0,
       3,
       8,
       5,
       3,
       1,
       1,
-      6
+      6,
+      1
     ]
   },
   {
     "name": "Phillips",
     "meta": "Auction House",
-    "delta": "+100.0%",
+    "delta": "+0.0%",
     "dir": "up",
     "spark": [
-      0,
       0,
       1,
       0,
       0,
       2,
       3,
-      3
+      3,
+      0
     ]
   },
   {
     "name": "LVMH",
     "meta": "Conglomerate",
-    "delta": "+0.0%",
-    "dir": "up",
-    "spark": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      1,
-      0
-    ]
-  },
-  {
-    "name": "Kering",
-    "meta": "Conglomerate",
-    "delta": "-80.0%",
-    "dir": "down",
-    "spark": [
-      10,
-      7,
-      4,
-      4,
-      1,
-      4,
-      5,
-      2
-    ]
-  },
-  {
-    "name": "Gagosian",
-    "meta": "Gallery / Dealer",
-    "delta": "+200.0%",
-    "dir": "up",
-    "spark": [
-      1,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      3
-    ]
-  },
-  {
-    "name": "David Zwirner",
-    "meta": "Dealer / Gallery",
     "delta": "+100.0%",
     "dir": "up",
     "spark": [
@@ -105,26 +57,74 @@
       0,
       0,
       0,
+      1,
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "name": "Kering",
+    "meta": "Conglomerate",
+    "delta": "-71.4%",
+    "dir": "down",
+    "spark": [
+      7,
+      4,
+      4,
+      1,
+      4,
+      5,
+      2,
+      2
+    ]
+  },
+  {
+    "name": "Gagosian",
+    "meta": "Gallery / Dealer",
+    "delta": "+0.0%",
+    "dir": "up",
+    "spark": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "name": "David Zwirner",
+    "meta": "Dealer / Gallery",
+    "delta": "+0.0%",
+    "dir": "up",
+    "spark": [
+      0,
+      0,
+      0,
       2,
       0,
       0,
-      1
+      1,
+      0
     ]
   },
   {
     "name": "Art Basel",
     "meta": "Fair",
-    "delta": "+144.4%",
-    "dir": "up",
+    "delta": "-27.8%",
+    "dir": "down",
     "spark": [
-      9,
       18,
       28,
       29,
       9,
       15,
       22,
-      22
+      22,
+      13
     ]
   }
 ]

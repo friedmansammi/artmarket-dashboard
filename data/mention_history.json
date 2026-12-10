@@ -1,10 +1,4 @@
 {
-  "2026-12-02": {
-    "Sotheby's": 3,
-    "Kering": 10,
-    "Gagosian": 1,
-    "Art Basel": 9
-  },
   "2026-12-03": {
     "Christie's": 3,
     "Sotheby's": 2,
@@ -56,5 +50,12 @@
     "Sotheby's": 2,
     "Gagosian": 3,
     "David Zwirner": 1
+  },
+  "2026-12-10": {
+    "Sotheby's": 5,
+    "Art Basel": 13,
+    "LVMH": 2,
+    "Kering": 2,
+    "Christie's": 1
   }
 }
