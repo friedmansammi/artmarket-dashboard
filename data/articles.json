@@ -1,5 +1,606 @@
 [
   {
+    "cat": "Market Trends",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 20:14",
+    "headline": "2026 Art Power Index: The Most Powerful People in Art - Observer",
+    "summary": "2026 Art Power Index: The Most Powerful People in Art Observer",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRkoycDR5b2FVTzN1WXlUY0xDT0Q2dGNnSF9wY0g0YkFXRUNIVHFFWE9QcFFsYW95TEtMNVlXZDBCaUl2U18yNnFiaVY0cmJCRXFYT0VFWWJJalpYQVRkR0VQQWY5M01VRWZNNE9zYlRVOUdTdUxieGttbGJ6UkRQU0RWX0ozUQ?oc=5"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 20:14",
+    "headline": "Hot List - graziamagazine.com",
+    "summary": "Hot List graziamagazine.com",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVpHTEVWdWxHNEJ0WWRWQlphdkZ0SnNCZEVscjg3b2VkUk15ZnAyX3dkbG5qZ1JBemkzaG9Dbm1YUVF4M0t1UXVmeFQ2WGg1ajBvemQzamZUazJqY3JCM3dKYWVYTEZSa0MyZU9RYlhUVmhFMEg1SDlCYm5KU082SFNn?oc=5"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 21:13",
+    "headline": "Two Decades and a Dizzying Building Later, the Guggenheim Abu Dhabi Leaves Art to Visitors ‘On Their Own Terms’",
+    "summary": "For 13 years the Guggenheim Abu Dhabi existed mostly as a rendering. Related Articles After 17 Years of Shopping, the Guggenheim Abu Dhabi Unveils Its Collection After Guggenheim Abu Dhabi Opening, Stephanie Rosenthal Will Join Rotterdam Museum as Artistic Director The Guggenheim Abu Dhabi is the final major project of Pritzker Prize–winning architect Frank Gehry, who died last December at 96. “We think of the museum as an organism,” Köchling said.",
+    "entities": [],
+    "link": "https://www.artnews.com/art-news/reviews/guggenheim-abu-dhabi-review-frank-gehry-1234810348/"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 21:20",
+    "headline": "Richie Stephens celebrated during Miami’s Art Basel Week - Caribbean Life News",
+    "summary": "Richie Stephens celebrated during Miami’s Art Basel Week Caribbean Life News",
+    "entities": [
+      "Art Basel"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56MjdNX3VFcFdocUVCYVBobEt3Uk9Nc2NXRUU0ZUctMURmTGxWWU1LLVR4QlRKTDFHSDhSZ2xTV3VrT0hDYWozcFA5ajRRN0pZbWx2cFFPTUVVNkswUmFJWHBYMU0td01zOVNMeHNpdS1QTkhJY0E?oc=5"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 21:59",
+    "headline": "Emmanuel Macron Sacks President of European and Mediterranean Civilizations Museum",
+    "summary": "French president Emmanuel Macron today fired Pierre-Olivier Costa as president of the Museum of European and Mediterranean Civilizations ( Mucem ), according to French daily Le Monde . Costa, specifically, was called out for sexual harassment and for preferentially awarding contracts on behalf of the museum, going against fair competition regulations. In 2025, an employee filed a formal complaint of sexual harassment against Costa, and unionized staff at the museum published an open letter…",
+    "entities": [],
+    "link": "https://www.artforum.com/news/emmanuel-macron-sacks-president-of-marseille-mucem-1234765769/"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 22:07",
+    "headline": "‘DadaBetweenLanguages’ Traces Linguistic Rebellion - Frieze",
+    "summary": "‘DadaBetweenLanguages’ Traces Linguistic Rebellion Frieze",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTeEItYlhwMjRoZHZrWGVCLVpBYW9ZM0xPNHRTaDhJaTRwbGdjZ3BITmVXQzJtNnlGOGNqRms0UmttSzVsb2N3Z1RoM3ZLN0FEWWRaX3o5VU9GR0pBdUF0TFBfQnU5c181bEJ6SW1CVFUxb1E?oc=5"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 22:07",
+    "headline": "Tiffany Sia Exposes the Mechanics of Narrative Control - Frieze",
+    "summary": "Tiffany Sia Exposes the Mechanics of Narrative Control Frieze",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtOHZ6X09MMHJUeEd3VnROMnhITzVPdkRTci05bWJ5UWtETU0yNzRPbG1EaGlwUmEwd1VQazVqS1R5anhSQjhVa0JWZTJzckdYVFhvSQ?oc=5"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 22:26",
+    "headline": "The most remarkable debuts at Miami Art and Design Week 2026 - Yahoo",
+    "summary": "The most remarkable debuts at Miami Art and Design Week 2026 Yahoo",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYXJTbDBSVlZJXzVsdkc5WElEYXdEc0pBMVZMNG9jMTI5VWhjd3l2bHRUdWxYaERoSzBsMnFMWTB6SHQyeGxtLVVlV200bW9iQWVMWUZOa0M4Mkw5QTdxdDRPMGg4MUJ0T2laOGxfMFVwMFFMVmxmbmN0VmtadEJ2azZNQS1DaWRIZU16NG9zUVVnNFNsakRxR1JBYlQ4UVNpbUlkcFc3RHlxZw?oc=5"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 23:05",
+    "headline": "Does the ArtWorld's Business Model Need an Overhaul? - The Art Journal",
+    "summary": "Does the ArtWorld's Business Model Need an Overhaul?",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUtTSkdDSUk1Q09hZ1IzbDh0RUxiaVBiNjJqd0Z3S2RNUi0xOVd0QkhEZUN0bml3eUo1V04xNWozcGJjNnFUUUlnb0toTDZKbVVnQ1VDa1hvclFQQ2xOWTFOQVkyTTZXaUR5U0xTSnQwbXhyUWl5aWdzYW1BZW5RQTd6WmNGc3I3X18wekhXdVhNN2M?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 23:19",
+    "headline": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribution",
+    "summary": "But it hammered for only €2.5 million ($2.7 million), or €3.2 million ($3.4 million) with fees. Sotheby’s has contested those claims. © 2026 Art Media, LLC.",
+    "entities": [
+      "Sotheby's"
+    ],
+    "link": "https://www.artnews.com/art-news/market/saber-sale-sothebys-doubts-napoleon-attribution-1234810452/"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 23:19",
+    "headline": "Germany’s Federal Government Returns Nazi-Looted Drawing to Original Owners’ Heirs",
+    "summary": "Hermann and his wife Adele had three children: Eva, Kurt, and Sonia. After Hermann’s unexpected death in 1902, Adele inherited his inventory, including the von Menzel drawing. © 2026 Art Media, LLC.",
+    "entities": [],
+    "link": "https://www.artnews.com/art-news/news/germany-returns-nazi-looted-drawing-to-heirs-berlin-dealer-1234810447/"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 23:19",
+    "headline": "Germany’s Federal Government Returns Nazi-Looted Drawing to Original Owners’ Heirs",
+    "summary": "Hermann and his wife Adele had three children: Eva, Kurt, and Sonia. After Hermann’s unexpected death in 1902, Adele inherited his inventory, including the von Menzel drawing. © 2026 Art Media, LLC.",
+    "entities": [],
+    "link": "https://www.artnews.com/art-news/news/germany-returns-nazi-looted-drawing-to-heirs-berlin-dealer-1234810447/"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-11 23:28",
+    "headline": "Andrew Skate x Vans Era Arrives Weathered for Art Basel Miami - KicksUnderCost",
+    "summary": "Andrew Skate x Vans Era Arrives Weathered for Art Basel Miami KicksUnderCost",
+    "entities": [
+      "Art Basel"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40YWQtZ09SaVhmS1lReUpQUnlRN1pUMjhrT0d5Vlp5NkNMMUthSkdTZnZjQzNMd0huUG5CMHBwNDZfd2tXSTNKREp6aWhKWHpLbzNHTHZpZm54Z2hPekUzSU5pbmxrMWxwanhPTHFQSnpKdTJ4Z3VIUw?oc=5"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-12 00:19",
+    "headline": "Stephen Shore Elucidates His Most ‘Unhinged’ Theory of Photography [Video]",
+    "summary": "Shore’s The Mental Image , published by MACK, records a tradition that “was handed down verbally among photographers for decades,” but that “no one wrote about, because it’s not logical… and no one wanted to seem like they were a little unhinged.” “But I was concerned,” Shore told the audience gathered for an Art Week event put on by both Art in America and the New York Public Library, “that when my generation died, this tradition—which started at least around 1900—would disappear.” Related…",
+    "entities": [],
+    "link": "https://www.artnews.com/art-in-america/features/stephen-shore-unhinged-mental-image-nypl-1234810360/"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-12 01:34",
+    "headline": "Art BAEsel! A Curated Collection Of Mesmerizing Muses Who Made An Impression At Miami Art Week 2026 - Bossip",
+    "summary": "A Curated Collection Of Mesmerizing Muses Who Made An Impression At Miami Art Week 2026 Bossip",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa0NPTTlCZnBKc1U4dXkzOFJmTkpHcFZ3WlM3c25ENUlYeUZGbExUWHNYTUtaS1R2ZWk1UHZFX05aRGNkX1gyVHFReFdBNm1WSW03TC1xZWxyZm5uNC1LN01Xal9ibHpkU3JOcV96OHRTSVUwNk1IWldCUXRwY1VXQUl5NXlVRURF?oc=5"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-12 02:00",
+    "headline": "Frieze Abu Dhabi: An emirate with ambitions to join the big leagues - L'Orient Today",
+    "summary": "Frieze Abu Dhabi: An emirate with ambitions to join the big leagues L'Orient Today",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbHNDbVBoNmR1MGstT3dZMG16ejZseEhfWW9DUGtPTXFwYUp0UEFYQjEwWmxiMm1rYk8xaXI4cnhRQ0NPYTRwUkhlSmNBeWpjNS1ValRRZmJ0WXJnU1ExOXBvYkhyYkRNX3dEWFQwYTdMeWk4MXRjc1ZZSmdZZXBTZEFKRmRHVXN2UkRLQ19zbUZYYk5wdzRTY0t3N2pOallkTTB3NldEbm5zSDlPMkFDV1pOVW9jY19ISmJZ?oc=5"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-12 02:40",
+    "headline": "Your Guide to Scottsdale Ferrari Art Week 2027 - phoenixmag.com",
+    "summary": "Your Guide to Scottsdale Ferrari Art Week 2027 phoenixmag.com",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUhVc3ZyVjBHcGlSSGE0bmNHcWV4c2hkSWMwVmtQYWVOR0xfY0Q5LW9sNlhRVXJCRUNucVpqR1VBZEFTT1VqVXpsTnMyUHpBcHBmNVNHWGdwRlF5d0ZvdFBKOWc5bFlBcUNjRDUwVDRYei0wMEpjUzBRU0t2UjJBWXRuY2xsTjBtWDBmTjJn?oc=5"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-12 05:59",
+    "headline": "Ceramicist Mercedes Lucy : ‘A super playful house is a survival technique’",
+    "summary": "In her Margate home, every room is an adventure: different colours, hammocks swinging, a ship sailing above the bathtub and hand-painted tiles on stairs, splashbacks and surfaces",
+    "entities": [],
+    "link": "https://www.ft.com/content/401ba50c-ecba-4ffb-ab71-084e6a09b1de"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-12 05:59",
+    "headline": "Herzog & de Meuron’s Memphis art museum makes a virtue of modesty",
+    "summary": "Warm timber interiors and generous public spaces reflect the architects’ emphasis on civic life over architectural spectacle",
+    "entities": [],
+    "link": "https://www.ft.com/content/953de800-1723-43c2-9c6c-92baee4a651a?syn-25a6b1a6=1"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-12 05:59",
+    "headline": "How to invoice a military-industrial complex",
+    "summary": "In their new book, Crofton Black and Edmund Clark find the true horror of war in the overwhelming and the mundane",
+    "entities": [],
+    "link": "https://www.ft.com/content/f356f422-7d88-4699-abac-184790fd7f29?syn-25a6b1a6=1"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Galleries & Artists via friedmansammi on Inoreader",
+    "time": "12-11 16:49",
+    "headline": "\"Richard Avedon: Hollywood\" is on view through December 19 at Gagosian, Beverly Hills.",
+    "summary": "\"Richard Avedon: Hollywood,\" a presentation featuring more than 120 photographs spanning Avedon’s career of over half a century, is on view through December 19 at Gagosian, Beverly Hills. __________ Installation video, \"Richard Avedon: Hollywood,\" Gagosian, Beverly Hills, November 4–December 19, 2026. Artwork © The Richard Avedon Foundation.",
+    "entities": [
+      "Gagosian"
+    ],
+    "link": "https://www.youtube.com/shorts/yf_NZ7z9-wM"
+  },
+  {
+    "cat": "Market Trends",
+    "src": "Galleries & Artists via friedmansammi on Inoreader",
+    "time": "12-11 21:41",
+    "headline": "Julie Curtiss: UNREAL | Gagosian Quarterly",
+    "summary": "Taking inspiration from her life in New York City, Julie Curtiss’s new paintings explore surfaces, precarious realities, identity, control, and aging. In this video, the artist addresses these preoccupations from inside her exhibition “UNREAL,” presented at Gagosian, 541 West 24th Street, New York, from November 10 to December 19, 2026: https://on.gagosian.com/4Aovapa __________ Artwork © Julie Curtiss; video: Pushpin Films #JulieCurtiss #Gagosian",
+    "entities": [
+      "Gagosian"
+    ],
+    "link": "https://www.youtube.com/watch?v=QQ_0lTqViY8"
+  },
+  {
+    "cat": "Market Trends",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-11 22:38",
+    "headline": "24 Best Bluemercury Gifts for Any Beauty Lover on Your List",
+    "summary": "A good makeup gift looks like a cache of jewels waiting to be admired. These picks aren’t basic lotion and loofah gift baskets, though—they’re thoughtfully curated choices. The Best Eyebrow Pencils for Older Women Create Natural-Looking Volume and Fullness These ’90s Perfumes Are Primed for a 2026 Comeback Experts Break Down the Best Eye Makeup for Hooded Eyes Fresh, Flushed, and Featherweight—The Best Blushes for Mature Skin Restore Radiance © 2026 Condé Nast.",
+    "entities": [],
+    "link": "https://www.vogue.com/article/best-bluemercury-gifts-2026"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-11 22:38",
+    "headline": "We Shopped the Barneys New York Costco Partnership",
+    "summary": "Barneys’ famous sample sales attracted blocks-long lines and brawls over Proenza Schouler dresses and Prada jackets. Of course, the sample sale was just one of the many storied aspects of Barneys New York, the legendary retailer that unceremoniously shuttered in 2019 . The Barneys display at the wholesaler Costco.",
+    "entities": [],
+    "link": "https://www.vogue.com/article/barneys-new-york-costco"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-11 22:54",
+    "headline": "Nasr Starts Pursuit of a Fourth Straight Rolex 24 At Daytona Win - IMSA",
+    "summary": "Nasr Starts Pursuit of a Fourth Straight Rolex 24 At Daytona Win IMSA",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcmFOR3cwS2o5MVNLeFktbGRuVjRQWjlaZWgxTjVrS2NESjlXMndHQWJmMFJfVkZVM0d6T1JMN0J6b0g5dlFpRGNiSHJBRVEza21VNEl3Q1RLUHhFMnhpY2ZfeF96SEo2RUpzMDJMZVhUanVmeTVFdmg1ZU1YZHpGZHh2OU9vVld1anFfNXVmQTh1QXh6YjkwaHFBNGVIck5SX283ZlUxR0FXU28?oc=5"
+  },
+  {
+    "cat": "Market Trends",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-11 23:06",
+    "headline": "Statement Earrings, Little Silk Pouches and Shimmer! What Vogue Editors Are Wearing to Their Holiday Parties",
+    "summary": "I love this mix of silk and satin for holiday parties. This holiday season, I’m wearing this Maria de la Orden dress styled with a burgundy clutch and satin heels. I love a ruffled sleeve—it feels dramatic and opulent, two things I look for in a holiday party outfit.",
+    "entities": [],
+    "link": "https://www.vogue.com/article/vogue-editors-holiday-party-dressing"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-11 23:06",
+    "headline": "Claire Foy on the Timely Messages Inscribed in Danny Boyle’s ‘Ink’",
+    "summary": "A veteran journalist in the largely male-dominated field, Jules, played by Claire Foy, is recruited by Lamb to edit a page devoted to women’s interests. Real women, real interests”—and that includes sex. “We need journalists.",
+    "entities": [],
+    "link": "https://www.vogue.com/article/claire-foy-ink-interview"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-11 23:32",
+    "headline": "Punchy Palettes: Richard Mille RM 75-01 Flying Tourbillon Sapphire - Prestige Online Singapore",
+    "summary": "Punchy Palettes: Richard Mille RM 75-01 Flying Tourbillon Sapphire Prestige Online Singapore",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWNEWV9JdEpPaTlTdk0zMlR3d3lBZEIyc2RxdFVaWUkxZzhYajVJVkxxMHZRT21IMERpWUFKakR6a1FLamtVQkRrSmdUVXFFU3Q2Q215V1Mtc08wWW9wUmE4OXYzYzRaQ2Noc3JIUXloMkFEdktmQ21mM3dwbXRfclhIbU03YXhibnJROG1qaHZCdTY0Tm8xczlROGo4MWtFeDFzRXJlWWlhOUhRM2w1VlNfZVFoc3M?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-11 23:40",
+    "headline": "More than a year in, Kering's de Meo struggles to gain traction with Gucci - www.marketscreener.com",
+    "summary": "More than a year in, Kering's de Meo struggles to gain traction with Gucci www.marketscreener.com",
+    "entities": [
+      "Kering"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX3BRR2dGM3lJbHo5c3FTVmlicnNzSllYN080ZWRuLXA3R2hLdTYzbllqOFEtZlFUZTZTTzNNUlozdzZ4TTVIdXk5N1BrVVZ6cFY5OGtPOENxbGM5OV9GaEhkRVFTNUlfVHN2X1pWdnhTelU5dFlhSjE5T0l6czE5ZjllaTlDVko4ZFpKR1RaQU5lVGppby1HZ2NVUlk2dlhKWXJYZW1VaEE0UDZ3aEJ5cEhzOXAtcGw0emdESUIwVEM5cG1X?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-11 23:57",
+    "headline": "Scott Brash repeats as Rolex IJRC Top Ten Final winner - The New York Times",
+    "summary": "Scott Brash repeats as Rolex IJRC Top Ten Final winner The New York Times",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVG1paW81YWhUb3FzU0ZaYjF0clJLVG8xUVRESWZ5WVJHM1RRVWptWVFlSzBQWUg1aXFfZGtoZDdmenJ4QWJVamEwdHY0OHViNU5adUhtbWF4VkdoX0I5WkF1eFI2SUZZenpza2RUdXUxUkktTnBzU1lmRXd0SnRIMkZiR1I5Y1M4Z2RnWDBKRnpGQnJXSzgxZXM1U0xVWVdJN012VmZSa28yRW8?oc=5"
+  },
+  {
+    "cat": "Market Trends",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-12 00:11",
+    "headline": "8 Best Brightening Serums of 2026 to Deliver Radiant Skin",
+    "summary": "Glass skin might be buzzy, but the demand for glowing skin has persisted for centuries. “Like most skin-care products, brightening serums require consistent use to see results, which can take several weeks or even months.” First, seek out a serum with a strategic combination of ingredients. “The best brightening serums contain a blend of exfoliating ingredients, pigment-blocking ingredients, and antioxidants,” says Dr.",
+    "entities": [],
+    "link": "https://www.vogue.com/article/brightening-serums"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-12 00:18",
+    "headline": "BIMTECH's PGDM-International Business Programme Hosts Hermes’ Dialogue 7.0 on the Future of Globalization - India Technology News",
+    "summary": "BIMTECH's PGDM-International Business Programme Hosts Hermes’ Dialogue 7.0 on the Future of Globalization India Technology News",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRTBBMDR3VVd5UFBlUXZYRFRSY2gxRXdIQ0pzZE5UMU5LYUN2NVBEdlVJSlhTUi0wN2YtY2h5MldPbHRGN0VUS1ByY0NCX0owUGxkTV8tV0xTWlZNcjYwbTFNNWQzMG1UVVFlMmxobFBMU1djVV80bkdLZVpNZnVvQkRtTjhvZU1xOTJqRXF1UkRvSHBfVEFPWFVDWkNlNmIyb3hxR2liUW9TZVhBOWNydkIyU2FBT1dMMVJ1WVppY1lvdUVFLXhwSDlDUV9IVzBz?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-12 00:35",
+    "headline": "KERING System Expert - Kering",
+    "summary": "KERING System Expert Kering",
+    "entities": [
+      "Kering"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tcVVxZUlndmJ1VW1vNVVtdE12c1lacHJ6dkZrQXJTU3pVek05SDNYM2dqaEN3amZJbE9kckh0TGdsazZCRGlfdnRHMlk2aXc3ZU8xSUtoakloWTFidnhzck9lYjZHalR5NTJKNEd0ZFFoUXYxWC05Z1g1R3k?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-12 00:56",
+    "headline": "Why riding a Mustang at Daytona gives Campbell a leg up in his fresh start with Ford Racing - RACER - Racing News",
+    "summary": "Why riding a Mustang at Daytona gives Campbell a leg up in his fresh start with Ford Racing RACER - Racing News",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUG04eVBBQk8ySGN2eHJPYnNGZHdlaDlCUTNfbFRZRnVyZVVORmhXNndtelphYUdyTVpNdFFxX3NsaUdGbEtmaHZ5c0wybW9XREJNNGJaU0ZKODhzRXBRV2V4eTRMRkZ4dFVIMTNXQXpQamhzeFdPY0RnZG1CT2dZV3A4a2dURDFrS3RFM3lQZTRpdzNZQnJ5UlJZNEZya0I1ZjA5d2VOeGVEZV9ZRlpFb2RtQXpramVRUUFtV3IxWE1KWjNKM1dIT1JtVnhZdw?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-12 00:56",
+    "headline": "VIDEO: Hello Folie and Scott Brash unbeatable in the 2026 Rolex IJRC Top 10 Final - World of Showjumping",
+    "summary": "VIDEO: Hello Folie and Scott Brash unbeatable in the 2026 Rolex IJRC Top 10 Final World of Showjumping",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcUhFaVhnMXhrRHA5SWt4N2xwaTRLWmlDdktNOGU0Vlp6SnJjTHB3MlJ3N25DdXNwOURKWmVqYjdaV2dPcGJMOG16amFJX011VzV0NEdYOTZTR3h1OGQ5QlQ5MTVud2IwZzZZX05McHlidEZWVDdtSGpKWFVGRHhtdS1kTTY1SjA0OWVRdEo5U09idnk1Wk5JblNvb29tOG05TUhBTW5VT2Z5aTRzTFEtOV9IWnk3WHlGTEFWNW53M2FZczR5bTZDOUFBVjBGMllqZ0oyRWVCM25wY2dj?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-12 01:15",
+    "headline": "Best Personal AI Agents in 2026: OpenClaw, Hermes Agent, Gemini Spark and More, Compared on Memory, Security and Cost - MarkTechPost",
+    "summary": "Best Personal AI Agents in 2026: OpenClaw, Hermes Agent, Gemini Spark and More, Compared on Memory, Security and Cost MarkTechPost",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nc0dpa1NLeUJ6cjdlcDFHekxYLXZqMWxYY3ZwVnRFMVlmQWZoWU5NUkJKd21nSUdwVXk2YlJoQUNhandPT0E5aG5HVVRaaGUxR1lnbzZNNk5BTVlEVjlHNDdTVkZkbXA1eGtaa2JOR0lXajRVczRQZQ?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-12 01:15",
+    "headline": "Federated Hermes Premier Municipal Income Fund declares dividend - Yahoo Finance",
+    "summary": "Federated Hermes Premier Municipal Income Fund declares dividend Yahoo Finance",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVDNqbTFubHN1MEotNGx3d0QyaGh2aE9yazlLR21mZTdyVUxpbjBudmNFc2ZtWHgxaWJpSDdObFRFRVRoM0xtbHgwSGV0SEZlc1NyVUttWmU4SUJLWER2OWp0T01HcWhuNFlXUkhvbXJHYnpuOHlXRndzbUJYMERyTHRsbElmSldIYXdTRnRMV2ZieDJlNXI4MWVpZ3IyZ2VpNzBVdUxJNmtxdw?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-12 03:08",
+    "headline": "Boston Public Library Unveils Hermes Mural Right At Marathon Finish Line - Hoodline",
+    "summary": "Boston Public Library Unveils Hermes Mural Right At Marathon Finish Line Hoodline",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRmZBczlwUnA5ckUtYm1vNVNXSUhJYkdMbDRkWE96X2FQUEN6Nk1GU0xBOFRZY0g2OWRjdkVEZXRiY2J4R04tLTVKcWxCVTR0V1pqVzg2cDR3U1phT0hLVWEyYko0b1V1c3N2ejRGbFRvQ1czZzg1ajlGX0t0NDQzR1RwM3hDbU1icmdXdjhaSUUycUVQOHpKV2J6bUlUSDJCMzNEcQ?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-12 05:10",
+    "headline": "Scott Brash Takes Third Rolex IJRC Top 10 Final Title - Horse Sport",
+    "summary": "Scott Brash Takes Third Rolex IJRC Top 10 Final Title Horse Sport",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONEUxVHhsYTlUbjhOclcwaktZbGpVRTB4WHFrcnVnMjFFTFRQNlBORVNaNzQzdXhjdnpjRUlScjlMeXpzdlRBNzBIODN5M0lMbUJOUzBMMHlFX3NjUzhFQ3hvVDdyc1pNLVJ6Qy1DaDdPQ0x2akZEZFNkTUZQNjZKZXp1Q1ZBeTBiV0t3eTM1a1NBUQ?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-12 05:20",
+    "headline": "Kim Kardashian and the $87,000 Hermès Kellymorphose - KarloBag.eu",
+    "summary": "Kim Kardashian and the $87,000 Hermès Kellymorphose KarloBag.eu",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEUzaWpqSmcwWFF0NlVIRElRRkowZ0laUU16cFFkRDkyNkU1OEJ4QUFaMjBFcWlJTlJ6eGhKeVcwNnkwd0xSa2J1VkVyNUx5Y29KbjNia1lhRUNZZTl1T1dmT1lFenMyUHBBbTJ5YkFqeS1SelM2RGpMNnZGNzItT1BjMkdOcHQ2R3FiTXlzOW92SHc1R1MtTGlkcEdMOVZmZ2o5dDRZa1Jpam5ZcXRBTlJaMm5NcDU1UnZBWXRaZjhKdw?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-12 06:16",
+    "headline": "Rolex's New Watches 2026: Every Model Launched This year - The Hour Markers",
+    "summary": "Rolex's New Watches 2026: Every Model Launched This year The Hour Markers",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jWE56SmJJRHVYVHRzWUwxTm1VWGQ3S29vUG9oNzZ3bHA5R2dCMmpCNWFGcXN2YXp5U2lhNmNPU3dITHlMMWp3QTNMbHlLOHFFTWJlZnc3bFBBNTlvWGZETVdzQy1odWVlUTByWUkyek9pcDYwZ3J3?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-12 07:28",
+    "headline": "John Hermes Obituary (1949 - 2026) - Bloomington, IL - The Pantagraph - Legacy | Obituary",
+    "summary": "John Hermes Obituary (1949 - 2026) - Bloomington, IL - The Pantagraph Legacy | Obituary",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ2tBY2tLbERrSS1mMHhia1YtT3ZZNzNBVlVTNjIwLXhSNDYwZ1p1WUVvN0c3cV9KeHNkNDJfc09YZWp0aEVsNUJSemltUUV1WVdaanVfNjlIVkE0cnp1bHBVSXQzZzRHMmdSclN0WnpIOElZM09INmd1aEhwa3RhTTdoR3E3TzkyZzVfMFpB?oc=5"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Museums via friedmansammi on Inoreader",
+    "time": "12-11 21:50",
+    "headline": "Recent acquisition to the BDA Museum - Nature",
+    "summary": "Recent acquisition to the BDA Museum Nature",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13eG1STEJnRFVrWEVpQmdoLXdYc2diVEpmdjRkMkhOQTBpcGM2RGF5U05kYk1JLTFYa01DY2hPUEwwWG5vUjdvLWhiMzB3SVFOS1plUTRweFdsRkFpOUE?oc=5"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Museums via friedmansammi on Inoreader",
+    "time": "12-11 23:25",
+    "headline": "What happens when you bind a book with shattered glass?",
+    "summary": "Explore the surprising ways Surrealist artists pushed the boundaries of book as an art form in our latest How to See linked in our bio. Subscribe to get the latest videos: http://mo.ma/subscribe Explore our collection online: http://mo.ma/art Plan your visit in person: http://mo.ma/visit Commit to art and ideas. #art #museumofmodernart #moma #museum #modernart",
+    "entities": [],
+    "link": "https://www.youtube.com/shorts/LWsxn0mgN_0"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Museums via friedmansammi on Inoreader",
+    "time": "12-12 03:17",
+    "headline": "Carol Bove | Exhibition Overview",
+    "summary": "Artist Carol Bove approaches the rotunda as a sculpture in its own right,; subtly activating its distinctive geometries and open sight lines, which allow works to remain visually connected across levels. Carol Bove was on view at Guggenheim, New York, March 5–August 2, 2026. Learn more: https://www.guggenheim.org/exhibition/carol-bove",
+    "entities": [],
+    "link": "https://www.youtube.com/watch?v=KzrbrJUmYsQ"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-11 22:14",
+    "headline": "Christie’s celebrates its 260th anniversary with sales totalling $8.5 billion - Il Sole 24 ORE",
+    "summary": "Christie’s celebrates its 260th anniversary with sales totalling $8.5 billion Il Sole 24 ORE",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWF9yRjdBei12ZVRBcGFLUGhYSEtBSHViUnl1MGlWQVlQYlROdWZldE8yUjRsWGs4d2cyZlJNTmYwTjd5cEIzSkhneWNJb1NkRWR2eF9ZUEhUZEVMWDljbkNyWnFqY2pqUFZxRmV5MkFEWjdRTGZRSF84VUJnZzczWklTWWJtMzFRZERhRGUtQlA4cW9aM01GS09xU090cmRQbDRRRW1OM01IS0xHRnFGTjRNSll0Tl9zamdaZ0ZyOA?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-11 22:27",
+    "headline": "Kevin’s Iconic Home Alone Hat Is Going to Auction at Sotheby’s",
+    "summary": "Discover Kevin’s Beanie from Home Alone at Sotheby’s. Explore the auction ►► https://www.sothebys.com/en/buy/auction/2026/kevins-beanie-from-home-alone?lotFilter=AllLots Still haven’t subscribed to Sotheby’s on YouTube? ►► https://www.youtube.com/sothebys/ #HomeAlone #Sothebys #MovieMemorabilia #ChristmasMovies #FilmCollectibles",
+    "entities": [],
+    "link": "https://www.youtube.com/watch?v=Zru2mxx6NMM"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-11 23:09",
+    "headline": "Watch Christie’s CEO Brennan on $8.5B Haul in 2026 - Bloomberg",
+    "summary": "Watch Christie’s CEO Brennan on $8.5B Haul in 2026 Bloomberg",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTVoT1E2TW1BLU9pMFNRYjY3RHVpRzNjd2pXMDlacEVoNEc4LXloc0RvM0ZaalFYbHBEb0RnWWcwZHgzMHBsUVRHdVBYc0lFX2ZMeUZpOG9NR0hYVmg0TENPUGljaks1aEtGNHJfVkZRUDRiS25UQlBtUFBYUnpLX05fTE5iaG14T240UUNfaGUwUlJRX3dKWi1JZ2czSE0?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-11 23:32",
+    "headline": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribution - ARTnews.com",
+    "summary": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribution ARTnews.com",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVzNHNGtRUktaU0MyVXBBZU1fV29uNHpCZF9SQWkwMWtSa2laZGVoc3JZRTV2Y0psM3lyVV9fMzdDaHBtSmUyTmZnajVkQ3NfcDMwSW0tNWJmQnlDWkNsVU96eHhWN3hBVFVMY09XMkszamtadXFURVMwSTd2SDJCZ0w3aldaUjhYQXRYQzZTSGI1QzNKdlp2LWFpUUtDT3ln?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 00:04",
+    "headline": "Christie’s $8.5 Billion Total Is the Highest in Its 260-Year History",
+    "summary": "Koch Collection ($159 million), the Peter Simon Collection ($157 million) and the Jim Irsay Collection ($105 million). Christie’s Private Sales also had a record year, reaching $1.9 billion, up 32 percent year over year and representing 23 percent of the auction house’s global total. Christie’s Luxury department, including Gooding & Christie’s, achieved $1.3 billion this year, a 22 percent increase over 2025.",
+    "entities": [
+      "Christie's"
+    ],
+    "link": "https://observer.com/2026/12/art-auction-news-christies-2026-record-sales-85-billion-art-market/"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 00:06",
+    "headline": "Princess Diana's 'Revenge Dress' Fetches Eye-Popping, Record-Breaking Price at UES Auction - Upper East Site",
+    "summary": "Princess Diana's 'Revenge Dress' Fetches Eye-Popping, Record-Breaking Price at UES Auction Upper East Site",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3d3TU84WURaRzNOUHRSQTRBZTRJSloyeUJtQURhckZXZG81amxZWmlsRVJKYVBETVFpdW12eUFJM0xNc3VPWlVGNVRGNk10N1pJUjFzRVRnejg4MjBkUFBxZzh4bC1GYkt4NU4taWJldjFYc0Z2ZUpQZXpmcWV4YTNMaFFmUUY5LWFnT0V6X1FhbkxHYmFIdGhUS0M5Rnc4QmRsZ3J0Z1VOc21MalZSNG1WMVlNSUdm?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 00:06",
+    "headline": "Christie’s $8.5 Billion Total Is the Highest in Its 260-Year History - Observer",
+    "summary": "Christie’s $8.5 Billion Total Is the Highest in Its 260-Year History Observer",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1V3T0JCMkQ4bFZxTk1uanhiRXpSOXRhYTB0NHlsMHJiMHZYREVFclp4VFZFWkhoR0k1NUVKYnhCbmlpeXRqclZlOEFQRm5DdTA1NkxNUk4yc2JyTnVwQjVZZFRWRG9KbFYtSjlFNDJKbDJ1aFZVZHFjUzcxMFQwbzFnOE1jbVFudllPVVV0eTFUb3NndXpsajFvcDU?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 00:10",
+    "headline": "Collectibles Earn Old Master Prices as Buyers Diversify - Artnet News",
+    "summary": "Collectibles Earn Old Master Prices as Buyers Diversify Artnet News",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10a3Q2S09JeUJwekh4alZhOHhMX3ZyMlFvRjhtd1VSc05lLWhVS3ZmbHhRLUozeWZkbW5ITUtQdW1Pa1dpM2puRnl3dkpsZHJrMEItSmQ2aXNkYjBKa2JvTERjWV9zSlJScUpReW5IZWZKNm9uLXhYcnFn0gGCAUFVX3lxTE9mZHBiVVZ3aDZlSnd2VWRiWVRUZnU2V09GaDNqZ2p2NVVCd2RwNmFMdTVnTHV1RF9XTWU3ZWpxVGotZjhIMC1BSi1BYnBaWWZON3VYR2NuN09fdnJoRjgtS25QeFlGNmRuNGpxMFZkZ29Ga05zMzcyRFhQOEhqZVNyd3c?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 00:42",
+    "headline": "Every Watch Tells Time. These Watches Tell Stories. #sothebys #luxurywatches #independentwatchmaker",
+    "summary": "What makes a watch truly extraordinary? Still haven’t subscribed to Sotheby’s on YouTube? ►► https://www.youtube.com/sothebys/ #IndependentWatchmaking #Watchmaking #HauteHorlogerie #WatchCollectors #Horology",
+    "entities": [],
+    "link": "https://www.youtube.com/shorts/fEpKNMCMteA"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 01:28",
+    "headline": "Napoleon sword sells for €3.16m but must remain permanently in France - BBC",
+    "summary": "Napoleon sword sells for €3.16m but must remain permanently in France BBC",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ORW9QVGh3WTE0c1U2ZVp0MTlZZ0cyLVRIT3BFeHB3RUc1YlpqQjZKX1dOM25GeHBiWlV5MzdqaGN4VU5JdmVzZUk4aThBS2pRR1FEZUVvRTNTQ1U?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 02:06",
+    "headline": "Hokusai work fetches record price for Japanese print in French auction - Japan Wire by Kyodo News",
+    "summary": "Hokusai work fetches record price for Japanese print in French auction Japan Wire by Kyodo News",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlVHl6d0JWZjlvNEZnSDFNVzZzYTNlVm9PaG5oZHdPMDVsQVE3NnlWZWZTeVZMMmhIRHRISlNCS1VkcDJWQVQ1eFNvcGFoOFBMYlRfajljLVdVQQ?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 02:06",
+    "headline": "Hokusai work fetches record price for Japanese print in French auction - 毎日新聞",
+    "summary": "Hokusai work fetches record price for Japanese print in French auction 毎日新聞",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91QWI0TGxISHEwbENha2Y2Z0haOHNPaGNrQmlYdDZVSERMd1RVSXozUWZEdjc4RHA3MGRwMzZUZGYyUTRnNzYtMXFKU1ZYUjZNMmEwQ3pMTUZ3REFjbmVUQXBNWDVZX2ZDbjlfSGNFYUdQNHc?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 03:12",
+    "headline": "Theatre Review: Agatha Christie’s ‘The Mirror Crack’d’ at Everyman Theatre - Maryland Theatre Guide",
+    "summary": "Theatre Review: Agatha Christie’s ‘The Mirror Crack’d’ at Everyman Theatre Maryland Theatre Guide",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaUF5aWdVNVJ1T3Q3Skt6LVg2azY5ZWZwN0NGTHQxVUFSSHVhX0QzVGNlZGtJdWw2ZXB3RE0zRTBLZkhVY1liVlZBSTQzeUVaRGl3SjVqYm53Y0Q2dEpYU3dFOVVVVlpmcE52WllYdTU4ZmNmeGlBamdmQlgxbmIzWXUzSHp4TE9xU1ZLeTYyMmh3TWgzNVhXbmdTM3NZR0tIakhZdjRlUHQ?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 03:19",
+    "headline": "Pac Heights manse trades $5.5M above asking, despite broader overbid cooling - The Real Deal",
+    "summary": "Pac Heights manse trades $5.5M above asking, despite broader overbid cooling The Real Deal",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeE1ibXI3cjB1YUlhQjJFd0gtbFR2VXFwMUpzbmFKUjV4eldzdkRldHRlZXVyNUlZVzFEemJHZGpIVGl6bzFaVGpTaG11cEduMTA4bWVRTkNjdUlvSXJWcUtWbTktSEtfUHNhX0pSUzcyM0pJa1JlSGZWR05RTVdxTHpzM0pwb2UxU09iZnphdXN1UE41blFxVQ?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 04:01",
+    "headline": "Princess Diana’s ‘revenge dress’ sold at New York auction for record-breaking price of USD 7.2 million - The Statesman",
+    "summary": "Princess Diana’s ‘revenge dress’ sold at New York auction for record-breaking price of USD 7.2 million The Statesman",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVUg1bWhDWS1Cd3k0dWxqQS04U0p6b3JmNTVqdndTWGEtZXd0YndCbWNwakZnTEVXVy1OYjVmbF91M1YyT3JQRlRUZmtfSEoybkp4NURYNFlhc2lSNXJyR3R4MjVrRHdKeHpuZTJ2ajl1MERSaGp2TndKMUZtMnAzZzNyanM3WGw1ZzlXLV8wc3NPamE0OGxqUlN5SHVISVI5UWpaZmJremVxd0JWSlprUDJ6S2FWd9IBuwFBVV95cUxOV2pJT09BdHdjVGhEZnlHbVhDUEQwTTdOM1QyU1FwdWktcEhnM25pMkl0NnFZNTZ5RDhJc3UxTkZHZS1qQ18wTWE1bWFhRUhfc0t6WGhQTGFqZGprczVrVDJ0eEZTdkVqcWFNRER1LWxNN01yWDltc0lLWVZxODhZNXNOTllIRU5RQ0JNanlXZ0lVR2kyNkVNQ19DMGs0VWg3QnBPblNQZVlCS2VjOHY4d2RUeUZlb0s2NEFJ?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 04:01",
+    "headline": "Pudgy Penguins Just Set a VIBES TCG Auction Record, and Its Next Trading Card Release Is All About Love - ComicBook.com",
+    "summary": "Pudgy Penguins Just Set a VIBES TCG Auction Record, and Its Next Trading Card Release Is All About Love ComicBook.com",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR0FpdThtNi13bVU3TWlJUDRKN3FrSjdRMEkwNWt1QVk2YmZKOEVYSVlwRXVWYlBtWjZablNjVXBWcTRCWFJQMUNsU2VVU2tRTmkzS0RFN3RQSjRoWUtWYU9pMlBfbEU4MEtjelh6WGptU1VZOUp5Y1RpdEJIbnNVeFgyU25obkNxaXBTQXhNazhKdlBtV05RcjY2dlFOMDVKekNiMW1PaWVYRWljSG51NC1XUU9qaExGT3EzaE5oR3JLS2NtaENkdWcxajVOaVNRWHprTG5HRnY1Rkk?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 04:01",
+    "headline": "Extremely rare 1971 Plymouth Hemi GTX that cost $5,607 brand new just sold at auction for 96x its original price - supercarblondie.com",
+    "summary": "Extremely rare 1971 Plymouth Hemi GTX that cost $5,607 brand new just sold at auction for 96x its original price supercarblondie.com",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uX0ZMRFZpQS1uVC1vV3Y1WWZaTmtRVE51b2FyRkhCSlRkS1I0Y285SFZMd25JazhtUlA2OWJjV0hqTlE1TFNjLUVia1UxbXc1TTJfRG1iS2Q0THQwVVZvWGs3UjNxNlRHUWNRdDN2QVVwRUdL?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 04:52",
+    "headline": "Princess Diana’s ‘Revenge Dress’ Bought By Chilean Billionaire—These Are His Plans - Forbes",
+    "summary": "Princess Diana’s ‘Revenge Dress’ Bought By Chilean Billionaire—These Are His Plans Forbes The Man Who Bought Princess Diana’s ‘Revenge Dress’ Says He Was Prepared to Spend Even More The New York Times Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?! NPR Princess Diana’s ‘revenge dress’ smashes record for most expensive dress ever sold at auction CNN T&C Exclusive: “Why I’m Selling Princess Diana’s Revenge Dress” Town & Country Magazine",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFAxeEpwX19VVHJyWUZRd3NmQTg2d3RrMU0zb2FCZU9lUTFSZDluMlZHd0ZZMmhFN2JhLXRIU1RqU3lQaVpkZElsYkwzazVoZkxBS3pUWHFQUU83U3hBdDNZS0RROE5KQTB1YTBiTF81Q25NSWY3YmJ2cHNIME1IN3E1VlRqRXFLeXZoVFRQZlVlUWk4MFVMdEJwSXlvWG1DT0xLWk14TkFFeDhnMTFTY29VY1FnZGtX?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 05:13",
+    "headline": "Doug Christie’s Tenure as Kings Head Coach Doesn’t Define His Character - Yahoo Sports",
+    "summary": "Doug Christie’s Tenure as Kings Head Coach Doesn’t Define His Character Yahoo Sports",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS0FZNWw4T1BCM0I3bmVNbWhPZHpiVkx5N2ExOHFkNlRoSDJieU5xc0ZOQ0RVUEEybkJvUFVUNFNPb05SclFiVUgzNEJyYUc0M3l2Z2dRaFl0MTZoUDAyNTVibUdTbURMeVhKNG9CMEJ0dm5jSEdtSUdCc2FTdkRoOV9UMzR1RTJMd2x5dg?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-12 05:33",
+    "headline": "From Bharat Bhavan’s Tin Shed To Global Auction Glory, MP Artist Jangarh Singh Shyam’s Painting Sold At ₹14.3 Crore",
+    "summary": "Bhopal (Madhya Pradesh): A painting by acclaimed artist Jangarh Singh Shyam from Madhya Pradesh was sold for 1.56 million US dollars (Rs 14.35 crore) at an auction. The untitled painting was made in  1987 when Jangarh Singh was living in a tin shed at Bharat Bhavan. Mayank, along with his mother Nankusia Shyam and brothers Manish Shyam and Japani Shyam, lives in Bhopal.",
+    "entities": [],
+    "link": "https://www.freepressjournal.in/bhopal/from-bharat-bhavans-tin-shed-to-global-auction-glory-mp-artist-jangarh-singh-shyams-painting-scripts-history"
+  },
+  {
     "cat": "Galleries & Institutions",
     "src": "Fine Art News via friedmansammi on Inoreader",
     "time": "12-11 00:26",
@@ -1274,641 +1875,5 @@
     "summary": "Eventually, a total of 540 fragments, representing at least 500 individual iron bars, were recovered—the largest assemblage of such objects ever found in Europe. While the destination of the Austrian iron is still unknown, the original metal bars were likely forged in Bavaria, where several prehistoric iron-production sites have been found. While similar iron bars have generally been attributed to the Early Iron Age (8th–5th centuries BCE), the Deinham bars have been radiocarbon dated to the…",
     "entities": [],
     "link": "https://www.artnews.com/art-news/news/sunken-cargo-2200-year-old-iron-discovered-austria-1234810132/"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 20:58",
-    "headline": "Giant Snow Globe Featuring Trump and Epstein Appears in Times Square",
-    "summary": "On Monday night, a 16-foot snow globe featuring President Donald Trump and Jeffrey Epstein holding hands appeared in Times Square . The sculpture inside the globe, titled Best Friends Forever , made its debut on the National Mall in October 2025. © 2026 Art Media, LLC.",
-    "entities": [],
-    "link": "https://www.artnews.com/art-news/news/trump-epstein-snow-globe-times-square-1234810131/"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 21:53",
-    "headline": "‘Feeling Good’: Hailee Steinfeld debuts new (old) song at Art Basel party - Miami Herald",
-    "summary": "‘Feeling Good’: Hailee Steinfeld debuts new (old) song at Art Basel party Miami Herald",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWNHY1U1JsTkFUdlA0alBhZ2hsd1FUNW1LMTNXQ21SbHIwaXA3MEJOUHpXb1RFWDBtcDhuSUwwdk8xUjhpV2JzcTVKX1hCcHRHS210V3MzN0VIaHg1QU41eTRsUE1aQjlSRENPTkxUeUVSVHpESVRfdEpFSXlWalnSAX9BVV95cUxPRm9qMXZYaFQtMWFJcmYwOW5WbGJxbHo5RWdJVGp1cV8ySk40ZkI5SXo5S19BRnNqVzFsbkU2NkpFNXBnNnJCVW5fMDBOOXdYdkNRUWxQR19qNjhQMmgtOEc3Nk56dDRhbTV3TUlUZHAtVElsQ3NrdXMzT1ZWZGx3?oc=5"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 21:53",
-    "headline": "The 12 Best Beauty Looks From Art Basel Miami 2026 - Yahoo News Canada",
-    "summary": "The 12 Best Beauty Looks From Art Basel Miami 2026 Yahoo News Canada",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EVkFHRzRKUHR4VGI1VmhmX1NQaEk1WElPbUQ4aXd4cXB2ZUhtUGZ1clpDMEN4YUpmZTY4eFpibF9xSk5uUFFmRzF6dXVxU1hXNzlfYnNPVUROYjVRalJKVEFEVzNkcWdHYndjUWZWQzJxSzA?oc=5"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 21:53",
-    "headline": "Miami Dolphins Celebrate Art and Culture at Complex Family Style Fest - Miami Dolphins",
-    "summary": "Miami Dolphins Celebrate Art and Culture at Complex Family Style Fest Miami Dolphins",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM01RNWlPenQtbGpmSFV5Mkc3SXM1T1hPWk9kdUppY0VBYjctdmdXV2l3MEU3eEpGR1RkZHNWdzlKbmhIM2VLdzBreE9pR2ViMWliV2ZmNTFKaXJLWThaOFpVN1o4dEx6WFdFNElJN3FEam5aRFJtQmRFTXo2OWFkQkFmb2NXdDNYbUxrQm84Qkp2NW42WmtTZDJfcF9hVHc3V2pUcndpQQ?oc=5"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 21:54",
-    "headline": "Artists Feature Heavily in 2027 Sundance Premieres, Including Doc Tracing Curator Hzama Walker’s Purchase of Decommissioned Confederate Monument",
-    "summary": "Related Articles Jean-Michel Basquiat Biopic 'Samo Lives' Lands at Indie Film Studio Neon Christie's Notches a $145.9 M. Other art-related films premiering at Sundance at the end of January include Samo Lives , the long-awaited Jean-Michel Basquiat biopic starring Kelvin Harrison Jr. © 2026 Art Media, LLC.",
-    "entities": [
-      "Christie's"
-    ],
-    "link": "https://www.artnews.com/art-news/news/sundance-film-festival-2027-hamza-walker-bury-me-standing-confederate-monuments-1234810142/"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 22:53",
-    "headline": "Artist Cameron A. Granger Is the Latest to Cancel a Pioneer Works Show Over the Palantir Holiday Party",
-    "summary": "Another artist has canceled an exhibition at Pioneer Works . Related Articles Pioneer Works Founder Dustin Yellin Pledges to Give $85,000 Palantir Fee to Charity Pioneer Works's 'Unacceptable' Palantir Party Denounced by Dozens of Artists in Open Letter Now, artist Cameron A. © 2026 Art Media, LLC.",
-    "entities": [],
-    "link": "https://www.artnews.com/art-news/news/artist-cameron-a-granger-cancel-pioneer-works-palantir-1234810152/"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 22:58",
-    "headline": "Vogue100 Hosted an Al Fresco Artist Luncheon During Art Basel at the Four Seasons - Vogue",
-    "summary": "Vogue100 Hosted an Al Fresco Artist Luncheon During Art Basel at the Four Seasons Vogue",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY0QzQ0FhRUNXaDBQVDV4TnhfTXVZY1BlRXdUTjg1eEdHcnZvaVh4QWRyckJZenU1ZzdBWm9ReFNMMDNadXFtakVYNFlpWFROUkFxek9GY21XN3pVVTRuZC1SVjZEdUpfMFE4aFMxY0FZazdQcGY0MkplZTN5Nk5YX1BR?oc=5"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 22:58",
-    "headline": "The 12 Best Beauty Looks From Art Basel Miami 2026 - شبكة تواصل الإخبارية",
-    "summary": "The 12 Best Beauty Looks From Art Basel Miami 2026 شبكة تواصل الإخبارية",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnTFQzNFZlM21yVVZET0d6N21kUGQyTGtmamZ0anBYaENMNUJ3RzhBYU5tSHlyMkIwSkw0c0ZFc2tVWW5lV1BiM2g4ZWtyZDlHYnN3?oc=5"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 22:58",
-    "headline": "Best Hip-Hop Moments From Art Basel Miami: Fugees, Travis Scott, Gunna & More - REAL 103.9",
-    "summary": "Best Hip-Hop Moments From Art Basel Miami: Fugees, Travis Scott, Gunna & More REAL 103.9",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMDBGZGZoU29kOVRaRFVIQ3FnQncyVFo1WFNobVVuLXdNS18tUGp5bVozU25vUDNNa0lnaFRrbGZhSG5nWnNCNHdRck5uUEJvYlJyZkVjWTI2SGhJSFB2U0RZRVZlT3hpa3dFcC1MSG1yY3ZyNFA0OHlXa2NVLUJlZVpnWGtGZzFwdjdGbDJFRkltMkRzMk9waTRGeUkzOUhMZzF5RndoZVNYM1ZWZFFxRmF0c1hJcEZ6Y1pqdw?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 23:50",
-    "headline": "Collectors Seeking Stability Pile Into Old Masters as Christie’s and Sotheby’s Post Strong Results",
-    "summary": "With good reason: on Tuesday, Christie’s Old Masters evening sale brought in $57.48 million (£44.38 million), just above its £43.13 million high estimate. The following day, Sotheby’s equivalent sale brought in $101.5 million (£78 million), delivering just under its £81.6 million ($106.46 million) high estimate. Lucas Cranach the Elder’s Lucretia sold for $6.43 million (£4.97 million), above its £4 million low estimate.",
-    "entities": [
-      "Sotheby's"
-    ],
-    "link": "https://www.artnews.com/art-news/market/christies-sothebys-post-strong-old-masters-results-london-1234810160/"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 23:59",
-    "headline": "The 12 Best Beauty Looks From Art Basel Miami 2026 - InStyle",
-    "summary": "The 12 Best Beauty Looks From Art Basel Miami 2026 InStyle",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01SWtrc3dyLXN6aVJqbDluRVBaYy0ycXVMOUhPNHprbW1MdDlVMUdSZFUwZ3JlU0tMZlFpaFJ1ZkkwQUJ0dWlSQWpJWHVVYlNNVUpOMExqWVVSSDJSaXJhaDA1T1VVRHJQYzRVMQ?oc=5"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 23:59",
-    "headline": "Best Hip-Hop Moments From Art Basel Miami: Fugees, Travis Scott, Gunna & More - JAM'N 95.7",
-    "summary": "Best Hip-Hop Moments From Art Basel Miami: Fugees, Travis Scott, Gunna & More JAM'N 95.7",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjd0TGhDb3c5d0FyREMybXFlMjN5UmowMkU0VWtkVTZpMG1QNUtVV25LT2gzZG9pM1pmSllNZTJPSnFIUmwwUHlFMzF5eG1FcXREOTRIUVJxc20zZ0JDcHVzRU5QMEg1eGIyckNWd0JyUEdsbmViakVkZ2hncXlQT1lZOVFKMmZ4UGhqUEJTTTkxbnBBTWVtLXJoTlBBX2V0c1o0ZnU1Tk1HZTN5azNfSjRQREhCalNyUVF3?oc=5"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-10 01:54",
-    "headline": "Before Knowing the Story: Spinello Projects at Art Basel Miami Beach - Whitehot Magazine of Contemporary Art",
-    "summary": "Before Knowing the Story: Spinello Projects at Art Basel Miami Beach Whitehot Magazine of Contemporary Art",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqNC10ZFBQOWY5Y0JwTkJybEYzVGF3OUdPSFlCSU9IM1g5T1hRWE1malFGQ3Y3TlVmd0JweHh3UFllWDhiYTE5M3NDUktpX3dSX1NEVVliclRkcHVHMlZVT3A5cDFXSmVTVTFmOUVqZGd6blJ0M0E?oc=5"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-10 02:50",
-    "headline": "Best Hip-Hop Moments At Art Basel Miami: Fugees, Travis Scott, Gunna & More - iHeart",
-    "summary": "Best Hip-Hop Moments At Art Basel Miami: Fugees, Travis Scott, Gunna & More iHeart",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHVNWmFzNmgxZThFVGJjZ3QxeVRHUE9WWUYxa3hnd1dSay1fTGtjQ1BhalVnV0JMOHg1OGhhVUszZDBIOW00SWw4VGVpRXdnNGJuWTljeWlwMU9FSXRBV2dxRFYySlY2WDYyV2pDRGxlZHlnZWpOYkVoZV9iMThMbHgwczJZQU5yQ09xcTFhaWZfd0pkZ2R6UGJYRUNYNzB6cS1LNEcxcXFHQVJnMzg4X1V0bXN2QdIBvgFBVV95cUxPTFZrWkstVEpkSHY0OGNZRnZqelRWTGxtVzFla2Y3ak9HS1BtR2tGRk01QzBHVHZ3Ul9IVDVNcEU5Vlh0MmhFcUJoUk5NMnoxZnM2bmtfbFBNWXpaTEo0Vm1zNTE0clBuU2pmbU5pVEx3d0ZWYjFWQXYxUlpDQy1DaEZ1bl9ndGZQMWU4WlpEXzdZYmE0TUpSMUVPWVhCYUVsYWJSQzREVFRkbXE3Q0JqZnZJd2N5VjNOblJCaTVR?oc=5"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-10 02:50",
-    "headline": "Brandi Cyrus, Chantel Jeffries and Gigi Burke Celebrate Sushi by Boū’s Return to the Versace Mansion During Art Basel - buzzmusic",
-    "summary": "Brandi Cyrus, Chantel Jeffries and Gigi Burke Celebrate Sushi by Boū’s Return to the Versace Mansion During Art Basel buzzmusic",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRmk0T3dqT29RNzljR0N1QmNaanQ1czdrZG1KenlMX0s3UHh0bHRNaGFlV1dpckc2a1ZuRTVDaVNDbkNzXzFTZmNzU2hZWFhTQjhscGhocGhwVTdZOWk5TjgtSTY2MU0tSkhuYW1jVmFZUDNuY01TVW83WjJUX2tTWWRma1NPdkxKUlBfbWJmZWc2QmxVcFRVZGY3ZE5pc1ZXekxocU5CQXU5LWVuakJmVDAzRE1icDJCOEM5NmJnU3RjSVQ3MzhXcjh6MHowN1VXSnc?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 02:43",
-    "headline": "Style Edit: Richard Mille’s first watch designed for female athletes - South China Morning Post",
-    "summary": "Style Edit: Richard Mille’s first watch designed for female athletes South China Morning Post",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeDNoVWpjWXFBODlBaXVsWmJGMUtULWF5XzBPRVA1cEpOMXFWb1RSeGEwNFNIM1Q3OUxGWVUyQ1ZmdmhNakg3UWNiNjBnd3pfeUJyTkphYV9PR3ZvN1cyVnZiX1RmRDFMdDd0UzB6b1BDVk9iMFBLaGFjMXUxSW5ZeElzaFRyZDNsWDhYWUhyNlRjSDJMOVMxc2dsWDRBcGNZZHBfOWxvMnFkb0VrRzJYVlh1NW91Sk11SGxvZjVnS3h3U2ozZU5TZjdlbXJTSmtVU3R5aEFyU1drcWJ5cEZZNExfNTVRYlRNSnI0N0s5NHnSAfABQVVfeXFMUF9pc0pQcXM5VUlSUll5RXZMWkZmMEhDR1dlQ0RkN3JKVnFGc0NDY2Q5NWNYWnA5bmg0dUd5R3FwSld4WGFoLTlMS19tZ0JmTzdqQk5vdGVlaGFWMWVfRFRIM0h1ZWo5UXg1T0NhQzJVaWZxX2ZFMFdhUEd5M1JfTzNwN0NBM1Znb0NiaHhTaWp0bGxfY2tZSXU5azdHT1pxdlZLaC1pdlR5aE4zRlMzaVk5bW5FdWpVNXhtYzNQQmtqenFRbmZld1pnbGI5OTBXVk1UOVZpWXBYWDFIT0R5cTRHQ1VGb1dvb1RTYTVWc3pp?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 04:00",
-    "headline": "How reviving a 'grandma watch' could help Rolex capture the attention of Gen Z - Livemint",
-    "summary": "How reviving a 'grandma watch' could help Rolex capture the attention of Gen Z Livemint",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdFExN3l6WHBNTVh5NGQ4N3ZSbmhxM3M4akJUV1p3bEhDRzVzUlJyOHF6cTBlV1hCaGNFY1lLYTZ4QjFsa1RZd28wdmFHWms3aDAydExBNWxyUW5rMmtjVDZKSjYzR2JsSFZacDlhZ3BRYTFwdmJRWFVNbUZqNjl0dXZkNUJuY2JmTzdDUGJpbE1MTXk1dWdtMFVMWGI1cGxkeGthMTBSV2QzVUpjUHpLM3NDcmp4cEliYUpwd2I2VkloUzFkZ05iSFlDLUZ1dm4wMmJaYk5MVkoxZ9IB3wFBVV95cUxPS0RTYzdPSUVhR2ZkRXlBNjUtWWp1dEFwb3BNSkhDWlJfSkRTclZkZG5yLXJsSkc3X05XZ1h6RFpzYVRRUVlMbmcyMkNuVmdkOUFEdUNOMDFMbXk1TXgtUXBKeklTRnBWdndweW5JVUx5OUtUTXdkMEw1bEh4dGo0MlpNazV6T2lEMllCczF1X1NWcWZvQXdvZlRxTDdOZWpic3pRRUdqQ01yeVNVRDI5TTc5TnJvcGJOTm5LOXFmbnNBRUFvRjdzT1U4QWl6bDI3bDZOb0daZjBDRTV6aU9R?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 04:00",
-    "headline": "IMSA Reveals 2027 Full Season, Rolex 24 Entry Lists - Frontstretch",
-    "summary": "IMSA Reveals 2027 Full Season, Rolex 24 Entry Lists Frontstretch",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWUdNZG1CMzE1YWl4a2RoYk5CTVgxQy1iRHZfaEVvT29OSF96LU9hVmR1LVY3YjRlV1ZjSXBvdHAxRmRoNm5Ib2o4ajNWNVFBdVY4dHh0OWJqNWtoTEIyaHl1N2hVZzZqendOV1ZWUXIwQWJEckxMTlBPOUMxZGF2TzJRWHhuNnVleExjSTN4Nms?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 04:03",
-    "headline": "You’re a designer. You feel your designer was copied. What do you do? - The Jewelry Wire",
-    "summary": "You feel your designer was copied.",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSXV2X3ZNT3F6X2xxcVVEM0loQ0ZoU2ZuSlIxU2V6UEd5V2ltcmJabVpYcjU3MHVSZzJOOHZmbEFtTWFOeVJHMWhlbDNCT1FFX0Rab21xWEc5WkFxVHhkSmNUdTRpTW5VWXdDd1dNZXd1VlgzOHE3NU9fbzZCWnZiTUdEaw?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 04:33",
-    "headline": "Goyard edges Hermès to lead luxury resale value rankings: Rebag - FashionNetwork France",
-    "summary": "Goyard edges Hermès to lead luxury resale value rankings: Rebag FashionNetwork France",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSUVoZTN5ZTNWYjJmOVdmTXpObFZfWDA3bmdoNEhEZWtSZnlZTkIwWDNYT3RkYlowbTZnS20ybXh5M25tMWN6SmxZVkVrSkxCYXg2YktWaDBNVVZsVzFqLWd2WXpWeUFGVkhKcE9RdEVXZWZVYl9acW9kdE1PYVpuN0xOXzBsZ1VmQkRwZ2NOVkZ1UVA2aWFNMnAxUG52bDMycDFhcGlvd0Y1NHFoTDJj?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 04:41",
-    "headline": "From Pomegranate Waste to Fashion Resale, Five MENA Start-ups Win Kering Award - Yahoo Finance Singapore",
-    "summary": "From Pomegranate Waste to Fashion Resale, Five MENA Start-ups Win Kering Award Yahoo Finance Singapore",
-    "entities": [
-      "Kering"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS3JSVDVvd3F0cVBnQlA2UHE2THRlczdoX08tYlFqVXpYMHk0NnJVd0VTdnlzY1Q3S3FjRUdlcnVZb2RZek0zQTJmNUhJWUFTWXA4MUhWVXJJSGh3aEhtUFRqaUFnT25hUGFhb0xoLVdYYVlfblZraUwzZElacnpDMlpMM3d0RWlodW5hZUQ1dw?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 05:05",
-    "headline": "NBC Sports to Present Comprehensive 2027 IMSA Coverage Across NBC, Peacock and NBCSN - IMSA",
-    "summary": "NBC Sports to Present Comprehensive 2027 IMSA Coverage Across NBC, Peacock and NBCSN IMSA",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVTRIdTlUNldsOTB0WWF4c1RyLTJKWGQ1amxQS3d5bUhDLXkxbzMydlcwZ09OeVNTOE5aTW5jcFkzVEJHYlBYN0N4emxoSHR6cWE5TUJNMjFiN1hjUTRYTzM3Tzd2NkdNMDU3VTNDVHdhbVA2T3J0a1lwcXBvMGhyQnIwamRYQ1BnWTVpR0J6RVpiRkUySnVXREZYWEVmaUp0c3ZPSmM2RWpldG1HeGg2U3FTSDc5RG5iOURPZHl0bE9zRzV0?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 05:05",
-    "headline": "Verstappen Reveals Daytona Livery for Rolex 24 Debut - Speedway Digest",
-    "summary": "Verstappen Reveals Daytona Livery for Rolex 24 Debut Speedway Digest",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWWhsLXh5ZXltTkdjTEJqRVI4QUNRUU1GbGw4Nno5bjAwcXdOMkM2di1YaU9yOUNJR0dJRDVCMVdhY2hJTXEtdkZFbUphWktYNDg4bWVsUWR6Umx0eHZrWGdOYUxNSnFTQVU0UjF6Ymh5enN5ZTF6LUx1bG9OLXMxbWFWWW0wczFGTzM2bkRtTDNVanFERjU0bTBneVd4emlUZzFLM3lmVkZjWHR0di1qRUt3TGk?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 05:05",
-    "headline": "The female eco-advocates building a more resilient future - South China Morning Post",
-    "summary": "The female eco-advocates building a more resilient future South China Morning Post",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSk1pbVdUZngyaUpOSk82czRDY2JocmMybXcyb2wyZENXekpnc3JIejZnQl9DXzBTa3dYZ0lEQ3Z0LXJrZldpNU8wbGZRZTk2SDNLOW5xODV5MUF0emRaZThFV2ZMRk4wamZJVUs5NlM0cGpFMUFpcHlYOUwtV0hxWXlEczNJcm9BQTdGNUdyOVRLeXhpTkZHNlFDQ2NOeDJreG52V2xrZDB4a21pNlVyZjNDaENqNTJ4SGNYa0tLdlNvVHBPRUN5TWhWV1k3ZTlNZVhyclVjR18?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 05:05",
-    "headline": "The Best Watches Spotted On The 'Avengers: Doomsday' Press Tour - Boss Hunting",
-    "summary": "The Best Watches Spotted On The 'Avengers: Doomsday' Press Tour Boss Hunting",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR1RaQklWUHVxeUs2TXNpVndaekJYMmtieTRXY0lJT3BBbVk5MWlKVWY1ZDVpUTNwTUd4VTBFNFU2amhVWDZqZF82b0g4YlBKZDZ1dGFKa0hkdURxMEp5WV9JM25ScnNRYVFvRlhGeTI0Z1VqTW1yVXNLbkJmU0R1Yg?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 05:07",
-    "headline": "Italian court orders Richemont to reinstate workers, in landmark ruling - FashionNetwork - The World's Fashion Business News",
-    "summary": "Italian court orders Richemont to reinstate workers, in landmark ruling FashionNetwork - The World's Fashion Business News",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTzFDN1ltak1NczFiU241QVBYN1pCRC1Ma1VTaVVCcnhsbnpJMXJqUHNGd085VGZUcnY4LXB0MmI2eXNwU2xqMUF4QlVnQ29rUmhWQnQ3a2l3MjJuZDl6N0haeER1dldSSHI0N01QN2I1ZjFoZFdxMm4teHdPN2NoWTJDdzlHVDN5dzhKLVdabkFCeHBrZjlvek55SkFwbm1LZ2pnM290WmhlUmJHY1FHZjdCXzVUVGNDRWc?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 05:41",
-    "headline": "Gucci owner Kering enters Chinese pure gold jewellery market - The Straits Times",
-    "summary": "Gucci owner Kering enters Chinese pure gold jewellery market The Straits Times",
-    "entities": [
-      "Kering"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVRpaTdmY2dvRVlYZnY4UnBIMWZfbEllTEEyZDQ4Q09kUE5PcDBrVDFmMXRUaHdNdFJHQmdxdjNxbEgwdExlYVJ1X29mdjBwYW5pV1JtUzlPLUllaGRyakxnbVdoTF93UF9jS0lIN0MtSlUxRjZlSUZYZDVYMVpvRHk4QjVJUUMwdTNUQkRGMFczZHlfQVJ5cmVjZ0RWcUlCdmc?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 05:46",
-    "headline": "How to Turn Sporting Moments Into Fashion Demand",
-    "summary": "At BoF VOICES 2026, Amazon Fashion and Sports Europe’s Abira Chatterjee and Adidas’ Aimee Arana joined BoF’s Hannah Crump to discuss how brands can turn athletes’ cultural pull into sales and keep fans engaged once the final whistle blows.",
-    "entities": [],
-    "link": "https://www.businessoffashion.com/articles/e-commerce/how-to-turn-sporting-moments-into-fashion-demand/"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 05:46",
-    "headline": "Can Authentic Brands Group Be ‘LVMH for Everybody Else’?",
-    "summary": "As fashion’s biggest licensing company approaches $40 billion in retail sales, founder Jamie Salter makes the case that building a successful fashion conglomerate doesn’t require owning much more than intellectual property.",
-    "entities": [
-      "LVMH"
-    ],
-    "link": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-authentic-brands-group-interview-jamie-salter/"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 05:46",
-    "headline": "Another Day, Another Fashion Event",
-    "summary": "As event overload hits New York, brands are strengthening their activations and turning to other US hubs to drive social reach and build community.",
-    "entities": [],
-    "link": "https://www.businessoffashion.com/articles/marketing-pr/another-day-another-fashion-event/"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 05:46",
-    "headline": "What Fashion Investors Want in 2027",
-    "summary": "Investors are leaning into capital-light alternatives to full acquisitions such as minority stakes and licensing. Portfolio owners aren’t just considering which brands to buy, but which parts of a brand are worth owning.",
-    "entities": [],
-    "link": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-fashion-brand-licensing-minority-stakes/"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 05:49",
-    "headline": "Style Edit: Richard Mille’s first watch designed for female athletes - South China Morning Post",
-    "summary": "Style Edit: Richard Mille’s first watch designed for female athletes South China Morning Post",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX2lzSlBxczlVSVJSWXlFdkxaRmYwSENHV2VDRGQ3ckpWcUZzQ0NjZDk1Y1hacDluaDR1R3lHcXBKV3hYYWgtOUxLX21nQmZPN2pCTm90ZWVoYVYxZV9EVEgzSHVlajlReDVPQ2FDMlVpZnFfZkUwV2FQR3kzUl9PM3A3Q0EzVmdvQ2JoeFNpanRsbF9ja1lJdTlrN0dPWnF2VktoLWl2VHloTjNGUzNpWTltbkV1alU1eG1jM1BCa2p6cVFuZmV3WmdsYjk5MFdWTVQ5VmlZcFhYMUhPRHlxNEdDVUZvV29vVFNhNVZzemnSAfABQVVfeXFMUF9pc0pQcXM5VUlSUll5RXZMWkZmMEhDR1dlQ0RkN3JKVnFGc0NDY2Q5NWNYWnA5bmg0dUd5R3FwSld4WGFoLTlMS19tZ0JmTzdqQk5vdGVlaGFWMWVfRFRIM0h1ZWo5UXg1T0NhQzJVaWZxX2ZFMFdhUEd5M1JfTzNwN0NBM1Znb0NiaHhTaWp0bGxfY2tZSXU5azdHT1pxdlZLaC1pdlR5aE4zRlMzaVk5bW5FdWpVNXhtYzNQQmtqenFRbmZld1pnbGI5OTBXVk1UOVZpWXBYWDFIT0R5cTRHQ1VGb1dvb1RTYTVWc3pp?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 06:09",
-    "headline": "“We’re Not Thinking About Virality”: CMOs Talk Capturing Culture Today",
-    "summary": "JB: Culture moves really fast. The first is content that people really want to spend time with. Vogue : Julia, I want to talk about Camp Crew.",
-    "entities": [],
-    "link": "https://www.vogue.com/article/were-not-thinking-about-virality-cmos-talk-capturing-culture-today"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 06:09",
-    "headline": "From Aspen to Shanghai: The Brand Guide to This Winter’s Pop-Ups",
-    "summary": "J.Crew has two Colorado pop-ups slated for the winter season. Luxury ski brand Cordova is heading to Geneva with a pop-up at The Woodward, Auberge Collection hotel. Madhappy is opening its first permanent Aspen boutique.",
-    "entities": [],
-    "link": "https://www.vogue.com/article/from-aspen-to-shanghai-the-brand-guide-to-this-winters-pop-ups"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-10 06:09",
-    "headline": "The Armani Succession, Explained",
-    "summary": "Leo Dell’Orco and Giorgio Armani take a bow at the Giorgio Armani SS22 menswear show in Milan in June 2021. The Giorgio Armani store in Milan’s Galleria Vittorio Emanuele II. The Armani Group’s consolidated revenues fell 2.8% to €2.2 billion in 2025.",
-    "entities": [
-      "LVMH"
-    ],
-    "link": "https://www.vogue.com/article/who-will-own-armani"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Museums via friedmansammi on Inoreader",
-    "time": "12-09 20:09",
-    "headline": "Barber Motorsports Museum Acquires Cycle World and Motorcyclist - Motorcycle.com",
-    "summary": "Barber Motorsports Museum Acquires Cycle World and Motorcyclist Motorcycle.com",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEhqT25vWmtEUXBLSVktM01uMnhMN2IzSG1QQ0Q5c1dtekk5ek5lSl93cE80bE83QTJ5aWtyS1A5UHdSSWwtM1Z2YWRjSFFLX0RJOUk0bXRFcHVENThPMkVyUE5qRi00Z1cxXzA5cldscGJ6aGRUdnpvQWhjb2UtMG1WMllhQnhVaHRYWXBrRVRMajhZdTl0ejRNVEM3d1oyTFdMXzRtbXE?oc=5"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Museums via friedmansammi on Inoreader",
-    "time": "12-09 21:11",
-    "headline": "Barber Vintage Motorsports Museum Acquires Cycle World, Motorcyclist and Their Archives - Cycle News",
-    "summary": "Barber Vintage Motorsports Museum Acquires Cycle World, Motorcyclist and Their Archives Cycle News",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeU8yT1ZnYVk4d2h1aXZjT2tzOTFfSmV1b1kyRm94ZThqTjJBZDFsZGxqdDlrYXRPV0dYSHVWSVRuQ0xzVXYwbFVQeTdsd3pKV2ZNejFFS0p0cVhwTkVNVFBlU2R3a3VIUFl2M2xKMko2amROTHRzb0E4cDVDUlZGRmlMUzhoRi1xWmpHUTJWM0I1WFlmZWZIRmRWaTRhWTVtVlpyRVpsbEhQdzZmQ1hFNTdTSkdRdndlXzctbFlqVU9NUVNwMUtHUQ?oc=5"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Museums via friedmansammi on Inoreader",
-    "time": "12-10 04:19",
-    "headline": "Barber Motorsports Museum Acquires Cycle World and Motorcyclist - NewsBreak: Local News & Alerts",
-    "summary": "Barber Motorsports Museum Acquires Cycle World and Motorcyclist NewsBreak: Local News & Alerts",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRWdQbENfcExBUWpHOXludkVpMG1fS05hSE1aV29uX1IwSlYtUlNnUjdiMjlpdDdOeU9lWVExVmNGVTRaU0toUTlWQ1g4Qy1oSUpFTEJWQ1ctLUQycFU4bHRXOUxCU3pxUTN3VTdZOHBPc2VabV9YZkFWeGVvbWRIbmkycUpyNHJ5eDgwQkJtQ3ZuQ2tXWnV2el9fR3JQakJNV2JfblJ1cXZJZ1h3WDdfZXVjelZBaVZrRlZtRklpWTlFZWVfSnpZ?oc=5"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Museums via friedmansammi on Inoreader",
-    "time": "12-10 05:24",
-    "headline": "Barber Museum Acquires a Century of Motorcycle Magazine History - Autoweek",
-    "summary": "Barber Museum Acquires a Century of Motorcycle Magazine History Autoweek",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSnN6OTY0TzRva216T1VpODJleHd0MF9sWGliTkZIUWJhYmxFcDItLTNCa0lzQzkxNjBUVmJmQVk4U3FwNXN1OHBIUy1KenJrWXc0Y0U3dEdLVmtDd25VZUUzd25wTmRvM2Y2alM4NVNQSThVckV3N055bWlmVUVsdXN4UmtPU0JIZ0MxUGFlQkZVUQ?oc=5"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Museums via friedmansammi on Inoreader",
-    "time": "12-10 05:24",
-    "headline": "Dorset museum acquires seven rare fossils including crocodile skull - Bournemouth Echo",
-    "summary": "Dorset museum acquires seven rare fossils including crocodile skull Bournemouth Echo",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMnF2aUpqWmI5NVVLX2VBZU4xMk9aOV9pZWdrbUlkN0pnSG0yQkRRY2I0dnhNSjloMVFLZW50dUxyZDFWMHRsQkZJeFZleFREeURtNXBXLTZTVEh0SDIzZkVscXBTblJMQlRGMXFnbXhXRkZ1djVrS0VaNFg2c0RfX2d5SzVDS3Vib0N1aURFZGRiN3dlM3FvbFRFclNBR0Zo?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 03:38",
-    "headline": "Alexander McQueen Plato’s Atlantis Look 4 Dress, 1 of Fewer Than 24, at Christie’s - stupidDOPE",
-    "summary": "Alexander McQueen Plato’s Atlantis Look 4 Dress, 1 of Fewer Than 24, at Christie’s stupidDOPE",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFZiSnlsU3Y2YXFHSERlaUwyZm56STNMTDJzTWRHbjZySDJQWGpsS0NJUlkwSWl0YlV0OUN0b2tJMG1Md2dtR2NyZmhld3FNVkl3ZnhqUmtoYl9EdXRQVzFfV0QwQ0c0cjF5Nndabi0yZjR0UnhtdFdOTERBV0VZeG44N0NsV25udTB3MTU0MldvV0ZJSnREVFRuR2JHQTRHNy1pTEM1OWVsMDd0d3Nr?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 03:59",
-    "headline": "Princess Diana's 'revenge dress' sells for record $7.2m at New York auction - Dawn",
-    "summary": "Princess Diana's 'revenge dress' sells for record $7.2m at New York auction Dawn",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2NjdnZWMlJhamNZdThuUF9mTDJCcmdJbGRtUFVsR3otYXNkTXFaZ0NYYWJGX3BWWUhTSE9RTHZkQ1RIUVQyLWhQUm1pNVdRUEE5MUpGRF82SGREbFZVajFUTllnWS04cWRYQWNaZUdEM1JiT2ZLZkdyNy04cFVqcm5EdWxPZVMxVDIwTVV1NmJtNnZvanlNLUJPUlhEanoxMFhpUUhfMTcycmc?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 04:34",
-    "headline": "Princess Diana's iconic 'revenge dress' sets auction record - Yahoo Lifestyle Canada",
-    "summary": "Princess Diana's iconic 'revenge dress' sets auction record Yahoo Lifestyle Canada",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdnY3S2N0V2I2ZXpxb28zRDBuQmlCSjVWVlVmMmRSNUtaOERrbWs5dG91Tkhwci11QWhUcWtpZkdKaEtubFVmbzlnYXhvdGlkcjRjXy04VjRDYkNrVm95RUV6UUs4Rk5iOS1hSkx4dld0ZExQT3ItbThDazk4UWEyZUFKd1M?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 04:34",
-    "headline": "Akrivia Watch Sells for Over $7m at Auction - IDEX Online",
-    "summary": "Akrivia Watch Sells for Over $7m at Auction IDEX Online",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84SXJpaExWWm1XRlh4TlZRTUpsdzNuMkFueFNNdTZCM2JOMlpfU2xxSkluaGFTVXFYNkxNQlFqYkpGS1ZsbVpRRUFGQTdEQzA0OHlmRXpyZktTS2M?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 04:45",
-    "headline": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
-    "summary": "It follows a rebound in global public art auction sales, which rose 9% by value to $20.7 billion in 2025, according to Art Basel and UBS Global Art Market Report 2026. Separately, Sotheby's posted a record first half of 2026, with consolidated sales rising 58% from a year earlier to $4.4 billion, while auction sales jumped 59% to $3.4 billion, according to the Art Basel and UBS report. © 2026 Versant Media, LLC.",
-    "entities": [
-      "Sotheby's",
-      "Art Basel"
-    ],
-    "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 05:00",
-    "headline": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - WKBN.com",
-    "summary": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million WKBN.com",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeGNJYW1abzdKQ1EzemFRTWtSaXg0NXpKS0JZeWJ6MWgzdGFUVEx0VDRaQ3RDM1IycmJ6ZEVnM2J4WC1iRFJmZ1JGSFltb2s1NGNkMm5RWGExekNJTVhiSW9HVzRTVC10TTBBOWRUd3FCX0VtUXdCTXZicTB4RG5xcFZOMUs2bEFvZElzZXdQd2tPVDZvU0VzRk9qUGw1bzdYLXA0LXgzV0FDOS1iUnpaWWx6Tk1VZlJUZWMtZNIBwgFBVV95cUxQYWdQczZZRDRhQ19Vekt0bm9URmhNVFg5UGpzellfQ3JBY3hZaUtYbS1HZkVYRlNaN3IxbTBYV1lBWlk1NDYtcHd1VG13QVItU294MkRsZkRtalk3MFU5b0pGTTVrQnFkeEh6LWNJeVJwTWVxemxpQ3gwR00zdTVTdUNsdmZvWUtndGJPODdPVG5SVXQzWjZ2QkVJakg3dV9HNTFFdng1bkNPVVBPNXdUVzJtLXVfLUFsNENYVE1BZG9vZw?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 05:00",
-    "headline": "Sotheby’s Fine Jewelry | 10 December 2026 - The Royal Watcher",
-    "summary": "Sotheby’s Fine Jewelry | 10 December 2026 The Royal Watcher",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVEt0THp5d1EwRm5fcU1aSzMxdjlPdWlGSzRRUzFnTDhiUjhFS3BJd0w3eXE5aXRGeVp1LTBhUEU1WUR5TGRkbGQ3dHBPRXFsdkdpRm5lR0hMX3dsOXJhdC0wS2dVdEh1b0MwTFZmT1B5LTV4M0lfaXBWbk5tcmIyamtIRnZRZw?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 05:00",
-    "headline": "Princess Diana's 'revenge dress' sells for record $7.2m at New York auction - Culture - Images - Dawn",
-    "summary": "Princess Diana's 'revenge dress' sells for record $7.2m at New York auction - Culture - Images Dawn",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTVlvZjlUcFBHOEExZ3NOeFZqS3BPZERDbVF6d0dfR2NZQkdCMkNLNHJNa1g3TEhEOTlwYmNNSDJLSjFzVkhreE84WktPWFp3Ym4xV25vUUV6cktQUmU3MkZ1RkdBWEtabzV5MDF3cmJaeDZXQ0tTa0xxVEpFcmw4OC1Nc0dtTmk1WGw1SjV4b1VrMTB1RlJ0VV9uMFp0YUhCTlowZGV3Zw?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 05:00",
-    "headline": "DRESSING FOR REVENGE 👗💎\n\nPrincess Diana's sleek black \"revenge dress\" sold at auction on Wednesday for just under $7.2 million including commission, far beyond Sotheby's guide price of between $150,000 and $300,000.\n\nThe beloved late princess's off-the-shoulder silk dress earned its moniker when Diana wore it in public in 1994 on the same day then-Prince Charles, now the king of Britain, publicly admitted his infidelity.\n\nCourtesy: Toby Melville/Reuters\n\nREAD: https://www.gmanetwork.com/news/showbiz/showbizabroad/1012186/princess-diana-s-revenge-dress-sells-for-record-7-2m-at-auction/story/ - Facebook",
-    "summary": "DRESSING FOR REVENGE 👗💎 \n \nPrincess Diana's sleek black \"revenge dress\" sold at auction on Wednesday for just under $7.2 million including commission, far beyond Sotheby's guide price of between $150,000 and $300,000. The beloved late princess's off-the-shoulder silk dress earned its moniker when Diana wore it in public in 1994 on the same day then-Prince Charles, now the king of Britain, publicly admitted his infidelity. Courtesy: Toby Melville/Reuters \n \nREAD:…",
-    "entities": [
-      "Sotheby's"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuRDhKVy11eWRIdm5kNFljS1lHeDRQX3pIY3U2WEZMblFfVDNkdUNwNDFqWnpLNTFTaHlkZDN4cENoSURIdTFEOGJqai1RMzZJWkpBX054NzFSeU1GV2w3NDc4cGlRQk1r?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 05:28",
-    "headline": "Princess Diana's slinky 'revenge dress' nets record $5.8M U.S. at auction - CBC",
-    "summary": "Princess Diana's slinky 'revenge dress' nets record $5.8M U.S.",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MDlRTGRfNTdCMERkLTA0dktmRGtXOV81cGZNblhpVU5jNFBSLTR4c2VzUFBhcUtEN0NWSmlmZmNOSXVpVWwwMVlfOElsMjdiWEtqNG93bFBhQQ?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 05:28",
-    "headline": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record - CNBC",
-    "summary": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record CNBC",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDBPS1Z0WVkwd2lVMjFKUGtTY19iU0M3blh6dUNpN2QtSnYxTDYyTGhQZWFRdEtOLWpmTHpxVVlCbXp3dUkxZFBpRGdjYkNFdV9Hd01YbkFXOTZwNzY4aDdBM3NHcS1PT3FISnlQRmRvUVhLRkpNMk5WMHBUTDZJeTlhOGRzRmfSAYwBQVVfeXFMTUVfbXFKcDB2MU11bXcwMTdOcXJvc1o5Y3hGV1FyWmJ1bU83YjMyWkhOT0ZBQ1J1UEFYVmdzRTRQWUZxWVRLdUxkUDdCR1BSSWxjbFY1Tm1lWEloc3Azdm1iUEx0MHM2NExaaDMycHJzWmE5blQwYzZBcWIyODhBMGJjZkpVek84RW5wWFI?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 05:28",
-    "headline": "Princess Diana’s famous revenge dress sold at auction for a record-breaking price - Jacaranda FM",
-    "summary": "Princess Diana’s famous revenge dress sold at auction for a record-breaking price Jacaranda FM",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOEsybWFhYTFLT201Q2tPWnV3STJKaFdUbWNqMVJMVmRYeG9HeE03Rm1PUXJ2N0VRbVlxd2M5eldPaDNNSmJXSUNWNmlFbTluVF80X2hIZ1FSNVNyc3l1QnE5SkZEZ2JMZTJoTGgxUHJZbWhxaUQxeDROdmwxRjRFRFVSSnR1aUpydmxmV0x0VkVYTGtFcFdLaGo2RTFtUQ?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 05:42",
-    "headline": "Princess Diana’s iconic ‘revenge dress’ sells at auction for KSh 755m, netizens react",
-    "summary": "Once Sotheby's added the buyer's premium, the final cost climbed to $7.2 million. Amondi Aroko                                    (Entertainment editor) Amondi Aroko is an Entertainment Editor with nine years of experience in local and international media. Google News Initiative 2024 trainee and 2024 WAN-IFRA Media Leadership Accelerator Programme winner.",
-    "entities": [
-      "Sotheby's"
-    ],
-    "link": "https://www.tuko.co.ke/world/europe/649371-princess-dianas-iconic-revenge-dress-sells-auction-ksh-755m-netizens-react/"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 06:03",
-    "headline": "Princess Diana’s 'revenge dress' sells for $5.8 million, shattering auction record - fox23maine.com",
-    "summary": "Princess Diana’s 'revenge dress' sells for $5.8 million, shattering auction record fox23maine.com",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0dEazZzQjRFSU5DUjZjZGw0Z1U5b2hqZ0tWQW95MTNEZGZuOFp0S3o4ZjBLdTJBVnZadGdMOGJKRWF5VUNlajhRVFRleTNlMktMTkpZRmM2VVkyNkJQVTJiRElueXk2aGtETjdocTYyOFdSWk42X2R2d2xxbUVMSU1yWlFuYlJXaHQwT29VR3BWNHNLY2FQZERMMWRfTm5wYkJfSGRZWF80TVRqNVRzaEI1OXU0SG9TQmc?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 06:03",
-    "headline": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - AP News",
-    "summary": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million AP News",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVJSNS1iR3JQMVBSa2M0M3Bqd0l3U2wzU3dWVzRIQ3hnMFRJdks3WHA0MFIwMVRzUkZCVTIwcjR6ekxBWVMwakNVZGUybXNRU3FQRGE5SDNRbVNYVG5ULWJiYjh0dVcxR0d5dWZZc29saW5lb2pjWGVHWlZpdllBY24wWG4yWnlkM0xCd3FNVERiV3V5MXhYMG1QcHY?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 06:03",
-    "headline": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France - Plainview Herald",
-    "summary": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France Plainview Herald",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX1lsbDFlM1JjNlo5eENacGFvcDNQVFE0ZjdoVFU4Vy1JbkpESTN6SWgwNDFOV1p2dWl1c1draC00enRINmx1ZHVma0RyRnMwRlpLbndobUpoSEZvcEp2cTdZc1NFTlJ6ZUdaYVdFQTdCNU5qYVRXeEFVZ1dybmo5bzY2Z0ZmN3p2ZENMTHZvR3ZXY3h4eDlvM2JkWWRscW1oSDU0dGJXVmx1QQ?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 06:03",
-    "headline": "Princess Diana’s ‘Revenge Dress’ Sells For Rs. 66 Crore At New York Auction | Watch Full Video - Brut",
-    "summary": "Princess Diana’s ‘Revenge Dress’ Sells For Rs. 66 Crore At New York Auction | Watch Full Video Brut",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMmlQdFJIZzBFek5WaVdvNUhzaG1MdUtadkZPYjNXU05fYUZGODYyMllvenpGWjFmSm1fSTR0NlBzbkJlYUFSak9TVzBUdTdCUmVLUkF1RGhqRWxldUxhb0hSRVFQRzE2R3kzN2k0ZEg0RmlpNTRWalF4THBfdVlQV1Vhd2ZlQV9sRVIzeDAzOGdEekFCTEdmZzNvNERGZzJjMmxYQWpqNUc0TGpaUVFCc3ZlcVdEVDBuRzZ0cVFIZ1VEbjUtTHZpWlUybHRwNXJtaTBIRWo0OUthNGVPUG9zWWxKclc2QnRGbjBr?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 06:27",
-    "headline": "Princess Diana’s ‘revenge dress’ smashes record for most expensive dress ever sold at auction - CNN",
-    "summary": "Princess Diana’s ‘revenge dress’ smashes record for most expensive dress ever sold at auction CNN",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9veTFhWXVZYk13OGxJRnB5Y3dGU1drWUlTZU1EcUhVdDZxeF8zbHBVLUxOeXljV0s5Q2RPTWMxWU5KVU1tdTBqMFFkUXNjQWxuSDlNbVVaZmk2c2xfTHlEUnpoeVRnS05DdXdNOEM0TXlWUkoyeUFRanh3?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 06:27",
-    "headline": "Sold! Princess Diana’s Revenge Dress Breaks World Records at Auction - Harper's BAZAAR",
-    "summary": "Princess Diana’s Revenge Dress Breaks World Records at Auction Harper's BAZAAR",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUkpmZ19KWTA3NFpsRXRkWHFqWGQzZXB4VS05NVN3d0dEZTVvaW9pOERMeUd4Z3lIVW9oYWtGX2FzNVpyRElYU3R5UWxNV3hRWTB6WHVueDZja1h0SkpnTDNVOGc1NjRoenFIY01WM01XUWIwWE5sYW15R2JKXzB1UDE2RExNcTEyTmlIU1FYbzFpODYwaktXYnBrVXBiV1Z2bWRCMmUyb0FCVXB4QkJtOHN1ZjhFZDd6N0Fj?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-10 06:46",
-    "headline": "Princess Diana's Iconic Black 'Revenge Dress' Becomes World's Most Expensive Fashion Auction Sale; Fetches Record $5.8 Million",
-    "summary": "Princess Diana's iconic 'Revenge Dress' has made auction history, fetching an astounding $5.8 million at a Sotheby's auction in New York. Why Is Princess Diana's Dress Called The 'Revenge Dress'? How Did The Revenge Dress Reach The Auction Block?",
-    "entities": [
-      "Sotheby's"
-    ],
-    "link": "https://www.freepressjournal.in/lifestyle/princess-dianas-iconic-black-revenge-dress-becomes-worlds-most-expensive-fashion-auction-sale-fetches-record-58-million"
-  },
-  {
-    "cat": "Market Trends",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 07:45",
-    "headline": "These 5 Art Trends From Art Basel Miami Beach Are Set to Take Over in 2027 - veranda.com",
-    "summary": "These 5 Art Trends From Art Basel Miami Beach Are Set to Take Over in 2027 veranda.com",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDloZDAtOUU2QmxnLTdlcXh0YUlVV0ZDVzhuUzhvUFdqVXNHNGJnQnAxZTFSMm91THQ0cWZlcTg2R1FHZ2p5U2JFenlSdzJ2OHF3V3FPLTJId1Y1ODZiSXVTV3ZGRThQR3J6WjJ1bW43VU8zNHk4a1hiYzdXazZXZg?oc=5"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 08:41",
-    "headline": "Carlos Alcaraz Spotted Cozying Up to Brooks Nader at Art Basel as Romance Rumors Kick Up Again - Yahoo News Canada",
-    "summary": "Carlos Alcaraz Spotted Cozying Up to Brooks Nader at Art Basel as Romance Rumors Kick Up Again Yahoo News Canada",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUQ4cS1uUVREOHo1WW5Sa2t3WWt5dWw1NUFlVlpHa3BSMHJ0UFU3OFhmSWhkQjJMUHpobkx3d202NVNZdGF0Y2dZdEp2ZkxlRl9HTGJid0QwdS1sMWdUTi1Cb0NWb19jc1FmUjc1V1ZQVDdUYlozTmY3dDhBLUZ6aW5XVVA?oc=5"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 08:41",
-    "headline": "Chris Brown Goes Shirtless In The Rain at Art Basel - TMZ",
-    "summary": "Chris Brown Goes Shirtless In The Rain at Art Basel TMZ",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9haXFlN2ZfNV8yTk1kYmdGQUF2aFJSb1RVQVBKaGRzOUpacExNLU9RQzhrQWNlclBObTBTbUNpV0hRTFVSamlfc0hnU2p1TXBOYnEyYVk0cHdad0RwbjlYTzR3T19LeFEzVGRadGk1LUs?oc=5"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 10:18",
-    "headline": "Netflix’s Basquiat Documentary Doesn’t Want You to Know the Full Truth",
-    "summary": "But in 1991, as the Whitney prepared to open a survey for Jean-Michel Basquiat , the artist’s father, Gerard Basquiat, seemed unusually crestfallen. The film is nothing if not insistent in its focus on Basquiat, and Basquiat alone. Jean-Michel notably avoids contending with Basquiat’s sexuality—even despite critic René Ricard’s contention that, for Basquiat, “His life was sex.” Hoban reports that Basquiat had relationships with men as well as women, something that this film elides.",
-    "entities": [
-      "Gagosian"
-    ],
-    "link": "https://www.artnews.com/art-news/reviews/netflix-basquiat-documentary-jean-michel-review-1234809894/"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-09 11:45",
-    "headline": "Inner Worlds | Architect Koray Duman - Art Basel",
-    "summary": "Inner Worlds | Architect Koray Duman Art Basel",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzM4ODBOa3hmUUJnQUFFblpLQXpEb29RM2Z1Zllrd2c3bUprbUYteUxlRndONHhPMGZseUdtWE1BWktuUGkyWUs5ZWhJNHhXSkFLWGNiQWJtN1k3MWcxRllkb3o4bEtfeVhGSlBacmtlVlRLNjRVbHhxbzF2ZHlGZzVLS2ltTWRnLWFGXzJjMXJYZFBaUUhMaQ?oc=5"
   }
 ]
