@@ -1,5 +1,608 @@
 [
   {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 19:21",
+    "headline": "With Help from UNESCO, French Couple Returns Four Looted Objects to Cambodia",
+    "summary": "Earlier this month, the Art Institute of Chicago returned a bronze sculpture of the Buddhist deity Hevajra to Cambodia. Over the summer, an unnamed American collector returned two looted bronze Buddhas to Indonesia, and in 2024, Thailand celebrated the return of two 11th-century sculptures repatriated by the Metropolitan Museum of Art. © 2026 Art Media, LLC.",
+    "entities": [],
+    "link": "https://www.artnews.com/art-news/news/unesco-french-couple-returns-four-looted-objects-cambodia-1234810748/"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 19:38",
+    "headline": "Lauren Hinkson Will Oversee Dia’s Permanent Collection",
+    "summary": "Dia Art Foundation has announced the appointment of Lauren Hinkson as director of collection, a newly created position that will see Hinkson managing the institution’s permanent collection, acquisitions, and exhibitions. I am thrilled that Lauren Hinkson is joining Dia at this critical moment.” Related Sam Thorne Named Director of Camden Art Centre Oakville Galleries Appoints Gaëtane Verna Executive Director Hinkson comes to Dia from the Solomon R. At Dia, Hinkson will guide collection and…",
+    "entities": [],
+    "link": "https://www.artforum.com/news/lauren-hinkson-will-oversee-dia-permanent-collection-1234765877/"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 19:47",
+    "headline": "Inside the Delano Miami Beach’s New Art Collection, Curated by Nicola Green - whitewall.art",
+    "summary": "Inside the Delano Miami Beach’s New Art Collection, Curated by Nicola Green whitewall.art",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EVjRycEwzOUxnOTk1QXg5aTFjb0UwaXF3dUU3LW1PSi1Sd0ZrM0VWa2lHQUZnaXdmc3hNRTdkSW5KRTAxWWhRRm1vM0llc211Q1h4bVhfYnF5ZFJNcGdRbHJ0UUV0aUxnVmhHVQ?oc=5"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 20:32",
+    "headline": "William Griswold to Retire as Director of the Cleveland Museum of Art",
+    "summary": "The Cleveland Museum of Art (CMA) today announced that William Griswold will retire as director on January 31, 2028, after more than a dozen transformative years in the role. Related Thelma Golden, Transformative Leader of Studio Museum in Harlem, to Step Down in 2027 Belinda Tate to Step Down as Executive Director of Indianapolis Museum of Art With Griswold at the helm, CMA secured permanent endowment funding for roughly two dozen positions. Among the works the museum acquired during…",
+    "entities": [],
+    "link": "https://www.artforum.com/news/william-griswold-director-cleveland-museum-of-art-retires-1234765941/"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 20:36",
+    "headline": "Crossing Thresholds: Gulnur Mukazhanova’s Felt Works - Frieze",
+    "summary": "Crossing Thresholds: Gulnur Mukazhanova’s Felt Works Frieze",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb1h4YWlvZFo4QkhvOUFUczBmMTYzWDNUZnI4VjJvY0RIUlFNUXhQSXN5ZzJGcFBjYUF1eDhOZkxmWEFCb3pGVEkwZG1wNWdYaThOVWwtTVp5YmtLYlZUbVZ2Q1QzRWRTd3dYYkoyckpwb1FEUWJzdHQwSTl3Vk84SENJRGg4Y3QtVVZSaDNIcktuYy1QTlZLcXdWSjRWSHM?oc=5"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 20:36",
+    "headline": "Kim Yun Shin on Seven Decades of Sculpture - Frieze",
+    "summary": "Kim Yun Shin on Seven Decades of Sculpture Frieze",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXdiVGJiQTMxVlF5NjdKWkRnUm05MThSYVFScUVXY2g0Q0xndEZrMVJkblFmU3VQQ3pma2tNOTMxZWFQaXVoZlFPV0M4N0tuUnVRSkg0WUllbEttbXhrRUZuNVJLcXVEZkxWSzh6d0p0anFSQk1ReXN2WE9EOTFQNFN1UW9DTEJfRzNSbmZ0aXdFakptSjZwUFdnQQ?oc=5"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 20:41",
+    "headline": "Shay Mitchell And Capital One Bring Exclusive Béis Midnight Blue Collection To Art Basel Miami - Forbes",
+    "summary": "Shay Mitchell And Capital One Bring Exclusive Béis Midnight Blue Collection To Art Basel Miami Forbes",
+    "entities": [
+      "Art Basel"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTVBNS2F1cFVfNHhQLU1TblhSaXduSVRKSE8zT0JzTjFVLWZQc3doLXhmMFFxbjZpcEVucDNGQl9WUXRJWFFvc1k4Z2RQZGRiY3MzSVRnLWVScTBQS2N0S19aM1ZPY19UWUtvcjhiUVRrZmpwcTNmaWlWcG1JbFVDX29xd2xBa29yaHBqZ01wa3JHUk9GY3RUcjFDNURleGhFRXRNM3RHUmI4LUhWVXpKWTNjZnR1SjRQRkt6UEZZTXpodnRhSktMMDJFUzBYZjQwR29jSUFBTzFmdUJ0bWpubQ?oc=5"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 20:52",
+    "headline": "Christian Extremists Vandalize Lubaina Himid and Magda Stawarska’s Installation in Paris",
+    "summary": "An installation by the Turner Prize–winning artist Lubaina Himid and Polish artist and sound designer Magda Stawarska has been vandalized at the Chapelle Saint-Louis de la Salpêtrière in Paris. Related Lubaina Himid to Represent UK at 2026 Venice Biennale Lubaina Himid Wins 2023 Maria Lassnig Prize The seventeenth-century church, which is often used to display art, is situated on the grounds of a public hospital. One hundred painted chairs snake through one of the chapel’s naves, recalling a…",
+    "entities": [],
+    "link": "https://www.artforum.com/news/extremists-vandalize-lubaina-himid-installation-in-paris-1234765946/"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 21:01",
+    "headline": "Dark Entertainments",
+    "summary": "Certainly, many of this year’s monsters lived up to their beastly reputations. Certainly, many of this year’s monsters lived up to their beastly reputations. Monsters move into the ashes left behind by those who recklessly burn the world entire.",
+    "entities": [],
+    "link": "https://www.artforum.com/columns/dark-entertainments-year-in-review-2026-1234765930/"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 21:13",
+    "headline": "For Its 50th Anniversary, Christie’s Will Hold May Auctions in New York’s Iconic Rainbow Room",
+    "summary": "The house also reported record attendance at its Rockefeller Center galleries during its evening sales. The house also held its highest-grossing watch auction to date. © 2026 Art Media, LLC.",
+    "entities": [
+      "Sotheby's",
+      "Christie's"
+    ],
+    "link": "https://www.artnews.com/art-news/market/christies-rainbow-room-may-auctions-50th-anniversary-1234810765/"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 21:22",
+    "headline": "Li Zhongmou Named Director of the Hong Kong Palace Museum",
+    "summary": "The West Kowloon Cultural District Authority (WKCDA) has named Li Zhongmou, an art historian specializing in ceramics, as the next director of the Hong Kong Palace Museum (HKPM). Previous roles include those of deputy director of the Shanghai Museum, founding director of the Shanghai Jiao Tong University Museum, and director of the Shimao Maritime Silk Road Museum. “Since joining the HKPM, Mr.",
+    "entities": [],
+    "link": "https://www.artforum.com/news/li-zhongmou-named-director-of-hong-kong-palace-museum-1234765974/"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 21:38",
+    "headline": "Art Basel Is a Business Trip. Treat It Like One. - Refinery29",
+    "summary": "Art Basel Is a Business Trip.",
+    "entities": [
+      "Art Basel"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMkJyVFl2SFJ4dE1uNUdnWDlSWUlUdEZVSDFNSkh2ZWY0U0xpdDZ4YjctZ0V6SGtBai14WUNuQ3pyVEFXX1NnZlY2S0ZjVmVnR1daSk5kMUI5OWtqOFJCREhLMzd5Mnp3ZVZZMk5QVVBNSWR0S0tDcEtsdFA4eHVkVnBn?oc=5"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 22:16",
+    "headline": "4,000-Year-Old Egyptian Hippo Figurine to Hit the Auction Block in February During Sotheby’s Masters Week",
+    "summary": "[Guennol Collection] … the only G.C. Like most ancient Egyptian hippopotamus figures, the Guennol statuette has had its legs repaired. © 2026 Art Media, LLC.",
+    "entities": [
+      "Sotheby's"
+    ],
+    "link": "https://www.artnews.com/art-news/news/4000-year-old-egyptian-hippo-figurine-auction-sothebys-masters-week-1234810777/"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 22:16",
+    "headline": "Ukraine Says Moscow-Linked Priests Smuggled $1.1 M. in Scythian Gold to Spain",
+    "summary": "“During searches, law enforcement officers recovered 13 artifacts, including ancient gold pectorals, earrings, pendants, and medallions,” United 24 Media reported. Holdings related to Ukraine’s Scythian heritage have a source of competing ownership claims between the country and Russia. © 2026 Art Media, LLC.",
+    "entities": [],
+    "link": "https://www.artnews.com/art-news/news/ukraine-scythian-gold-smuggled-1234810772/"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 22:43",
+    "headline": "The Parties and Pop-Ups That Made Art Basel 2026 - 2 Urban Girls",
+    "summary": "The Parties and Pop-Ups That Made Art Basel 2026 2 Urban Girls",
+    "entities": [
+      "Art Basel"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYzZCMkU4RnFwTThsYlM4Vzd4M1FrUkpERHV3a0ZMb1B1NlpFN2JhM1lPSVE1MkMtb1hpWGp0VXYwNko0NFpwUnF2R3ZMeEwxSENjNW9MUG5BZWtQSXlmMXJHc3Q3VUFTNUgzcW9Hdm42QmEyVjB3RGdtRTZaTTExRHF3eTNyWjJF?oc=5"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 23:13",
+    "headline": "Who’s Betting? A Dealer Responds to That New York Times Op-Ed",
+    "summary": "Women gamble on art too. Men have made the art market a sport. © 2026 Art Media, LLC.",
+    "entities": [
+      "Art Basel"
+    ],
+    "link": "https://www.artnews.com/art-news/market/jeanne-greenberg-rohatyn-new-york-times-lindemann-oped-1234810781/"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 23:13",
+    "headline": "David Letterman’s Favorite Artist Is Gerhard Richter, And Other Things We Learned From His New Museum Appearance",
+    "summary": "Letterman was pleased with the end result. “Oh my God, it was so embarrassing,” said Letterman. © 2026 Art Media, LLC.",
+    "entities": [],
+    "link": "https://www.artnews.com/art-news/news/david-letterman-favorite-artist-gerhard-richter-new-museum-1234810787/"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 23:27",
+    "headline": "‘Bad at Sports’ on Building Community Through Art Podcasts",
+    "summary": "In the words of Duncan MacKenzie and Brian Andrews, \"Badatsports.com is the Midwest's leading site for art journalism and contemporary art punditry. Boldly, it can be said that they are truly the providers of care for the wounded art soul and contemporary art world. They've been doing art podcasts since before art podcasts were even a thing, and even though they're focused on the Midwest, no piece of merch in my wardrobe gets more commentary on the streets of Brooklyn than his Bad at Sports…",
+    "entities": [],
+    "link": "https://www.youtube.com/watch?v=UVRDz2NaTxE"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-15 23:53",
+    "headline": "‘Bad at Sports’ on Building Community Through Art Podcasts",
+    "summary": "In the words of Duncan MacKenzie and Brian Andrews, \"Badatsports.com is the Midwest's leading site for art journalism and contemporary art punditry. Boldly, it can be said that they are truly the providers of care for the wounded art soul and contemporary art world. They've been doing art podcasts since before art podcasts were even a thing, and even though they're focused on the Midwest, no piece of merch in my wardrobe gets more commentary on the streets of Brooklyn than his Bad at Sports…",
+    "entities": [],
+    "link": "https://www.youtube.com/watch?v=97CxLAc_T6o"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-16 00:40",
+    "headline": "A Major Art Fair Conglomerate Is Buying a Defense and Security Trade Show - ARTnews.com",
+    "summary": "A Major Art Fair Conglomerate Is Buying a Defense and Security Trade Show ARTnews.com",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1dFTFp0cmVLVnFNaElYYjhvSW51YWRWSGJ2YjE2VE9sbDl4RVo3RXRFZFA4V0hTRlMyTkVEZjFoMm00OTRRWHpEVmpzcGVpeHRGX2hIdmZOdU1lckVsZjY2T1EzdlN0ZUg0NThRVzJxNHBhZk1Pc3pwUkVTWDcwSXBYYXBEQQ?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 01:01",
+    "headline": "Hermes store crash-and-grab robbery in Toronto - Yahoo News Canada",
+    "summary": "Hermes store crash-and-grab robbery in Toronto Yahoo News Canada",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XMnA5dlhqZ2xZdlBxei1hZ0d1Q2R2OUJVNThZSEdPODZvY3dnSldhdWs1Wll3S2RiVmRjaDlHMGljNDByXzF6VG1MUGFESkl4N0YtZnZqUG9GNk9SelR4aE50WkZFbU9xQVBzREI0bjgzWmxaWDVqWVB0eEU?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 01:15",
+    "headline": "Youth Sailing Academy alumni are bringing young talent to the Rolex Sydney Hobart Yacht Race - Sail-World.com",
+    "summary": "Youth Sailing Academy alumni are bringing young talent to the Rolex Sydney Hobart Yacht Race Sail-World.com",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTVo5OTZRUFhPSUJGMklhbm1ablFvTm1RS2VLRUJ3NDY1NElvZzB3TE1sY2pFdFlEYnBXQVI0SjVJSF9naDNIeGlwNl9CdTBOUDAtMWVLTXEtU3ZqVGp5MEkxa0JYbndxS3NkT1Z0bG5RdWlvQTlTR1E3WTY1ZmlvYThHekw1djRqU0Y3MnNiUQ?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 02:03",
+    "headline": "3 suspects use stolen SUV to smash into Hermès store in Yorkville and steal merchandise: police - CTV News",
+    "summary": "3 suspects use stolen SUV to smash into Hermès store in Yorkville and steal merchandise: police CTV News",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU2JCdHJPNmg0LV9oMjNCMHpsdnYxZ3F1QmFKWTk0VG0yZERWYTdLZUlqQVBJdFhCak9HUWVNMGdaY2ZXV1FNRGU5RnI1b2hGV2FRWF9hQ0QwOGpzeTBjem9ZS0Z5WTlhRmR5bTNOZjVnQmZZczhzenFqQ01wcmtjM1VFZDNBWmlSYWtwaDZCS05lT3VtVmJfLTduS2hiXzBzbURfeTEycDg0X2piYUF4NVBpazJnVVV2UkYwMXRyVHM2UDVOb0FjVVdYWGk1TUk?oc=5"
+  },
+  {
+    "cat": "Market Trends",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 02:39",
+    "headline": "Festive...ish! Holiday Nails for People Who Hate Holiday Nails",
+    "summary": "Take the depth of Selena Gomez’s “ velvet noir ” manicure by her go-to nail artist (a prolific coiner of trending manicures) Tom Bachik , and add a little silver magnetic polish. Jennifer Lopez went one better— two, actually ! Email Margaux at beauty@vogue.com .",
+    "entities": [],
+    "link": "https://www.vogue.com/article/subtle-holiday-nails"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 03:09",
+    "headline": "How to get all 5 Throwback Standout Vehicles in GTA 6 - Rock Paper Shotgun",
+    "summary": "How to get all 5 Throwback Standout Vehicles in GTA 6 Rock Paper Shotgun",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aMFdJaUFYdmhrRm5RTjBhSHVqQ0pxMG9veWtlenZuc3RlTDlDazdORnk4Y3ItZFVUNm9Va2cxU2V0T0l2NHI1ZHB1QkNwa0lWcjhFNzhoc0VxMEVpaUdhWFRHOTJmeklHR19aaV8tdVN3Q2ZV?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 03:09",
+    "headline": "Kathy Hilton Breaks Silence On Scolding Paris Hilton For Using Hermes Tray In Kitchen 'Little Drama' - BollywoodShaadis",
+    "summary": "Kathy Hilton Breaks Silence On Scolding Paris Hilton For Using Hermes Tray In Kitchen 'Little Drama' BollywoodShaadis",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdWlLdlVPMEZlS3hkd2lkcGRHbmxuQlNKVGNXZ09HMHdvNkM0UjU3MmhyUXFobGdpUnY0Z3loMEhielVOTDJCYkVZbHFFSWxuNUJpRFFmcW1tcTI3dVZZc1VfNXB0RnExd3Qwbld3VGswendScXNBd09VeUZTV3YxX1lRQV9pYWNqVG5yMDlJNXpfaHdmLXJHczlWX1R6QjZKWXFlUHdyYW9CakFwSGFKbU1JTG9DenNhN1JNN21KWlRRVDI0MlVOUEttMTdfd9IB0wFBVV95cUxOU0U3SWdaZFMwY3NNVlF3dzdMYW9EX2hRaTN0QzRoVXhxb2daUzAweExlU2NCZ00xRFFxYy1hUm5pYVVpcXdmS1VwQmxYMTdVOUw4bGc5N0x5ckN5NDFCZUxBLUk0bXl4U0NtdEtMY0k0VjBxVDdDX0pfSEFOQlMtMHF0MWZHUVBVb3FtZUc0QmN3LUpkem9kTzN2bUJmY1lYQmk5dnNlaXBfeFlIQ19GQ0Nhc0p4a3ZnX056U3FYTmFIeDFNN2FKYmdXaUo4bVFDWGhB?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 05:06",
+    "headline": "Hermès Brands Guide: John Lobb, Puiforcat, Saint-Louis and the 16 Métiers [2026] - Oui Speak Fashion",
+    "summary": "Hermès Brands Guide: John Lobb, Puiforcat, Saint-Louis and the 16 Métiers [2026] Oui Speak Fashion",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vYkhWOEhjblhsTFkyTF84NDdFbUc0c01wZlhDWGxucWRaWFBQZTRLN3RCOUpiMnQwR3VFb054RjRYdC16cjZPT1EyMEdaMmhuazZNUkU1SG94MU5z?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 05:14",
+    "headline": "Rolex is losing Gen Z. This forgotten watch could help - FashionNetwork India",
+    "summary": "Rolex is losing Gen Z. This forgotten watch could help FashionNetwork India",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbGhZOFhieU10TUdoQ2hZZm1WWUdiNHpiZ2ViVm9aTVI3V2xXMnQ0NEJ2eEV6ZzZZNEVUeVBOa3cxZnNDRXhnM0tTbUNrX1ZkNFVweTZkLVpqSGItZzROOHUwZWs5bUp5b0pLemcwZ1JVbmdUQWdNMlJHa01yUDJ0dVh6a3dzUk12SG9UMlROX1J1d0RvbjgwckJuNzNrN2FBUVVj?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 05:46",
+    "headline": "Fashion’s Biggest Business Lessons of 2026",
+    "summary": "Soshi Otsuki of Soshiotsuki: Increasing sales sixfold year-on-year and staging a runway show on the official Paris Fashion Week calendar. Flores: Definitely time. In fashion, the cash flow cycle works against independent brands.",
+    "entities": [
+      "LVMH"
+    ],
+    "link": "https://www.vogue.com/article/fashions-biggest-business-lessons-of-2026"
+  },
+  {
+    "cat": "Market Trends",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 05:46",
+    "headline": "Will This Be the Winter We Don’t Need a Coat?",
+    "summary": "Unpredictable weather is becoming more common thanks to climate change. Lands’ End said its US e-commerce sales fell 6% year-on-year in Q3, citing soft demand for cold-weather products. Lands’ End have reported an increased demand for layering pieces due to unpredictable weather.",
+    "entities": [],
+    "link": "https://www.vogue.com/article/will-this-be-the-winter-we-dont-need-a-coat"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 05:59",
+    "headline": "Kering | Luca de Meo sweeps Balenciaga losses under carpet - Glitz",
+    "summary": "Kering | Luca de Meo sweeps Balenciaga losses under carpet Glitz",
+    "entities": [
+      "Kering"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMVI4ckdtdGVJM0xpbG8wTDFqX19CR1BjMHlvVFAxT1VDTjlGVm9TVWo3SGJ5bDZZbFlUWFdBam1VdXZJUW9WQXM2T3JQbFZDMWxYOFFaVWJTdjY0dWlKZTZ6Z3g2bFlpWXlsMjRpRGF1LWtTVnhlMTNxdU9UMnJHcFU0OEpoc0padlREMmRXQjN5UUdKeXBGRExoN0hJOFFpc05STzl6dzF3bkxB?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 06:22",
+    "headline": "Why 2027 Will Be the Year Small Brands Do Big Things",
+    "summary": "AI is putting big-company capabilities in the hands of fashion entrepreneurs, allowing small teams to launch businesses and operate at a level that once required significant scale.",
+    "entities": [],
+    "link": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-ai-fashion-start-ups-challenger-brands/"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 06:22",
+    "headline": "How Indie Retailers Are Scaling Up With Private Labels",
+    "summary": "As traditional multibrand margins tighten, independent stores are turning to in-house labels to drive growth and protect profitability. But turning a boutique into a brand takes more than slapping a logo on basics.",
+    "entities": [],
+    "link": "https://www.businessoffashion.com/articles/retail/how-indie-retailers-are-scaling-up-with-private-labels/"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 06:25",
+    "headline": "Are Luxury Watches Still A Good Investment? Here’s What The Market Is Actually Doing - DMARGE",
+    "summary": "Are Luxury Watches Still A Good Investment? Here’s What The Market Is Actually Doing DMARGE",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jQThmWlByTDl3S1I5RzdPMFRsbjlsUGdvbVlDUFpJaWcxVjFVSXRiTGUzU3BrWjFHVkxiMjgyYkRKdXVTZFdFbzEtZlBXZGc5Tl94WHdRYm5LUXo1YmdCX2hmczU4ZDJqME8xak5ta1c1aWRkMDQ1VQ?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 06:35",
+    "headline": "Kerala artist Vivek Vilasini wins $60,000 Richard Mille Art Prize at Louvre Abu Dhabi - The National",
+    "summary": "Kerala artist Vivek Vilasini wins $60,000 Richard Mille Art Prize at Louvre Abu Dhabi The National",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZzZfTi1Vd3BMMV9jNktzZzNvX24xamhOVjhKM0FTRUdDVVlLUFd5RWs4czNsSTdFbEtOWkptalIzdzF0OVExVnRwWDc1bGVlOU5Oa2RFMDlBZTZmNXVYcHJUMFdwYThrTEhDWERvQ0NWWFVSZWJsTk5CVU1KYlRqazc5cEpINHZVamE0U1B0WW14a1VGaTVrRVlBWm83QVpyQ1JDRjhEWnZubndEMll3QnJVYWJ0MjYyd0xiQmhKREdrbzNnWDhfVmJmTklsc2VKYkdNRnE0aDZPdkpQaFRLd3gtTU93UQ?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 06:58",
+    "headline": "Fashion leadership changes in 2026 and what they mean for 2027 - FashionUnited",
+    "summary": "Fashion leadership changes in 2026 and what they mean for 2027 FashionUnited",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONlJyOWFKNTRMV1ZpOTRwenRzNFFQYktuR3FoaUZYZjJ0YW9QaWtOMUFxRVBNLXVoMlpvVjJDZXVwTnVzN1B0MzN4YmwtZ0NIa2lRcUhmN2paTkRhcXMxS28xclQxcnVLYUhMb2ZPbzJpQXV2QnlPaVo5cmp2WEd0RnUzaFFyQ2sweHV5Sk1MTW9VRTI4VzB6b3N1OHRqNXQ3TUJQeDQ4eDY3Zzc0dVYtSFhDNA?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 06:58",
+    "headline": "EXCLUSIVE: Kering Beefs Up Public Affairs Dept. in Italy - WWD",
+    "summary": "EXCLUSIVE: Kering Beefs Up Public Affairs Dept.",
+    "entities": [
+      "Kering"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmNkNWNINFBSTkUzSlpjOXMxektGeFIwemhmUzZIZlZKZHlNUUxkVTRONjhKVmR1elJJdTFwY1psWURCMl84YnNYNmVVaFhVX01RWUlyVzJsM25Id0FjdHZxYjQ1RlJudnRlZEtMUVhuZEY1RFIwdXktckNuMm8wV09KNDl4V19jdGZyb3l5RlAxdEtSS2VUcFh0Z0dSMC0wREE?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 07:03",
+    "headline": "Marion Hermes Obituary - Peterborough, ON - Dignity Memorial",
+    "summary": "Marion Hermes Obituary - Peterborough, ON Dignity Memorial",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVi1rYWt4US1nOVk5TlNGWDZTSXpEWjhfWkdKOXlWVnFxbmZ1X0FKQVlOSVJXM3FnU3o2MkJhTjU3QkNJcnp2MEwxVnFldmRyd3NscWZXWk9GMkVsN2pBck11NHoyX3Y0S04tUTY4dWpCdEJQRzAyM1NqVk1UNUxkbkJwOHdNMkxoMUw1azBnOUs?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 07:09",
+    "headline": "Brittany Double hit by lightning before Sydney Hobart - Live Sail Die",
+    "summary": "Brittany Double hit by lightning before Sydney Hobart Live Sail Die",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb1gtS2RuUnA5RTNVLWR0cEJHc1Zfd2lBWXp5STZ0OEVrTEdxQlNZZzVlZkNDem1mY3BaeFZ2Z3dWRUZOMFA2UjlFN0RzZVptWlYwbDJOQjdyLVJqeTVPV0lFbFlwNlFCNkR1cWZrdzM0NWQzUWpqaE56NVZoUWx3Y1lEY09UQ3dVVHYwZnBqNlM5T0lHaDF4YnJKeUxQSzRPS3Q4?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-16 07:09",
+    "headline": "Rolex releases the first authorised history of its Oyster Perpetual - Wallpaper*",
+    "summary": "Rolex releases the first authorised history of its Oyster Perpetual Wallpaper*",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlIwU0RoQmttTFVSdzlOV2hBd0k5X3dyclNQeXZ2bm5zSU9lSUNjNERjNjM1LVRQVkdwWU5mazV5VndiN0VQVHlkZ1hQRHNtdjIxSkZoajdiSjlPYkZBVndMRVhwNGUxaXRvTUtoU0hCcENmQkM2czlyVW1KeWsyeVFENjlHVjFHR0N4dDRsdWg5RVc2QVdBTDhPd2lENEp5TFpGRlNRdGtodWFieGdMSzZQdw?oc=5"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Museums via friedmansammi on Inoreader",
+    "time": "12-15 19:59",
+    "headline": "What does it take to make an iconic Tiffany lampshade? 🌷",
+    "summary": "From carefully selecting and cutting individual pieces of glass to wrapping them in copper foil and soldering them together, skilled artisans from the Tiffany Studios transformed delicate watercolor designs into dazzling works of art. Go behind the scenes with Met conservators Amanda Chau and Drew Anderson from Object Conservation's stained-glass conservation studio as they recreate the intricate process of making a Tiffany Tulip lampshade. Tiffany.” Subscribe for new content from The Met:…",
+    "entities": [],
+    "link": "https://www.youtube.com/shorts/4RR-tu5OkjA"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Museums via friedmansammi on Inoreader",
+    "time": "12-15 21:05",
+    "headline": "The Brooklyn Museum Expands Collection with More Than 300 Acquisitions - Brooklyn Museum",
+    "summary": "The Brooklyn Museum Expands Collection with More Than 300 Acquisitions Brooklyn Museum",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuaUhuTVNjaE8yOTdtR0puVU05eTZFQ1ctOE5vTmV4NHFHaGV6cFRjS2xpdWxYb1AzUVExNlI0cGwwLTlvV2RJb3QxTmJ4UFhGSmd5bHZ3V183dmVBbnBnNldBSWlxaDlYQjhLOEFB?oc=5"
+  },
+  {
+    "cat": "Galleries & Institutions",
+    "src": "Museums via friedmansammi on Inoreader",
+    "time": "12-15 23:12",
+    "headline": "Why this book cover is actually liquid",
+    "summary": "Explore the surprising ways Surrealist artists pushed the boundaries of book as an art form in our latest How to See linked in our bio. Subscribe to get the latest videos: http://mo.ma/subscribe Explore our collection online: http://mo.ma/art Plan your visit in person: http://mo.ma/visit Commit to art and ideas. #art #museumofmodernart #moma #museum #modernart",
+    "entities": [],
+    "link": "https://www.youtube.com/shorts/mxf5wMfVhMA"
+  },
+  {
+    "cat": "Market Trends",
+    "src": "Museums via friedmansammi on Inoreader",
+    "time": "12-16 01:47",
+    "headline": "Smithsonian Acquires Thor’s Hammer From “Thor: The Dark World” - Smithsonian",
+    "summary": "Smithsonian Acquires Thor’s Hammer From “Thor: The Dark World” Smithsonian",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSFpITFFpWEdQLTRrc0kwcEF6d2Y4VFNOeGRVNHVVcHptb3pMbU1DTjg2QndVMkNvSFo1R0FoZkxaX3V6OTNPT014V3FXYkhIVDVVSXV1NnV5RThjSVhoUjhLVGVrbGhGTk5hbjdnUlBQUlliZWQzRkloZnRlZ1Q0RjV4N21DZlJ1RzFVc2otTQ?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-15 23:36",
+    "headline": "Are Old Masters the Art Market’s Next Big Thing? - Puck",
+    "summary": "Are Old Masters the Art Market’s Next Big Thing?",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZTVpLUxHakJHU2VucFIzcFFscThJbS1yUXU5U2N6UldWdi11TDlRbDd1WVRwYmppUXhGb1o4OTBiM0NJMkc1MmNRUnFfVHk3czE2NXB6cGRUWkN1eVd4anU4dXpnbmtKQkFpLWtKMzF0M1VWYkFHaURNRk1BaEFBLU9n?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 01:14",
+    "headline": "Now, New Zealand all-rounder signs Pakistan Super League deal despite being listed for IPL 2027 auction - The Times of India",
+    "summary": "Now, New Zealand all-rounder signs Pakistan Super League deal despite being listed for IPL 2027 auction The Times of India",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQRW5hRDdaNndZYWMtbkVoZjNNdFdHbXV1NE9idE1VeEdXU1lQaUdzOExBSUNibThjNER2dXQ5WUEtNlYwZXAzV1NaNEhlT1oxcTRvbXpyNjNQWHdXQU5xU3JIUW5acmE1N003WDFIamIyQjRPTGEtOGpMZGhSVnozOEhwRDAwczl4X3hLYlBZT21aMU1LU3ZhbHFGZTMtNUx0SkFfbE5jNXl6eFpLUWZKMGhISmIwTWhDaHluRlZnNEZEOW1UN0w2Y1g5QndCeFJSWjZzUFVNSVlmZXhrYXE3Y1ZhRXpWdDNpSVdaNGRwcDBISlNiWmhHb2Q4cThUcGFKZ1dMTnV3QjRKUVBiVl9ydUpn0gGXAkFVX3lxTE1YV21KdTJpYjBaM0phZFdOYXY1Skw1RVBwNk11Q2lUOTA0NGxIYnFfTDhvX1pOa0V0TDA3ZzJTOEVGcTBnZmpycy1rUjcyTG1GdFFnNV9pRXFrZkFrbkU2NmQ4Uk1RYWtxVWZjY25XeXNMbmlWdHRxTmZpU2hFOUJsaEtLX3JNQzdXUV9nUXRMaGx2QkkyNXJ2T3NmRGlqRXVxYVFtUDdKZGxhaGVlRzkwMmJCb3NCSFdBaEdVUHNwMGxCVjRuYVZxMUdfX3pqRHU2SjlUX2gzeEVPbFN5X2ZPQjRhcVpzSkV6b2FDN0N3aXpWbmx2aGZ2NklUZTBFYU5ZNEQ4cFIyMVozMG9NUWxFUnlFdHRidw?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 01:14",
+    "headline": "Most expensive players for IPL 2027: Top 5 players with highest bids at Indian Premier League mini-auction - www.sportingnews.com",
+    "summary": "Most expensive players for IPL 2027: Top 5 players with highest bids at Indian Premier League mini-auction www.sportingnews.com",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONm44SGhEOWY1aURzTmc2WG1nRkVJVnJJVDdPN0hvbUNieThMNWJTeUEzWGhFV1RGNFZJaW5SdlU3YjM5dVJTdV9pdDMwa0xkU0p1Zkh2THRFUkdrcFMzT21ObFFkcy1aRW9RenlNcmV0ZDNvME85bXNIOEtOQ2VRQ01vYlM1UGV4WHBvMjZFdGJPWEFxN3VZVFZaR0JQR2VPa3dLeHhaZDUyNE5TNndYLW45aUZ2OUF5ZWg3UWlmZVpFOFFFaFp3ZXB3eUVZQ294dXlwc0lrTGZkQQ?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 01:15",
+    "headline": "SJX Podcast: New York, New Records",
+    "summary": "On episode 58 of the SJX Podcast , Brandon Moore and SJX discuss Seiko’s pursuit of precision, following SJX’s lecture at the Horological Society of New York’s inaugural Chronometry Talks lecture series . From Swiss observatory competitions to the first quartz wristwatches, we look at how Seiko helped change watchmaking — and why storytelling became more important than precision once accurate timekeeping became available to everyone. We also discuss the latest New York auction results and how…",
+    "entities": [],
+    "link": "https://watchesbysjx.com/2026/12/sjx-podcast-episode-58-hsny.html"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 01:27",
+    "headline": "Holding the First Public Printing of the U.S. Constitution #sothebys #ushistory #rarebooks",
+    "summary": "The Pennsylvania Packet carried the first public printing of the Constitution of the United States just days after the convention closed. ►► https://www.youtube.com/sothebys/ Want more information about the sale? ►► https://www.sothebys.com/en/buy/auction/2026/reason-and-revolution-extraordinary-works-from-a-distinguished-private-collection-part-2?lotFilter=AllLots #Sothebys #Auction #History #AmericanHistory #USConstitution #Constitution #FoundingFathers",
+    "entities": [
+      "Sotheby's"
+    ],
+    "link": "https://www.youtube.com/shorts/j_PoyRq2bvU"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 01:38",
+    "headline": "Five Takeaways From a Record-Breaking Year of Watch Auctions",
+    "summary": "Journe watches sold for a combined $71 million. By comparison, 259 Patek Philippe watches brought $58.5 million and 257 Rolex watches brought $23.6 million. Estimated at $500,000 to $1 million, it sold for $7.02 million.",
+    "entities": [
+      "Sotheby's",
+      "Christie's",
+      "Phillips"
+    ],
+    "link": "https://observer.com/2026/12/five-takeaways-record-breaking-2026-watch-auctions-phillips-sothebys-christies/"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 01:39",
+    "headline": "Five Takeaways From a Record-Breaking Year of Watch Auctions - Observer",
+    "summary": "Five Takeaways From a Record-Breaking Year of Watch Auctions Observer",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZEx2OW03SUJBSFdYMWFfM3NETU1EX1BuczJrb3lHc29nNXp1QjZNVzRQWEhvNmNuMXR3LXdWcV9xaElEMFJSeGdVNDNQOEpYODRxR3k2Z1l0bU9aSHE5X19YTFA4eHFmdUh6RjI0dFR5dWtESXRmRXBKZkFINDVlWWJDSFpBOGx2QzBTNG1FdTE0ODQ1ZXdkTTVIM3IzTjZPYTNLVDBnLTVCOGdt?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 01:42",
+    "headline": "“First” Pure Landscape Painting Pulls $6.8M at London Auction - Hyperallergic",
+    "summary": "“First” Pure Landscape Painting Pulls $6.8M at London Auction Hyperallergic",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeXo5aDl4Z2c1bmZNaV9lcDdZazNJTlJzRGNLeEhaVVYzQi1kUDN4eFFPMHhUTTY1aS05N25nR0RORElIMmotRmQyY2NhaXJPVjlreWcwU1ZDUlg5NWEzajRVdV9MUXdNSTAzSE9JNkhnQ3dHZGs5dnhDZnhDVFFfV1R4aldqeF80bl83ekln?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 02:38",
+    "headline": "1965 Aston Martin DB5, Chassis 2086/R, Heads to RM Sotheby’s Arizona in Silver Birch Over Red Leather - stupidDOPE",
+    "summary": "1965 Aston Martin DB5, Chassis 2086/R, Heads to RM Sotheby’s Arizona in Silver Birch Over Red Leather stupidDOPE",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzhvUFRYbGJ0aXp0YkJZb0E5OHNIWTRxVW9kNWVtek0xaDBKTy0tdXlQV1hBQV9TZjdFbkF5UWxtRVVOU2kwb1B5SkthZlZTSkVxRjktN2VyVVotOU9lU3dWMkYtdjRIY2lLZjg5SHRFUFp2QThNYWF0bmhiY2dSUFI3SDNULWQ4bWljOGVSZjE?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 04:13",
+    "headline": "IPL 2027 mini auction results: Complete list of players sold",
+    "summary": "IPL 2027 mini auction results: Complete list of players sold with price originally appeared on Cricket News . The IPL 2027 mini-auction takes place on December 16, 2026, at the ITC Grand Goa. Lucknow Super Giants carry the biggest purse into the auction at ₹47.45 crore.",
+    "entities": [],
+    "link": "https://sports.yahoo.com/cricket/articles/ipl-2027-mini-auction-results-040001664.html"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 04:13",
+    "headline": "IPL 2027 mini auction results: Complete list of players unsold",
+    "summary": "IPL 2027 mini auction results: Complete list of players unsold originally appeared on Cricket News . Around 280 players enter the IPL 2027 mini-auction in Goa, competing for a maximum of 66 slots. READ IPL 2027 auction: Order, sets and base prices READ How to watch IPL 2027 mini-auction show: TV channel and live streaming READ Which players have pulled out of IPL 2027 before the auction?",
+    "entities": [],
+    "link": "https://sports.yahoo.com/cricket/articles/ipl-2027-mini-auction-results-040001314.html"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 04:14",
+    "headline": "Kandinsky Painting Sells for $85.8M at Christie’s, a New Auction Record - Artnet News",
+    "summary": "Kandinsky Painting Sells for $85.8M at Christie’s, a New Auction Record Artnet News",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMjhXdkc1UFhIeWc0SXlpeW5pUXBEMkFTby02TlFVYnpmWjZFRnRid0ZjaWM5eU9YRklCem04OXJjRURyQmNKODdiQUtrWXRCNVJJYU5URS02Y2ZIUGJzemVNM0pneFlNaU5vTVZaMUd5bHJ5a0FCeldxZmd1UER3RnpGQ0nSAYwBQVVfeXFMT2lqMHlyOU1CbXo3d2xydEhDQ3U0NVgzVVFxMldWeTMtR2p4TktIeVg1Q3RxeXVsLXlRTlpaaHJxS0wyVkxOQ29zUFh5TkMwZVV3VThHbUlIY2N0Q28wdnczMWR5NmwwcHpLRE13UkFLdDN2SzByQWlfMFJhZFl4M3JJZUdBMVdPTVp3MG4?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 05:33",
+    "headline": "Lalanne, Giacometti and McKie Led New York’s $117M December Design Week - Observer",
+    "summary": "Lalanne, Giacometti and McKie Led New York’s $117M December Design Week Observer",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWVhVNUxHT0lYR3JheHptMlozcmpVT0NpTWlOZXF2ZXFhOHNkaUZVSGY5R0RkY3NqSFE2cHp5RTJUZVRkSHlDX0pVZ0x4N3hJVmVVSDhOZUt2c0tBUzk0cHFyOUhoYjNWS3F5bWM1UlRxYXcwNkRNbWFGNjB1RE1yY1VsQm5NZk5LRWdJS2lFeEhmYnZLaVc4LQ?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 05:51",
+    "headline": "Basquiat’s Leonardo Inspired Masterpiece Headlining Christie’s 21st Century Evening Sale - Christie's Press",
+    "summary": "Basquiat’s Leonardo Inspired Masterpiece Headlining Christie’s 21st Century Evening Sale Christie's Press",
+    "entities": [
+      "Christie's"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORXV4RmdacnFUWW5FY0pqMThkWUYwc0hGYmtVMGlGVjhvUlU0Q0RBanQ2QnRsMFd3dFVKRnoxOEpFc3VlOUswWHJ3WHpMM2Y4dDBvY3FCRHRrZ3M0M29HZlQ0M1NnVjVJMDl0UkdUMmhRQ2R6ZWQ3LWQ2RTdESVBDNmQwTjBjeDFFMGU2ODVYczhOYl9nVWRkNXdoaHZMRG5CT3YtR3lZYVpMR1NqRGJHeFIwVy0xQQ?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 06:14",
+    "headline": "Michael Jordan’s first NBA Sports Illustrated cover breaks magazine auction record - Yahoo Sports",
+    "summary": "Michael Jordan’s first NBA Sports Illustrated cover breaks magazine auction record Yahoo Sports",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHFjVVY5RmpLcnVHQ2w0cFhsVVZTSkZkRG1CcFR2NkE1dEJuQjlDbm1Va2pWYUlzLXJtc0FLTjRqZG9hN1JKUlVYT0dTRjlRbEZhd3RDU3FjbDhtMG9KOG5TR2RVRXdpWnFvdjdWdjcxWUNiTnhPNjdpTkhYOTY5WjZLeDQ3ZW1NV3I2M1A2UXMzWFZVN0ZsZnpn?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 06:14",
+    "headline": "The best art auction year since 2007. Pity about the prices - AFR",
+    "summary": "The best art auction year since 2007. Pity about the prices AFR",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSkdUY2Z4SkFqWkhYcmh2NE5sb2FPRHJkdndUVEd2YlEwY2ZUZTgyZDA3QUd5SkRTNzAxd0xrcDRCdlA2M2dXcFFrNGV2T0MtblRqVWVVR1RESjFOd3ZOcFg4bFBkTjV0ZnZCcVljczN0bU4yNEhkajlFamVBNXVfYVNxaFdrV2ptMDVPVzJ1b2ZPME9RdHctcEJibENZTDhEdy1vV2Z0QWViWUJUVmZhUGVPeWFTWXlrbERwbWttWHp2WXdHbEE?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 06:14",
+    "headline": "Luxury auctions cap a record year with US$2.1 billion in 2026 sales - The Business Times",
+    "summary": "Luxury auctions cap a record year with US$2.1 billion in 2026 sales The Business Times",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkVtSHdpbEZ2c1pCaHJRWHNaeUE1VlR1WGxmQlJGVWFLS25ocGdidEtLVzRqSDhpTVUyQ2JXb3o0eUNCS0xlOEZjdzVma2xRblRFS08zUnQ1clRNWTZoOGdPdzIzbFBLYVJRaUVma2RKYnYzbVgzRlhsVVdpZVhBWW1TV3BZRm96Sl8wY2E4eDRDZFF4eGtJN095MkxvaHlSUE5vNVBad2QxZDBFZzRReQ?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 07:11",
+    "headline": "IPL 2027 Auction: Sri Lanka's Matheesha Pathirana Becomes Most Expensive Player in IPL History; Sold To MI For Rs 28 Crore - NDTV Profit",
+    "summary": "IPL 2027 Auction: Sri Lanka's Matheesha Pathirana Becomes Most Expensive Player in IPL History; Sold To MI For Rs 28 Crore NDTV Profit",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONVZHemhSYVowNXVJSkJfbXZ6UmVDVmtKbDBlRGlUUmJTbkNFY2xJczZCLWk3YXBlbVYyX1RpUWpFeVJ6YWRRbmlCeVNkd1lMUVNsN1lMZE5xaWJLZXVkdkoydndOTkFtTlBCTkdKWnhHYTMzbTBQN2MzbGNvdWxJVU9LWkxoT3IxVk80WjZSWWpOOXBfY1lGZWdNSXlZSGNILU54WjdrcXpFUkpHUEFiSjVJbVRDR3lhWmpsR1JGVFJsbWVpZUd2VVJOV0RuOVFoUDBIV2UyaE9SaEgtcE0wOWhQVFBXRkZQMHpWR1VXTFR1Rm9m?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 07:11",
+    "headline": "Matheesha Pathirana sets IPL auction record after Mumbai Indians pick him for INR 28 Crore - Firstpost",
+    "summary": "Matheesha Pathirana sets IPL auction record after Mumbai Indians pick him for INR 28 Crore Firstpost",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYTVGaVlzRXJDMTFERzA4TkxEX0NuNGVZS3lJNW1VUFNMeXpoVnlCcFZPVFo0NmhhRVlQWWNIdHBycWxpRnZyTEc0VTBqQjBGeTdWd3B5dEszUDAzcTBlMmRKOTZFNUlicHcxVVVhVFpRSktMcVVEOFNzZ3RfeUFkZUEySmdvMzd6c2lKU1VoQ1FzX2gtUUFEVm5VeDNNVng3ZXdqc05UWlZXSEhDbmFxMHdSSkVqdHZDbllFRmdfY1FSeUUtaW9fT1RBWk1RUDl1MmRacTVuejN2X1XSAeABQVVfeXFMUEFkS0Eyelg5RHJEazdReHR4djlxQ3Jva3lXUjYwdmRYdkpQRmFaVHR4Vk05bG9iM0JGN3ZfUkhrSlBnTXU1QzBPT1JmcXliZnlJSTV0WkNQMHpJWkM3THNNYS0ydDFsdGZZcHZRTkV6WWNXQ1c2R2JMX0dVVnNTWFZnOWt2YzB1WW10V3JnV2FhdHpWSkxkT0ZURUQ1bkQ2cTlncHlfNjhJQ1BDYk96MkNYNFhGcldKZDRwN3RQZWgzaTROdmtMbEh1ZU9XUFJVZ093WlJfNGstYU1tSTU5cTc?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-16 07:46",
+    "headline": "Matheesha Pathirana breaks Pant's IPL auction record after stunning bidding war",
+    "summary": "Pathirana set a record with a Rs 28 crore bid at the 2027 mini-auction, as Chennai, Punjab, Mumbai and Delhi competed for him. Chennai withdrew as the price rose. A rule capped payment at Rs 18 crore, trimming Mumbai’s purse.",
+    "entities": [],
+    "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/matheesha-pathirana-breaks-rishabh-pants-ipl-auction-record-after-stunning-bidding-war/articleshow/136780948.cms"
+  },
+  {
     "cat": "Art News",
     "src": "Fine Art News via friedmansammi on Inoreader",
     "time": "12-14 23:37",
@@ -1276,599 +1879,5 @@
     "summary": "“Consistency matters far more than duration,” says Andreewitch. Send Vogue' s senior beauty & wellness editor an email at beauty@vogue.com. Email Margaux at beauty@vogue.com .",
     "entities": [],
     "link": "https://www.vogue.com/article/lymphatic-breathing"
-  },
-  {
-    "cat": "Market Trends",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 22:41",
-    "headline": "How To Do The \"Olsen Tuck,\" As Seen On Celebrities",
-    "summary": "Send Vogue' s senior beauty & wellness editor an email at beauty@vogue.com. Email Margaux at beauty@vogue.com . The Vogue Runway app has expanded!",
-    "entities": [],
-    "link": "https://www.vogue.com/slideshow/celebrities-doing-the-the-olsen-tuck"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 23:57",
-    "headline": "Interview with Richard Mille’s Marketing Director - WorldTempus",
-    "summary": "Interview with Richard Mille’s Marketing Director WorldTempus",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmhQN1pvbUtSNW5fWWRfb0k2emJqT2Npam9nc2xLenJnTl93eEZLNF9WaFQ0S0NCWnJFYmhxMHlFczNTVUdpMUk3emp4MnYwdGIxSXRQLW5RakJ1X1J3Z3JqOUZCNVlFY09jMUxEZXQwWDNselNib2xVOUpoMWx1ZmpjMzJkcU9SS1M2S1J1c3VLLXhhMkIwSVU1dU0tTHlWWk42MXRwd2dfZUdEaVMtcVJzcXRVNlg4NFE?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-14 00:14",
-    "headline": "Hermès Apple Watch: Price, Bands and the $700 You Pay Over a Regular Apple Watch - Digital Boom",
-    "summary": "Hermès Apple Watch: Price, Bands and the $700 You Pay Over a Regular Apple Watch Digital Boom",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zYldIQXU5NDlUTG01bzlzRWRJbEZKT1dqXy1yQzlUeFZYcWdiWFRnendDLThoRndwanZscmFEVkF2Q1lvZDVlY3Eyc2Z2SC1BNlowSlRwSHl6U2k3V0lKTg?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-14 00:23",
-    "headline": "Verstappen Daytona Debut Drives 25,000 Rolex 24 Ticket Sales - BVM Sports",
-    "summary": "Verstappen Daytona Debut Drives 25,000 Rolex 24 Ticket Sales BVM Sports",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd2UwTUpQR0p0UWcxbHVpOWswMVk4dDNFcGlJVHJoaS1wYUcxYkpPUHVQM043bzBqSWthWUlqaWktX3hvbGhlMTMzbTVra3ZuUHAzc2JWR3FYVEcyRC1TaENxRlF5QmRXdkhqdktVVXVkY0Vwamt6V2o4bjUtRjZnMnBlNFkyRERWaE44aWlhdTl1dzNKRHJGTA?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-14 01:22",
-    "headline": "Rolex’s New Padellone Perfectly Balances Tradition and Innovation - Prestige Online Singapore",
-    "summary": "Rolex’s New Padellone Perfectly Balances Tradition and Innovation Prestige Online Singapore",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdFpVRmlndElTenkxUDZKQW1oQXpzTGhOcmJxdDNES0UxUjYxUHN2YkUxLUxKSVRMaVVFM19KYVlRcjJ2OUZ5cGRqcVgtN2pibGpHNmxBNC1OODFKcktXMmxMdFk1MmtnX2xGWHhVQlVlREVPTi00VGtESlJTbmZKQWU2eDZGUmU5VHdFVFQ4Z05nNC1JMndaek1CM2FwTVFFbVJ6NkM3T0J4dkU?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-14 02:09",
-    "headline": "Goldman and EFG Hermes expect Egypt interest rates to rise - DNE Africa",
-    "summary": "Goldman and EFG Hermes expect Egypt interest rates to rise DNE Africa",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBORDVNcklEVDFrSi1CVy1GMlFDQmRna2gta3ozNTQ0LS12RDlma1dHUkNuaHpwc1dhSGZmUmhsOWRxMUZNdkdQWXJQNDRqOV9FLTFMQnlkLU5QcWRHZzI0cmdIdjJ4VHlTOU9HamdxcmFLd1hkVnc?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-14 03:10",
-    "headline": "Fashion’s changing of the guard: The women reshaping luxury - The National",
-    "summary": "Fashion’s changing of the guard: The women reshaping luxury The National",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeUxfNGl6T0k0XzJRRTlvT3RVZl83NFE1UFNubWNuaS1JWVpJQzc2N3Z1bEhOUHR3c0hpczdxNjlvSE5xTXdlVXNvSDZLRlBWeGRQQVdNX3I2SFBTZzRWa2ZYNXFSdm41TDB6NHZIZWp2cEV0OGdlcnphNVlBYVNiMVBHZmhnWmZ4bG9JSjhxZUlfTGdVSGpJV095dHhtcHBmejRKR1Zkd3A4NTdxZTNnQlA0MDBtMWhtbHZodTFKdnVIakZ2?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-14 03:25",
-    "headline": "Nayel Nassar Claims First Rolex Grand Slam Major Title at the Centenary Edition of the CHI Geneva - greatreporter",
-    "summary": "Nayel Nassar Claims First Rolex Grand Slam Major Title at the Centenary Edition of the CHI Geneva greatreporter",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTBpMDdtRFFqeEtjckJ4X3pJbnBKMVF1d2VJcThxTWdVeW1qM2h3SmtQMTV4Q20yWkFLMzUtMTZweTkwYmdJRHpvWWYxV011cU5NUWxFdTZNQTF4SnR6MUVmS1RBeHZiUzRjblc5cFFZV1BBeGpfb1VtQ2Y2SUt4eE5Yb3dmTERGVXJjcHY5MmQyVzZONDIwTk9Udlg5UGswU2lhSWtDdGdweF80dGpHNFBBWlVKb01YUWc?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-14 04:08",
-    "headline": "Kim Kardashian paid a fortune for her bag. - Haberler.com",
-    "summary": "Kim Kardashian paid a fortune for her bag.",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1MUdTaWNyajQ5ZkdnU1JCWHdDZjV3SXlVaWFUODhIZ1NXZTFHSFpldHZteGJoZDRyVS1feG0xekRZNU4xWkQ3dFB3d2tjMWNEcTRwZHR0Q1Z3ZlFCSzhZei1KLVZ5NHhYdGZqOHhwaUtVcHZsOTlkMngwQ19mVWc?oc=5"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Museums via friedmansammi on Inoreader",
-    "time": "12-13 17:03",
-    "headline": "Cycle World And Motorcyclist Magazines Go To Barber Museum - Adventure Rider - Ride the World.",
-    "summary": "Cycle World And Motorcyclist Magazines Go To Barber Museum Adventure Rider - Ride the World.",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa21ySTBUWWp4ZTRDN1NQWFJZVXdXbjk1ZHB5WjdJbVlNZ2xPR1k5Q25wUlJEYlpOUktLYjNWYWEwWnRJSmtBQTc1WjRDRWs5ZEdGOHQ0ejdURzJFMUhlRmFUaEdLaVpEWDJhOW5kSW9hZV9iWGpZRjlNSW5nb2E0bGJfM0FzWkIydHh1Tw?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 18:31",
-    "headline": "What Does a Chanel Cuff Have To Do With Monet: Inside the Pauline Karpidas Jewelry Collection",
-    "summary": "The Pauline Karpidas | The Jewelry Collection auction takes place at Sotheby’s New York on December 8. ►► https://www.sothebys.com/en/buy/auction/2026/pauline-karpidas-the-jewelry-collection Still haven't subscribed to Sotheby's on YouTube? ►► https://www.youtube.com/sothebys/ #Sothebys #Jewelry #AndyWarhol #FineJewelry #ArtAndDesign #PaulineKarpidas #HighJewelry #Cartier",
-    "entities": [
-      "Sotheby's"
-    ],
-    "link": "https://www.youtube.com/shorts/7eotlRtDZII"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 19:19",
-    "headline": "Iconic beanie from original 'Home Alone' movie heading to auction - WMTW",
-    "summary": "Iconic beanie from original 'Home Alone' movie heading to auction WMTW",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSU5Fd25GZnFnV3Z5MGtqbFh4eVhRZXpZbk9xTjVqYXpOVTlsNS1XSlczdmQtVkp5NVJfSGxmTDc4VVREN1NxcEg4eDJZMnVaZnNjdFpWbTMwZmlxMmt6a3N0WVNIM0otZlNWLTY1YWh0M1NrYkxrNlQ1RUZNd0l6NUE4QkVEUQ?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 21:11",
-    "headline": "Trailblazer: Ted Turner's America at Christie's: Bierstadt and Moran, January 20, 2027 - stupidDOPE",
-    "summary": "Trailblazer: Ted Turner's America at Christie's: Bierstadt and Moran, January 20, 2027 stupidDOPE",
-    "entities": [
-      "Christie's"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTHk2V2pxSm54aTRuMzFqRnZnOVVfQ2p1ak9nNmtVZmdBSTA0YmZKT2toUnFVRjR3SnBkTldDeXZQbGZ1UllKUUVYUVoxelFHNGhHNExjdXlDZS1wTktEWHVSN1VPUWg1WVBVSGh3TXduRnFRSGpEVjh2NURFYXhXbER2M01odHhFcHFnbGppcnNOS0hpVWtNTg?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 21:12",
-    "headline": "Iconic beanie from original 'Home Alone' movie heading to auction - WBAL-TV",
-    "summary": "Iconic beanie from original 'Home Alone' movie heading to auction WBAL-TV",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGpFeEJKT2hUT2E4SkZoYkZjb3JMeTlLRl9ES3N6SW1MWU56NTVfTGh2WDRzcGRJWWVNSE5mNlN3TjZwX3dfcG56M3NOSEFfaG9vNVliQVltdG1KSDlUM2J5QWRVMHF3UFZJTUdJaFBuSVd0ckdmZHZBTkpCLTBBYlhqRl92cUFL?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 21:12",
-    "headline": "2022 Lamborghini Countach LPI 800-4 With 848 Miles Heads to RM Sotheby’s Arizona - stupidDOPE",
-    "summary": "2022 Lamborghini Countach LPI 800-4 With 848 Miles Heads to RM Sotheby’s Arizona stupidDOPE",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUVNCa1dOdDg0NjRibEFrV3ctdzRHUXVSUEsxcEVHdVdLSm9IblpGSTRYSDhWRVcyaGhZUzJzV2lTdy1Jc1lnbldfNXU3VkZnaXVJbnhPeXE4WHFteFYySWloMVJwLVpja3EtMy1YZC13elJaRXFkbVU1Xzd4RmFsYTBjOHJMYzI2NW8zYTlxR2U?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 22:14",
-    "headline": "Iconic beanie from original 'Home Alone' movie heading to auction - WCVB",
-    "summary": "Iconic beanie from original 'Home Alone' movie heading to auction WCVB",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWJvdzdVZFFpX2k1X0hQcnZ2RnZ4TDUxZE1VQlJqU1lualJWbUtBS2ZmRVIyOW5PUGVZbXZ2QTBhVF9qZWt6b28wWHQxek14cFNmMlc0dmh6eHIySE1kTzRPY28xczhKSTlEZUdVbUxBYkxuN1BnYmxxYlViMTZZYnVHVkhfQQ?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 23:06",
-    "headline": "Martin Luther King Jr.’s Final “I Have a Dream” Draft Heads to Christie’s in a 7-Page Handwritten Manuscript - stupidDOPE",
-    "summary": "Martin Luther King Jr.’s Final “I Have a Dream” Draft Heads to Christie’s in a 7-Page Handwritten Manuscript stupidDOPE",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTTdtc2ZRcm9fOUJoS3hTeGh4X1pDUEZBYUFQWnpRN3FpWkViZDhTcFV6MVlIcnpONV9JdjI0X1h1dnZ0TmJBa1lCWjlpUFh5bFhXYnZDV2poWmFrNXNzOEtzTEJLdnhOQlRmZmV3LWtDQ1V3eXFIOUhadmdlQ3ZBQzk3eTdDbmhXSDhVdmQyMmQ?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 23:19",
-    "headline": "Christie’s Reports Record $8.5 B. in Sales in 2026 as Art Market Recovery Gains Ground - ARTnews.com",
-    "summary": "Christie’s Reports Record $8.5 B. in Sales in 2026 as Art Market Recovery Gains Ground ARTnews.com",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVNUVEo2cUQzYkFwc1JZTEV4OTdqYzRaMzgwUEFlVlhhTVVnYzBCS1J1U084YkE0ZVcxaFU5R3RkUWxCOVYzcWdjZUFidXBHeWxVb05Wb2kzLTd5T1VpaldBUkZwM3RjVUVXd0tlY0dmM3VWQ3RKeXNrLTFmWWZDZ0x1QVpXakh3Yzl0UUFtdTM2TG9UTDFfY2ZTdkk3WmtqZ1E4aUtabTVONWJSbXc?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-14 01:04",
-    "headline": "Sotheby's The American West: Bierstadt, Whittredge and Russell Headline January 22, 2027 - stupidDOPE",
-    "summary": "Sotheby's The American West: Bierstadt, Whittredge and Russell Headline January 22, 2027 stupidDOPE",
-    "entities": [
-      "Sotheby's"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vWnVkVFBOV2hMVWZqbXdQck5wYzlUbVFwUFZkOWs4Q1BrQ0JwRG9wLTJRZ01NYVNGczl0c25nMENNcWdEUmh2UWpURExYNUc3QmRMV3ltYzhpOVQ1OFpDZ09aYlQxVGFaeW5YbUdRY3pTazQyWThLY3k1ZDhnQ0k?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-14 01:07",
-    "headline": "Dianne Kenworthy Obituary Dec 10, 2026 - Anderes - Pfeifley Funeral Home/Christie - Anderes Funeral Homes",
-    "summary": "Dianne Kenworthy Obituary Dec 10, 2026 Anderes - Pfeifley Funeral Home/Christie - Anderes Funeral Homes",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRM3BmcXh4YWk5VTFneUhLLUctZTZQamc1Mk16S1ZtMXVvQVcyX3hYVGJXTmdNOWNWc2x0QTZ1N01yQXRVVi1SQUVUWVpIU1ltYVNNeVFzc3VJYTdpWXJfbGlIV0o?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-14 01:07",
-    "headline": "Steve McQueen’s Ferrari NART Spider tops Gooding Christie’s first Retromobile New York sale - Tarmac Life",
-    "summary": "Steve McQueen’s Ferrari NART Spider tops Gooding Christie’s first Retromobile New York sale Tarmac Life",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM3ptbTVuZEJlVmE1LUY4b0MtSUdoSmVrcnNFYzY4dllVekItWFJmNnNKYjRDU3RTTElkYzlmQ2R1SFM5ckdTZzdFdFplV3BXcGxtMzdYbVNoZHVyUHZQampTRlc1TTBIbDBFVHI3c29jLWpRcW4zSGFMWHJYVGQzTHVpc3lHdjJVU2E0cml5bFBJOWlPUFVoaFE2RnQxTEFXZTRiN25LQWY1TUdBRWZRWkc5REd6YnhMVDV5Q1l1dk16X3J2?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-14 01:27",
-    "headline": "Is a 1990s Insert More Valuable Than a Legend’s Classic Rookie Card? - Yahoo Sports",
-    "summary": "Is a 1990s Insert More Valuable Than a Legend’s Classic Rookie Card?",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNemZSYzk2YnFWMi1vZm1OWXZraGZqTkprdzZUZEswc3Z4VURLbi1VZjdld0ZfZzNldGNhb2JZdEV2dzNiX3Bnd2t4WTJzT0hGRjVlYlVZLXNQUzBQb3FWVGJtLVkyRWRaeGFYWVRaUDJ2NEdjT054bk1JejZwOGZvMFZTdTI5aWFYVmRLUG85V1VZUXhPUVd0cGthUQ?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-14 02:01",
-    "headline": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - Boston Herald",
-    "summary": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million Boston Herald",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43ZkJLM29NWl9yNlg5amNKa0hoMU5JVmdKbTNMQklfSENtX3lKY0RDQnhSRWxKU0huQVozMU5IS3dyUDlma2ZYZTYxRnZIOXdlLVRwV1lqR2dzaTdUUkltbncwcV9feExyY1dUeTBsc1VPQ1d1TFpJdA?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-14 02:01",
-    "headline": "Augustus Saint-Gaudens' Abraham Lincoln: The Man at Sotheby's, January 22, 2027 - stupidDOPE",
-    "summary": "Augustus Saint-Gaudens' Abraham Lincoln: The Man at Sotheby's, January 22, 2027 stupidDOPE",
-    "entities": [
-      "Sotheby's"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdW8ySjdGWVJQSF93V0staER2eWgzS0I2ajhMV1dkQlEyMnpCLU9ad0hRTUdXU1BFN2ZwMmw5Z3lDWGRZZzI1UmViRnUzcW1kUHBsNllmYl92RlItVTBHZkN6UnA1cEh2eFE1bjl5aTEyMXN3aV9Xbmc2a3NLOU95X3FpclVnZDlDa2FlOXB5MWpYOFc0Q0E?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-14 02:03",
-    "headline": "Trio of 1960s woolly sheep sculptures fetch record $8.66M at auction - FlipItMoney",
-    "summary": "Trio of 1960s woolly sheep sculptures fetch record $8.66M at auction FlipItMoney",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcEk1VmpQSXZSMXg4ZjNiRFczMjgzQU5weENiNlVOZzJNeXIzaEJfN3NpczROeVc1N3AtVjluUXhTOGhKQ1ZnOHpHU25obldkY2dfdk9WY0U3akNId1RDeGhKcnhXWGd6SnFrcDB3ajlaamVLeHpJd3pJdExuLTk3VTBZZ3gzVENjWlBsSm9hR0tGWEZlUTBWbg?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-14 02:30",
-    "headline": "Buick GNX No. 450 Sold for $200,000 in 2024. It Returned to Auction and Brought $427,000 - MotorBiscuit",
-    "summary": "450 Sold for $200,000 in 2024. It Returned to Auction and Brought $427,000 MotorBiscuit",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMkxHY3JreXhrd09nenlDaWFLWlRKRmJKS0k1UWFjWHJYaUF5WXpDVS1tT1JvYXpSNzlsWXFXZ1hDTDBuTHNJSlhINXpqMkxaX1JDUkZ4ZXJfTklVWFdSMjNaaHNrOGVONHJ2em5Tb0thbkRBZWNzZ0oyQ1hnYm45X3JQSmZ2czV5WWs4eG03cFNLd3RGUTZLbFYyV2dzR05TRDV2NUdiYVEtd0dWeDR6R0lB?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-14 03:00",
-    "headline": "Iconic beanie from original 'Home Alone' movie heading to auction - WLKY",
-    "summary": "Iconic beanie from original 'Home Alone' movie heading to auction WLKY",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUTZzUjUweWxEMjZvNXNkR0M4Q1NzUU01UTRJcWloMFNtbWswNjJiZUhIaUEtLV9mY0RncGNJSW1NOFB1UU9LUUdhZ3F5Z2NEdVJzTWs3RDB3bHdjMkJWRGlfNGNmUExxSC1OWnNmQzhtMWl1ZFctd1o0YnRRVkdGaUw2R2h0UQ?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-14 03:28",
-    "headline": "Princess Diana’s 'revenge dress' sells for $5.8 million, shattering auction record - abc23.com",
-    "summary": "Princess Diana’s 'revenge dress' sells for $5.8 million, shattering auction record abc23.com",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbEpXU1R5VDlzTldrQVp3R2lIYmJ6ZEc4VkNWMl9SNmdJYk85VUZ6YzhqYlBvcmxLX2xFZXRzT3Z0czV6VzR6YW9qMk1lVkU1VmR5VGhTUzY3WDVmZ0dtSl9GUDlHQzRKalJ3MFhNRHpWRFRfYUZQNWQ5WHNpWG1xU1ZjNXVIMzJiTDRteVhNVC1MVjlvTGp6Z3pDbW5mWS16UllIQ0ZSVmZySTB2LXk5bHQwZHFDN1NEVGxrM285RUplQU9FRDRwbDI0emxPZEFk?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-14 04:05",
-    "headline": "Sotheby’s Master Works on Paper Spans 5 Centuries in New York on February 3, 2027 - stupidDOPE",
-    "summary": "Sotheby’s Master Works on Paper Spans 5 Centuries in New York on February 3, 2027 stupidDOPE",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdkxWRF9iY25kM0s4VXlsc3QzbkZLTDdFUkNFaG5ZSlpKQTFhSHlRVG9sUW96U0tXNE9GbWgtRHNqM1dSMm9qWjZMMFlfMHllMlpCNXVqMFY5a0dPZ1RzeVctSU5UOE04ZGJoaXRkMnRHeUlYUEhxUGtBR045VTNyZGFNQmRSaHdiU2xUT2loRVBhcXFzWEE?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-14 04:05",
-    "headline": "A Legacy of Excellence: The Jean-Luc Baroni Collection at Sotheby's, February 3, 2027 - stupidDOPE",
-    "summary": "A Legacy of Excellence: The Jean-Luc Baroni Collection at Sotheby's, February 3, 2027 stupidDOPE",
-    "entities": [
-      "Sotheby's"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQXzJDMXdPRFJHdWNwaE54Y0tTUWFMaU9Dc2pDZzV5NXRfcXUwYlhGQ01od2NkSy1reTNma2Y4NXg3UTZfM3pfT1o3Y0NkVl90TGxjenpiXzdNVjVSaWRuUzNzdUxvT1FZODJzc0pnRm8tZE5LNjh4aWhwbUxiZnBjWWlaY3E4Zkll?oc=5"
-  },
-  {
-    "cat": "Art News",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-13 00:25",
-    "headline": "Best Art Basel and Miami Art Week 2026 Parties and Events - The Miami Guide",
-    "summary": "Best Art Basel and Miami Art Week 2026 Parties and Events The Miami Guide",
-    "entities": [
-      "Art Basel"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hZlpPNDNfN1BDc3A4Y1QwS2xVd21pUFFPb01IY2xXcjhOSkFGN3F3Tl9ERi1OQ05iZ0xDNU50ZjhWcEs5Sk1SdEpsbjVfTG00UFNxbWNTWmpBbVVrMG1hVlp2bGg3Tm9fbjYzeVppYW9PclZ5ZnppRVlyNW5hRE0?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-13 05:19",
-    "headline": "BitBasel Brought The Next Renaissance to The Sagamore South Beach for Miami Art Week - RESIDENT™ | A Luxury Lifestyle Magazine",
-    "summary": "BitBasel Brought The Next Renaissance to The Sagamore South Beach for Miami Art Week RESIDENT™ | A Luxury Lifestyle Magazine",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNVByaDZwelF1UjZQMmE3N3NiSVBpd2lGOV9tMURFUG9aelVPdHU4dzVtZVFOYV82eS1FT3BXdGRTRVdPVnJxN2tmNXpzY3cxQ0ZPQTJfS05CSGNyOHRDZjVjOGk4SUVxUUQ4YzRMVmhvbVllcVdMeERPMTJRM1FtRGxCcklyWXVtYnBXZEloZUxVeWhnaVI0aw?oc=5"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-13 11:15",
-    "headline": "From a ₩26.2 Billion Basquiat to a Newcomer Born in 1998 Who Sold Out... Works Sold at the ‘Super Bowl-Level Art Fair’ [Art & Money] - 매일경제",
-    "summary": "From a ₩26.2 Billion Basquiat to a Newcomer Born in 1998 Who Sold Out... Works Sold at the ‘Super Bowl-Level Art Fair’ [Art & Money] 매일경제",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PRmRNdTVkdFplTFVsUzh2SlR4MWlLRm9DZlpwTHJSX3dZR3BMd0pXbGdIbHpuQ0hFVThjU1V0bVlIbDhhc3pYRHRLdmk1cHBRRVE?oc=5"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Galleries & Artists via friedmansammi on Inoreader",
-    "time": "12-13 08:12",
-    "headline": "Vente aux enchères : chez le peintre nabi Maurice Denis, la famille en héritage",
-    "summary": "C’est une plongée dans l’intimité de Maurice Denis, une véritable chronique familiale, que cette vente aux enchères d’œuvres de Maurice Denis. Maurice Denis, \"Portrait de famille [bleu et jaune]\", 1902. Dans l'intimité de Maurice Denis : collection familiale.",
-    "entities": [],
-    "link": "https://www.lexpress.fr/culture/art/vente-aux-encheres-chez-le-peintre-nabi-maurice-denis-la-famille-en-heritage-WL2DO7N76NAZFCENXTTRLKTH2A/"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 09:27",
-    "headline": "Vivek Vilasini Wins Richard Mille Art Prize for 'Dreamings in Arabia' - CairoScene",
-    "summary": "Vivek Vilasini Wins Richard Mille Art Prize for 'Dreamings in Arabia' CairoScene",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONENBM2tjLThVczNSWS1TaGg1YkI4bklIS01MeER1NnVrVWFRZF9DcHBBWlJwMkVDbXh1V3JncXo2UUtQTWdOVnFlZmU5ZWgxZlkxaGFBeHBGRDVaSlhjOXlxcTJjeklvM1RGRl8zNjhST3hydkhqZkR1RFVFV0RXZXAwXzNCNmJnX3dydHJWR050TjVvRHpuRkd4dGdIR0ZjUmNQeTV4eTc?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 10:27",
-    "headline": "#jhope #VisionaryJourneys #LVThePlace #HongKong #LouisVuitton",
-    "summary": "",
-    "entities": [],
-    "link": "https://www.youtube.com/shorts/605k7D0urho"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 10:27",
-    "headline": "#sophieturner #VisionaryJourneys #LVThePlace #HongKong #LouisVuitton",
-    "summary": "",
-    "entities": [],
-    "link": "https://www.youtube.com/shorts/qc9xlpscxuM"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 10:27",
-    "headline": "#michelleyeoh  #VisionaryJourneys #LVThePlace #HongKong #LouisVuitton",
-    "summary": "",
-    "entities": [],
-    "link": "https://www.youtube.com/shorts/a_5y78sVFD8"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 10:27",
-    "headline": "#leaseydoux  #VisionaryJourneys #LVThePlace #HongKong #LouisVuitton",
-    "summary": "",
-    "entities": [],
-    "link": "https://www.youtube.com/shorts/VjP5r09hcP8"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 10:27",
-    "headline": "#victoriasong  #VisionaryJourneys #LVThePlace #HongKong #LouisVuitton",
-    "summary": "",
-    "entities": [],
-    "link": "https://www.youtube.com/shorts/6vJ6ju4io2E"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 10:27",
-    "headline": "#michelleyeoh #VisionaryJourneys #LVThePlace #HongKong #louisvuitton",
-    "summary": "",
-    "entities": [],
-    "link": "https://www.youtube.com/shorts/wvqiIlYEgB8"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 10:27",
-    "headline": "#tonyleung #VisionaryJourneys #LVThePlace #HongKong #LouisVuitton",
-    "summary": "Since 1854, Louis Vuitton has placed fashion in the context of culture bringing unique designs to the world, combining innovation with style and uncompromising quality. Today, the Maison remains faithful to the spirit of its founder, Louis Vuitton, who invented a genuine “Art of Travel” through luggage, bags and accessories which were as creative as they were elegant and practical.",
-    "entities": [],
-    "link": "https://www.youtube.com/shorts/FmqkBoJVRUI"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 10:27",
-    "headline": "#chowyunfat #VisionaryJourneys #LVThePlace #HongKong #LouisVuitton",
-    "summary": "",
-    "entities": [],
-    "link": "https://www.youtube.com/shorts/pQgbgSX8HXg"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 10:27",
-    "headline": "#michelleyeoh #VisionaryJourneys #LVThePlace #HongKong #LouisVuitton",
-    "summary": "",
-    "entities": [],
-    "link": "https://www.youtube.com/shorts/Kr_EaHL6T9M"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 10:28",
-    "headline": "Hailey Bieber and Kendall Jenner Agree: ’Tis the Season for Statement Sleeves",
-    "summary": "Jenner, for her part, dipped into the Gucci archives, sourcing an electric cobalt blue dress from Resurrection Vintage. As Hailey Bieber and Kendall Jenner demonstrate, there’s plenty of festive mileage in a little extra fabric. Become a Vogue Business Member!",
-    "entities": [],
-    "link": "https://www.vogue.com/article/hailey-bieber-and-kendall-jenner-season-for-statement-sleeves-2026-12-13"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 11:32",
-    "headline": "What Vogue Editors Are Wearing to Travel for the Holidays",
-    "summary": "My travel uniform typically consists of an oversized black tote, the coat I plan to wear throughout the trip, a pair of jeans, and my favorite boots (plus a good book for the flight). It’s a win-win.” “I like to feel like I’m wrapped in a blanket when I travel; I want something really cozy and comforting that still feels elevated. Comfort is the priority, and this coat from The Frankie Shop makes even the most laid-back look feel pulled together.",
-    "entities": [],
-    "link": "https://www.vogue.com/article/vogue-editors-travel-outfit-ideas"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 11:32",
-    "headline": "24 Best Bridal Pajamas for the Wedding, Honeymoon, and Beyond",
-    "summary": "Start with a classic robe: Something that slips off easily without disturbing a finished blowout or a full face of makeup. Prefer something a little more elevated? Shop 60+ It Items That Are Defining Fashion Right Now © 2026 Condé Nast.",
-    "entities": [],
-    "link": "https://www.vogue.com/article/bridal-pajamas"
-  },
-  {
-    "cat": "Market Trends",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 11:32",
-    "headline": "Tommy’s Take on the Power of a Good Suit",
-    "summary": "There is something about red that fashion simply cannot get enough of. Traditionally, I associated red with evening dressing. Today, however, we're embracing red as the starting point of an entire look.",
-    "entities": [],
-    "link": "https://www.vogue.com/article/tommy-tons-take"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 11:32",
-    "headline": "An ’80s Princess Diana Is Our Cocktail Watch Muse This Party Season",
-    "summary": "Grant wears a Chopard 5038 Tigers Eye watch and a 27mm diamond-set Patek Philippe Nautilus. 20mm white gold Audemars Piguet Royal Oak, diamond-and-ruby-set Audemars Piguet watch, Chopard 5038 Tigers Eye watch, 27mm diamond-set Patek Philippe Nautilus. Princess Diana wears a tiny diamond-set Vacheron Constantin bracelet watch to the 1983 premiere of Octopussy .",
-    "entities": [],
-    "link": "https://www.vogue.com/article/princess-diana-80s-cocktail-watch-trend-party-season"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 11:33",
-    "headline": "The 30 Best Watches Of 2026, according to GQ — Rolex, Omega, Cartier and more - GQ India",
-    "summary": "The 30 Best Watches Of 2026, according to GQ — Rolex, Omega, Cartier and more GQ India",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQczhRY0dSdTB5Q1A3NXJvMDZqNUpPdjNZMWZ3UTduMW1mZkZpMUpGR1RyV3BLWmVHblRRX3Q3VGx1R3ZXU1VWdGMzMUtXUjJTVEtUNjYxMTBvbExCNnhERHJ0dW90SlBRSTB0NHE5Rnk2ZWNDMGJDVzhXMmtyX2hYSWRjT3M1ZzVvTGhEaFJ0cUdlRHNJOWFRSWlHdHVZVjdXVTkxX3NRNA?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 12:32",
-    "headline": "Federated Hermes Muni Fund Declares Dividend - Briefs Finance",
-    "summary": "Federated Hermes Muni Fund Declares Dividend Briefs Finance",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuNmxBQlVfaVNVa29uZmt6UlNENDdNc0Q2WDg2UjNrS0FFVWRPZTB3X2ZJQ1ZIVHlNNlVJOTN2MGxOdWN1cDBnWmg4WXN6RTFxSzdHYU5lNFRTcW5WOWJaM3RNSzJvMTdpRlZpWU01TmpERUh3N3NFTEJuTVQ?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 12:35",
-    "headline": "IMSA News: Verstappen expected to shatter Rolex 24 at Daytona tickets sales - AutoRacing1.com",
-    "summary": "IMSA News: Verstappen expected to shatter Rolex 24 at Daytona tickets sales AutoRacing1.com",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOHhrNlVMTXV6YWNtbWtoaXF0YVFBRjd1U0RhSll6MDZEaTVhdlM2UkVjUFpxcTFjaVhEWE9kaGlRbnNmc0ZPcWNFZWg0RG5iME9ROEpudTRucnZaM0xEYm52S25sODNXdXo3WFh4YVJkUVNrRHFnSDY1R0MzOExaT0FoSkQ5TDNyVmtfNElyXzl0SWlNOEVMZnJFTnhGLU9tcng2NGNEZ202NHZDd1JrcjN3?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 12:35",
-    "headline": "The Rolex GMT-Master Made the Two-Tone Bezel Famous. This $869 GMT Skips It - Two Broke Watch Snobs",
-    "summary": "The Rolex GMT-Master Made the Two-Tone Bezel Famous. This $869 GMT Skips It Two Broke Watch Snobs",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10STBIMjhQT0ZwcC1FVEhCSTRSbzVsNVZOVUNfNXN1aGhMLVlBWUdrVGF3NE9Gc0dFS3ZGVmo1WmNBcGpOam5xUjJyZjd4dWtpY2lQeEhLa1QwLXJ6NGJhUk90bnZzcjFlOTdkVVA1d2xWRnZfeU5mNDZaUQ?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-13 12:56",
-    "headline": "Richemont reviews De Beers bid role, clouding Anglo’s year-end sale - report - Yahoo Finance",
-    "summary": "Richemont reviews De Beers bid role, clouding Anglo’s year-end sale - report Yahoo Finance",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc09yNlllU3ZnR3dCTXUtdDE5QjBoVHRHeHE5SlBRMGp5c2VCVFZydDZPY0U5UmpWNU5aMGhBODdNQXRMd2RkN0tiWHFjSHFnYnI4UjZJYk1FSnZ1c2twRlhTZk5sX3V1ZENGdERJWDBjSjMwa00wSWNKMkZyOW5mVmFVMzk3V1d3bnhqR2xJZTFpeGNpR3gtWDItd1BUdw?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 00:41",
-    "headline": "A $4.3 million auction milestone puts Patrick Mahomes ahead of Tom Brady's $3.1 million record in the NFL - The Times of India",
-    "summary": "A $4.3 million auction milestone puts Patrick Mahomes ahead of Tom Brady's $3.1 million record in the NFL The Times of India",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNTlVuZmNvM1NIMUhYaGY5R1lxb3ZUb1FNVm9TNUphVzU5THZocGdLdkVIRTd2N09BeWYxTkI2VkFzOW1MOWYwVFhkVGpXeFp6U0tfY3JnTnQ3QkgzS0JTajVZRnI1UW9jSGRUS2Q2aW9CM0xONjluTnNXV29MUWFkZGFyR1hQWDF1azFNenVPdHl0cUF6b0FyNHVaWjNlTUNQbjhvRzJVaW1xeTJjV2VwdElnYnV5RE1ub3dfdkpOWG1NTGY4Yjg5anVYbEFxbXFIT3J0NTI0ejZXdVR5bHU3UmF6VGFKcUxSbldMdGxOd2wzbV9fcXk5WWZPem1qLVhNZDRrMTJTelBnQnN1akdVYmxWSUlBYkM4Y3ZWYWZkWV9Gc0x5bGc00gGsAkFVX3lxTE5RN1VlWldja09YWVd5eUhOVzJVWnplUHZOUGV3YVd1YjdYeGthUF9CQlo3YXR1RWhqR2pDeFJKZ0ZvVTJJSFpKS3NHWW1qNml6eER6RnFwWjhPbXdYei1Fa05RdmtWci1QbXBZU3kwZkI4b2x6TkZVSFNjaFVIWVlnWXpEdUJBdWNIMGtkVERPMFFyU1lMajRJbzFDSmJRRnBDX0JUMnRILXdZNC1SQ0pKeUU2WS13V0txcW41UE9OWmVERlppS0k3LTVOa0dCcDlvRXhvRTRqclBNSnFZZjJVd2M1dXA3Z0JBaFJWaFFueGhuZEVpVDFNVHJMLW84blR2VVVFQ2FHejdvUncyWEdsQ005NUN3bUNrOWdSNmx2MVZCamplRVNXVy1ZYw?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 01:20",
-    "headline": "Fra Bartolommeo Madonna and Child at Christie's New York, February 2027 - stupidDOPE",
-    "summary": "Fra Bartolommeo Madonna and Child at Christie's New York, February 2027 stupidDOPE",
-    "entities": [
-      "Christie's"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlpfMWpGeDF2c3I4Z3pzSzhtM0w5OXFsUU1TU0p4Z2NLbzlNN3IwSk9BV0Ywb29LcV9qOUpaeGZuNFBaVFlkMlRBei10d3dlbTFOYlVMckdvTHdaVnlENzB4QVhPQ3hiVFR0WGhEWGdBUk8tS0Vxb2VtTktYanhlSVNYZEo0b1B3eEl1U3cxUmpqUmpuVEpOdGtWM04tZw?oc=5"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 03:16",
-    "headline": "Christie's Posts Record Sales on Gen Z Luxury Demand as Art Market Recovery Accelerates - 매일경제",
-    "summary": "Christie's Posts Record Sales on Gen Z Luxury Demand as Art Market Recovery Accelerates 매일경제",
-    "entities": [
-      "Christie's"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yYlZ3SWJaTndhemNKUm5OTkZrU0I5SGFmYlNqd2NyaVZQVmN3TFBkSU9LbzRBVXNRQjdlTDYwZFJQOFZDZllUV3ZfcGZGeGc?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 03:41",
-    "headline": "Exclusive | Princess Diana’s 'revenge dress' mystery buyer revealed after paying nearly $6M for iconic piece - Page Six",
-    "summary": "Exclusive | Princess Diana’s 'revenge dress' mystery buyer revealed after paying nearly $6M for iconic piece Page Six",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRnVWbjh6RkxnRHJ5T3hjcDl1WmVOc3pCTUJLRU1EWTNXQmNUOU5wMVQ1cktsRUFjYjNnT3J4TmNiYlo0VWZVRHRvZmJ1QUU0bXQ3NDQwRUk4dDhncmUzV1k3S0JqcWN0ZzVyVzZkMG9keXM0NG11RHJYY3BMTi04ZnN5dDc3LVRiQm5lS2RaalRobm5ISlV4dEk4ZXo5UnMxTGJqeVkxX0s1a1AwQWFSMHBMMkRWMmJWQnZ0V0tySmJ1T1g2czZ3THRn?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 03:41",
-    "headline": "Air Jordan 1s modified to protect Michael Jordan’s injured foot return to auction - The Athletic - The New York Times",
-    "summary": "Air Jordan 1s modified to protect Michael Jordan’s injured foot return to auction - The Athletic The New York Times",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXpjZS1qNzQ5UUt5RmhkMlFhckJjdnhsWlV0WkNFNko3M1M3LWNZSlJMejNDZnlVeU1PNm5qZEtpa1hqcE5QS0Ytc050LURNQmhvOWdqdDVDYlZnSTdtN1ZSYk1jSW5uNDNwdWpLZUthRTNKSEM1NGtYZV9ZV3ZFeHh2a29wSWtwWlFzZXRKN3lBSkE?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 04:32",
-    "headline": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - Santa Cruz Sentinel",
-    "summary": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million Santa Cruz Sentinel",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DV1Zya2lrRjhGaV9QWmRKend3dzVvcVoxTmc1T2NCbklUZnZEUTMxTWFnT3hKa3BCZEZ2czkyY0dqQzFfZW56RTAyNUpjM3hEdVZSenFRT0ZLSG9WYlk2T0ptakxqU3NXUTBqQTdNRjJZNzlBekptanpOdENVekU?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 04:44",
-    "headline": "Stan Musial's 2006 National League Championship ring sold for $101,575 in 2013; his 2011 World Series ring brought a record $191,200 - Athlon Sports",
-    "summary": "Stan Musial's 2006 National League Championship ring sold for $101,575 in 2013; his 2011 World Series ring brought a record $191,200 Athlon Sports",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkJQMnVpZVBVandTWG54N0hMNFQ3OUlYTWJWQl9FVFdiTk81enBhdXJER0pJRjhxNXJXcEkySEUzbnUzT21ma1BBMEhaTG5GX09FSWdXT3ZLa1EzR1BJUFNwVEwzUFYyLXFKcmJsNFpiOFVhdWNNeHlwNk03NTlFcGxCMlZQdnFmRG5KZk9udkJMOEVwTTJwN1ZYTEpZd1pYWmlmcjFzbjdBemxSMDVhMFRmMWRBTVdG?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 05:07",
-    "headline": "Christie Brinkley's Family: All About Her Kids With Ex-Husbands and More - TV Insider",
-    "summary": "Christie Brinkley's Family: All About Her Kids With Ex-Husbands and More TV Insider",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONFRRVVhEVmlsdHl6eVFDWTZaNnJ2dlRUaUM5dlgwYVNEek1WelpJNE9VMkNRb2Y3eW1JNEVXaHlkb1p2QTJnVDY3TFZlUms3TUVnbU1YUDZkaTJuYjFvYlkxYWF5SkJHT1c5djU5S01URlRHRFVMdEE1WGFtQU9Yc3JpTQ?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 06:39",
-    "headline": "Mouton Rothschild Paintings for the Labels Centenary Sale at Sotheby's London, February 2027 - stupidDOPE",
-    "summary": "Mouton Rothschild Paintings for the Labels Centenary Sale at Sotheby's London, February 2027 stupidDOPE",
-    "entities": [
-      "Sotheby's"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2p2VndEdzVkS1VPYjRkX0dGN0JmN1E1WjBnenFBUlZTTEpHNVp4a3phdXBWUFZyNlFkdDluLVoyUE5TVUpJT0NVZXU3MmRDMEtTQTNva19rQ1pTbVdDMkVuN05BTTFsSFZvSHpxNno5U0lGOGR0UXQyeV9vLXhfbzl2MnU4S09mbGF6YU1kZ1VtM18wa1JmaFFVMm5xTnR2MVZN?oc=5"
-  },
-  {
-    "cat": "Auction Results",
-    "src": "Auction Houses via friedmansammi on Inoreader",
-    "time": "12-13 07:39",
-    "headline": "Princess Diana's 'revenge' dress sells for record $7.2 million at auction - Martinsville Bulletin",
-    "summary": "Princess Diana's 'revenge' dress sells for record $7.2 million at auction Martinsville Bulletin",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLW1SVGZhUFdUbDhYLURRNUpDcVVZU3BnWDhiR3JhUFR5MEhZRmpzYm9ES0w3SmRENEpxYjByRjJ3aExBRmJqdGs3YUpnLW5qd2Fna1Zxa0gzQUtRLWhDYUVNQXlITWNmNW5SSUphRGhIb0ZIa1Zsdk90a0EyX1pDTkdwbDRBT3BUQk9SZHh0ci1xdTlvRW1GdlNaUUdTWGpoUnB0YnllQWJPNzB4Qy1oTVV1dnhOSGl4ckpQRzJWUXFLNThsMVhv?oc=5"
   }
 ]
