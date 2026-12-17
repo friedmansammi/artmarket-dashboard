@@ -2,93 +2,93 @@
   {
     "name": "Sotheby's",
     "meta": "Auction House",
-    "delta": "+150.0%",
-    "dir": "up",
+    "delta": "-40.0%",
+    "dir": "down",
     "spark": [
-      2,
       5,
       6,
       1,
       1,
       9,
       2,
-      5
+      5,
+      3
     ]
   },
   {
     "name": "Christie's",
     "meta": "Auction House",
-    "delta": "-33.3%",
+    "delta": "-100.0%",
     "dir": "down",
     "spark": [
-      6,
       1,
       7,
       1,
       2,
       5,
       2,
-      4
+      4,
+      0
     ]
   },
   {
     "name": "Phillips",
     "meta": "Auction House",
-    "delta": "-33.3%",
-    "dir": "down",
+    "delta": "+0.0%",
+    "dir": "up",
     "spark": [
-      3,
       0,
       1,
       0,
       0,
       2,
       0,
-      2
+      2,
+      0
     ]
   },
   {
     "name": "LVMH",
     "meta": "Conglomerate",
-    "delta": "+100.0%",
-    "dir": "up",
+    "delta": "-100.0%",
+    "dir": "down",
     "spark": [
-      0,
       2,
       0,
       0,
       0,
       0,
       0,
-      3
+      3,
+      0
     ]
   },
   {
     "name": "Kering",
     "meta": "Conglomerate",
-    "delta": "+100.0%",
-    "dir": "up",
+    "delta": "-100.0%",
+    "dir": "down",
     "spark": [
-      2,
       2,
       5,
       2,
       4,
       2,
       0,
-      4
+      4,
+      0
     ]
   },
   {
     "name": "Gagosian",
     "meta": "Gallery / Dealer",
-    "delta": "-100.0%",
-    "dir": "down",
+    "delta": "+0.0%",
+    "dir": "up",
     "spark": [
-      3,
       0,
       0,
       2,
+      0,
       0,
       0,
       0,
@@ -98,33 +98,33 @@
   {
     "name": "David Zwirner",
     "meta": "Dealer / Gallery",
-    "delta": "-100.0%",
-    "dir": "down",
+    "delta": "+100.0%",
+    "dir": "up",
     "spark": [
-      1,
       0,
       0,
       0,
       0,
       0,
       0,
-      0
+      0,
+      1
     ]
   },
   {
     "name": "Art Basel",
     "meta": "Fair",
-    "delta": "-68.2%",
+    "delta": "-76.9%",
     "dir": "down",
     "spark": [
-      22,
       13,
       10,
       2,
       1,
       7,
       4,
-      7
+      7,
+      3
     ]
   }
 ]
