@@ -2,49 +2,49 @@
   {
     "name": "Sotheby's",
     "meta": "Auction House",
-    "delta": "+40.0%",
-    "dir": "up",
+    "delta": "-66.7%",
+    "dir": "down",
     "spark": [
-      5,
       6,
       1,
       1,
       9,
       2,
       5,
-      7
+      7,
+      2
     ]
   },
   {
     "name": "Christie's",
     "meta": "Auction House",
-    "delta": "+300.0%",
-    "dir": "up",
+    "delta": "-100.0%",
+    "dir": "down",
     "spark": [
-      1,
       7,
       1,
       2,
       5,
       2,
       4,
-      4
+      4,
+      0
     ]
   },
   {
     "name": "Phillips",
     "meta": "Auction House",
-    "delta": "+100.0%",
-    "dir": "up",
+    "delta": "-100.0%",
+    "dir": "down",
     "spark": [
-      0,
       1,
       0,
       0,
       2,
       0,
       2,
-      4
+      4,
+      0
     ]
   },
   {
@@ -53,52 +53,52 @@
     "delta": "+0.0%",
     "dir": "up",
     "spark": [
-      2,
       0,
       0,
       0,
       0,
       0,
       3,
-      2
+      2,
+      0
     ]
   },
   {
     "name": "Kering",
     "meta": "Conglomerate",
-    "delta": "+200.0%",
-    "dir": "up",
+    "delta": "-100.0%",
+    "dir": "down",
     "spark": [
-      2,
       5,
       2,
       4,
       2,
       0,
       4,
-      6
+      6,
+      0
     ]
   },
   {
     "name": "Gagosian",
     "meta": "Gallery / Dealer",
-    "delta": "+100.0%",
+    "delta": "+0.0%",
     "dir": "up",
     "spark": [
-      0,
       0,
       2,
       0,
       0,
       0,
       0,
-      1
+      1,
+      0
     ]
   },
   {
     "name": "David Zwirner",
     "meta": "Dealer / Gallery",
-    "delta": "+100.0%",
+    "delta": "+0.0%",
     "dir": "up",
     "spark": [
       0,
@@ -107,24 +107,24 @@
       0,
       0,
       0,
-      0,
-      1
+      1,
+      0
     ]
   },
   {
     "name": "Art Basel",
     "meta": "Fair",
-    "delta": "-30.8%",
+    "delta": "-90.0%",
     "dir": "down",
     "spark": [
-      13,
       10,
       2,
       1,
       7,
       4,
       7,
-      9
+      9,
+      1
     ]
   }
 ]
