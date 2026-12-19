@@ -2,6 +2,62 @@
   {
     "cat": "Art News",
     "src": "Fine Art News via friedmansammi on Inoreader",
+    "time": "12-19 22:46",
+    "headline": "frank r. jagoe Probes What Counts as Communication - Frieze",
+    "summary": "jagoe Probes What Counts as Communication Frieze",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyRzBkX0ZBb0FRZGI2Wm9SUlZpZ3Npc3I5YklnUWZHR3h3QWpDZjVhNmdleXZGN0RfQUdaZFZnVEcxYjREcmRiQmtoMERJaHppSzV4SUJmT1Z3cHh4YnAyUGdyVEFoVVc0ZU9WTA?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-19 21:55",
+    "headline": "Inside Kim Kardashian’s lavish $500K Christmas splurge on staffers: Rolexes, Hermès bags and Botox - Page Six",
+    "summary": "Inside Kim Kardashian’s lavish $500K Christmas splurge on staffers: Rolexes, Hermès bags and Botox Page Six",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0ptQ1ctTDMtYjkxekJzSkRxeWF2dUxrcXZlM2pHX2QwQ0VLYWZST3pkNm5ORUFhQmZwc0pnSzhqOUFhcDJTN0pZcW9JQ3Fid2l2MXY3OTljNGtWOXZUNjlBYXB2RGlyZlJveTFFSUVTX1UySklDYlFWY2V2NExtSXJBWmJSdDZFcXZRbkRDSVRZdk9lSWlOTXpZYU5aOWo2eVg3RzFNMA?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-19 22:26",
+    "headline": "Rolex Hacked - WatchPro",
+    "summary": "Rolex Hacked WatchPro",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JcHdrV0U5bkpGSkRmNlNKTVp0N05kTGFrRDRMMlgtWTl1MVFNVmN4bGdxXy1wQzdBZHo2YW1NSTQ3a0JCZ3pzS0hNVjNCS00?oc=5"
+  },
+  {
+    "cat": "Luxury Brands",
+    "src": "Luxury via friedmansammi on Inoreader",
+    "time": "12-19 23:25",
+    "headline": "Rolex hacked - WatchPro USA",
+    "summary": "Rolex hacked WatchPro USA",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52RGpYRDUzb3k5d1VocGJGQUREWUU4NWRmdE1fRElNTnRiOWh3Wm1oenJ5T0tNOHFaempPaUZ5REhNRWZBbC1GYUlRZXR1SE0?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-19 21:26",
+    "headline": "Theater review: It’s no mystery why Guthrie returns to Agatha Christie - Pioneer Press",
+    "summary": "Theater review: It’s no mystery why Guthrie returns to Agatha Christie Pioneer Press",
+    "entities": [],
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNF91U3BhMFRLRUZ5VXBLUHZhVHNWT2VzbFlteGVnaGRQaUJXakFQY3luVGw5RUh5MkpDUVlhbDN6TDlMdF8wUEl5YndsbzdjWnhUYkItNEVVYkxKck5oOTVvbUFlNllfd0U5bC1SbWI4V01rTzNiNFJLWlRQdHN1VlhjaGREOTVnTDFDZ3UzZjNrelJTaUtITmRtSTIxanRjZjRzMnhkeXU4SGs?oc=5"
+  },
+  {
+    "cat": "Auction Results",
+    "src": "Auction Houses via friedmansammi on Inoreader",
+    "time": "12-19 21:42",
+    "headline": "2004 Porsche Carrera GT: Chassis 001017, 4,120 Miles and a Silver Car Refinished in Continental Orange at RM Sotheby's Arizona - stupidDOPE",
+    "summary": "2004 Porsche Carrera GT: Chassis 001017, 4,120 Miles and a Silver Car Refinished in Continental Orange at RM Sotheby's Arizona stupidDOPE",
+    "entities": [
+      "Sotheby's"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZTZwQ0JoNkxlRkQ5dHdzOVFrODVsQVRMNXA0NXNrdlMtdmQ4RnhsekF6WDN3MW5qck5sVHRMOEhjUkRUdHFEMHc5VWRqOFlXamlMWUdCZTVXOVdGV255UnFFOXpjVFBCaHV0N0lCVGlPeWJxMG4yR09zLXRNYWRWMDV5ODhVQkxyazNuQlZ1QjQxWEtZSmp1dEJqcW1YQlFVakVQa0JxeG45ZjdkWlE?oc=5"
+  },
+  {
+    "cat": "Art News",
+    "src": "Fine Art News via friedmansammi on Inoreader",
     "time": "12-19 19:39",
     "headline": "The Ten Best Shows in Africa and Asia of 2026 - Frieze",
     "summary": "The Ten Best Shows in Africa and Asia of 2026 Frieze",
@@ -1835,59 +1891,5 @@
       "Art Basel"
     ],
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT3NrMEttLTBCYjk4d0owMWpuN2U4aHV1TW55ZWxxejJVYjdsbTcwRkJsdGtEY0tKNHl1NXMyazBnNllxR1l3bTJJcE8tX2kzUlU5N0tYaEhhYnphU0hhWjZoU1lVUGd1NHV1YUNkallHdXlfYnBSVkV5RElQWkdBd1VXSER2M1ktcWJ1blFoTXUyWEctZlRjT1dCVnFjZ2c1WmxzNVZUa1d4bTExa2xJaWQwWVEzUDJzLWVhVzBvQkNjZDJFdEHSAc4BQVVfeXFMTjhWbXBfVFYtR0Uzb3hZSUc4bjRKdU9hQU1XX2lybDBGOTEzVG9iZGExQTRoQmFYOW1tQXQ4dUF2OHo1SUtiWUtxLWJqVDVodllUX1hseUJZd0gwQmR3RHh6b3RTQW8xY1U3enBkdktFTmJTXzhwQmVOTDFVLUV5Z1JEb0xCbXFOUVBRNGR2Q1dWRUM0eFJJRDVZcW5KLU9iOWR0NFphR0dmQTNORnFUNkxUM21JOTBjRWZJSWJub2VaMzJCWVhia1JtS3VKNUE?oc=5"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-18 10:47",
-    "headline": "Franz West, Art History’s Mama’s Boy",
-    "summary": "Both museums begin with his mother, Emilie West Zokan. West’s furniture achieves his goal most directly. © 2026 Art Media, LLC.",
-    "entities": [],
-    "link": "https://www.artnews.com/art-in-america/aia-reviews/franz-west-jubilee-wien-city-albertina-modern-meyer-keiner-studio-vienna-1234811026/"
-  },
-  {
-    "cat": "Galleries & Institutions",
-    "src": "Fine Art News via friedmansammi on Inoreader",
-    "time": "12-18 10:47",
-    "headline": "Far From London, Devon and Cornwall’s Art Scenes Continue to Thrive Despite Financial Pressures",
-    "summary": "There is a great arts scene in Cornwall. Its partners included Tate St Ives, Newlyn Art Gallery & The Exchange in Cornwall, the Royal Albert Memorial Museum in Exeter (RAMM), and the Bristol Museum and Art Gallery a little further east in Somerset. Regional museums face similar difficulties.",
-    "entities": [],
-    "link": "https://www.artnews.com/art-news/artists/tate-st-ives-devon-cornwalls-art-scenes-challenges-1234810795/"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-18 10:12",
-    "headline": "Rolex Watchmaking – The Appliques",
-    "summary": "Rectangles, circles or triangles, Arabic or Roman numerals, aperture frames or emblematic crowns. These elements in relief enable an intuitive perception of time, while enhancing the balance and identity of each dial. Discover more https://on.rolex.com/4fRUUCG #Rolex #Watchmaking",
-    "entities": [],
-    "link": "https://www.youtube.com/watch?v=XvmNCOfxn8Y"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-18 10:12",
-    "headline": "Rolex Watchmaking – The Appliques",
-    "summary": "These raised decorative elements, dedicated to the reading of time, are applied to the dial and always fashioned in 18ct gold. Rectangles, circles or triangles, Arabic or Roman numerals, aperture frames or emblematic crowns. These elements in relief enable an intuitive perception of time, while enhancing the balance and identity of each dial.",
-    "entities": [],
-    "link": "https://www.youtube.com/shorts/SDgbqqXbLx8"
-  },
-  {
-    "cat": "Market Trends",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-18 10:14",
-    "headline": "Queen Letizia Has an Unexpected Take on Christmas Red",
-    "summary": "Queen Letizia has been experimenting with richer, earthier color combinations throughout the colder months, too. Update to the latest version to see all Vogue content, as well as new features like our Runway Genius quiz, Group Chats, and posts from Vogue contributors. Become a Vogue Business Member —the ultimate resource for fashion and beauty industry professionals.",
-    "entities": [],
-    "link": "https://www.vogue.com/article/queen-letizia-has-an-unexpected-take-on-christmas-red-2026-12-18"
-  },
-  {
-    "cat": "Luxury Brands",
-    "src": "Luxury via friedmansammi on Inoreader",
-    "time": "12-18 10:29",
-    "headline": "Datakosa Receives Second Payment of USD 68,737 from Hermes Networks Under USD 24.65 Lakh Work Order - Howl.Link",
-    "summary": "Datakosa Receives Second Payment of USD 68,737 from Hermes Networks Under USD 24.65 Lakh Work Order Howl.Link",
-    "entities": [],
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9udjItaGdkVVhRZ0FicVQwWFRIbHFoOXBCVm1iUnhNUDRpWm80eFlzSU9GanI4MWhjNTRJ?oc=5"
   }
 ]
