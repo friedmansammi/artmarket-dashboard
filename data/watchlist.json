@@ -2,7 +2,7 @@
   {
     "name": "Sotheby's",
     "meta": "Auction House",
-    "delta": "+50.0%",
+    "delta": "+100.0%",
     "dir": "up",
     "spark": [
       2,
@@ -12,13 +12,13 @@
       14,
       9,
       8,
-      3
+      4
     ]
   },
   {
     "name": "Christie's",
     "meta": "Auction House",
-    "delta": "+0.0%",
+    "delta": "+500.0%",
     "dir": "up",
     "spark": [
       2,
@@ -28,7 +28,7 @@
       0,
       2,
       8,
-      2
+      12
     ]
   },
   {
@@ -44,7 +44,7 @@
       1,
       0,
       1,
-      1
+      2
     ]
   },
   {
@@ -76,13 +76,13 @@
       6,
       3,
       12,
-      10
+      11
     ]
   },
   {
     "name": "Gagosian",
     "meta": "Gallery / Dealer",
-    "delta": "+0.0%",
+    "delta": "+100.0%",
     "dir": "up",
     "spark": [
       0,
@@ -92,13 +92,13 @@
       0,
       0,
       0,
-      0
+      1
     ]
   },
   {
     "name": "David Zwirner",
     "meta": "Dealer / Gallery",
-    "delta": "+0.0%",
+    "delta": "+100.0%",
     "dir": "up",
     "spark": [
       0,
@@ -108,14 +108,14 @@
       0,
       0,
       0,
-      0
+      1
     ]
   },
   {
     "name": "Art Basel",
     "meta": "Fair",
-    "delta": "-75.0%",
-    "dir": "down",
+    "delta": "+0.0%",
+    "dir": "up",
     "spark": [
       4,
       7,
@@ -124,7 +124,7 @@
       4,
       2,
       2,
-      1
+      4
     ]
   }
 ]
