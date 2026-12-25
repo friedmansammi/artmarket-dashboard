@@ -2,81 +2,81 @@
   {
     "name": "Sotheby's",
     "meta": "Auction House",
-    "delta": "-28.6%",
+    "delta": "-83.3%",
     "dir": "down",
     "spark": [
-      7,
       6,
       14,
       9,
       8,
       4,
       8,
-      5
+      5,
+      1
     ]
   },
   {
     "name": "Christie's",
     "meta": "Auction House",
-    "delta": "-25.0%",
+    "delta": "-100.0%",
     "dir": "down",
     "spark": [
-      4,
       7,
       0,
       2,
       8,
       12,
       10,
-      3
+      3,
+      0
     ]
   },
   {
     "name": "Phillips",
     "meta": "Auction House",
-    "delta": "-25.0%",
+    "delta": "-100.0%",
     "dir": "down",
     "spark": [
-      4,
       2,
       1,
       0,
       1,
       2,
       2,
-      3
+      3,
+      0
     ]
   },
   {
     "name": "LVMH",
     "meta": "Conglomerate",
-    "delta": "+0.0%",
-    "dir": "up",
+    "delta": "-100.0%",
+    "dir": "down",
     "spark": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
       2,
-      1,
-      1,
-      0,
-      1,
-      0,
-      1,
-      2
+      0
     ]
   },
   {
     "name": "Kering",
     "meta": "Conglomerate",
-    "delta": "+33.3%",
-    "dir": "up",
+    "delta": "-85.7%",
+    "dir": "down",
     "spark": [
-      6,
       7,
       6,
       3,
       12,
       11,
       6,
-      8
+      8,
+      1
     ]
   },
   {
@@ -85,12 +85,12 @@
     "delta": "-100.0%",
     "dir": "down",
     "spark": [
-      1,
       2,
       0,
       0,
       0,
       1,
+      0,
       0,
       0
     ]
@@ -98,15 +98,15 @@
   {
     "name": "David Zwirner",
     "meta": "Dealer / Gallery",
-    "delta": "-100.0%",
-    "dir": "down",
+    "delta": "+0.0%",
+    "dir": "up",
     "spark": [
-      1,
       0,
       0,
       0,
       0,
       1,
+      0,
       0,
       0
     ]
@@ -114,17 +114,17 @@
   {
     "name": "Art Basel",
     "meta": "Fair",
-    "delta": "-77.8%",
+    "delta": "-100.0%",
     "dir": "down",
     "spark": [
-      9,
       7,
       4,
       2,
       2,
       4,
       4,
-      2
+      2,
+      0
     ]
   }
 ]
