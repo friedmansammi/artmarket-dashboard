@@ -2,7 +2,7 @@
   {
     "name": "Sotheby's",
     "meta": "Auction House",
-    "delta": "-100.0%",
+    "delta": "-85.7%",
     "dir": "down",
     "spark": [
       14,
@@ -12,13 +12,13 @@
       8,
       5,
       3,
-      0
+      2
     ]
   },
   {
     "name": "Christie's",
     "meta": "Auction House",
-    "delta": "+0.0%",
+    "delta": "+100.0%",
     "dir": "up",
     "spark": [
       0,
@@ -28,14 +28,14 @@
       10,
       3,
       3,
-      0
+      2
     ]
   },
   {
     "name": "Phillips",
     "meta": "Auction House",
-    "delta": "-100.0%",
-    "dir": "down",
+    "delta": "+100.0%",
+    "dir": "up",
     "spark": [
       1,
       0,
@@ -44,7 +44,7 @@
       2,
       3,
       2,
-      0
+      2
     ]
   },
   {
@@ -66,7 +66,7 @@
   {
     "name": "Kering",
     "meta": "Conglomerate",
-    "delta": "-66.7%",
+    "delta": "-50.0%",
     "dir": "down",
     "spark": [
       6,
@@ -76,7 +76,7 @@
       6,
       8,
       3,
-      2
+      3
     ]
   },
   {
