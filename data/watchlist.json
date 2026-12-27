@@ -18,8 +18,8 @@
   {
     "name": "Christie's",
     "meta": "Auction House",
-    "delta": "-100.0%",
-    "dir": "down",
+    "delta": "+100.0%",
+    "dir": "up",
     "spark": [
       2,
       8,
@@ -28,7 +28,7 @@
       3,
       3,
       7,
-      0
+      4
     ]
   },
   {
