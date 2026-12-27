@@ -2,7 +2,7 @@
   {
     "name": "Sotheby's",
     "meta": "Auction House",
-    "delta": "-100.0%",
+    "delta": "-88.9%",
     "dir": "down",
     "spark": [
       9,
@@ -12,7 +12,7 @@
       5,
       3,
       2,
-      0
+      1
     ]
   },
   {
