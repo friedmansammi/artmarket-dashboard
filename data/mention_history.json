@@ -1,10 +1,4 @@
 {
-  "2026-12-20": {
-    "Sotheby's": 9,
-    "Art Basel": 2,
-    "Christie's": 2,
-    "Kering": 3
-  },
   "2026-12-21": {
     "Kering": 12,
     "Sotheby's": 8,
@@ -56,5 +50,8 @@
     "Kering": 2,
     "Sotheby's": 1,
     "Christie's": 5
+  },
+  "2026-12-28": {
+    "Kering": 1
   }
 }
