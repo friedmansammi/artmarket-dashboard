@@ -48,9 +48,11 @@
     "LVMH": 2
   },
   "2026-12-31": {
-    "Kering": 6,
+    "Kering": 20,
     "Phillips": 1,
-    "LVMH": 1,
-    "Art Basel": 1
+    "LVMH": 3,
+    "Art Basel": 1,
+    "Sotheby's": 1,
+    "Christie's": 1
   }
 }
