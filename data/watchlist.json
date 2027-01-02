@@ -66,8 +66,8 @@
   {
     "name": "Kering",
     "meta": "Conglomerate",
-    "delta": "-50.0%",
-    "dir": "down",
+    "delta": "+75.0%",
+    "dir": "up",
     "spark": [
       4,
       2,
@@ -76,7 +76,7 @@
       29,
       28,
       26,
-      2
+      7
     ]
   },
   {
